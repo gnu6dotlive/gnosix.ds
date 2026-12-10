@@ -1277,7 +1277,7 @@
     {
       "class": "evidence",
       "path": "tools/rebuild_manifest.py",
-      "sha256": "6102adb61123f80ece203ddb6f5b8d586261774744074d9d115dd8baff835609"
+      "sha256": "87afa0e728c04a1643dc3bcfeb1a6c6926082573f29c264e8bf81362a76885c4"
     },
     {
       "class": "evidence",
