@@ -9,6 +9,7 @@ qualify:
     RUNNER_TEMP: "$CI_PROJECT_DIR/.ci-cache"
   before_script:
     - 'git checkout -- .'
+    - 'pwd; git rev-parse HEAD; git ls-files .gitlab-ci.yml figcraft tools/eye.py; ls -la .gitlab-ci.yml figcraft tools/eye.py; git status --porcelain | head; python3 -c "import tools.ci; print(tools.ci.ROOT)"'
     - 'python3 -m pip install -r requirements.txt'
     - 'eval "$(ci/provision-engine.sh)"'
     - 'eval "$(ci/provision-browser.sh)"'
