@@ -4,6 +4,8 @@ test:
   stage: test
   image: python:3.14-slim
   before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends git nodejs
     - python3 -m pip install --upgrade pip
     - python3 -m pip install -r requirements.txt
   script:
