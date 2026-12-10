@@ -16,11 +16,6 @@
     },
     {
       "class": "evidence",
-      "path": ".gitlab-ci.yml",
-      "sha256": "9ad3c3af3ccca1e7f94c77ef5defc5d1dc9be20f2f6e93385d3ad1d55b0677f1"
-    },
-    {
-      "class": "evidence",
       "path": "CHANGELOG.md",
       "sha256": "e65669ae528f107d875f660b09bf5f8fe3c62ff29fa917a093fcc766581d9851"
     },
@@ -1282,7 +1277,7 @@
     {
       "class": "evidence",
       "path": "tools/rebuild_manifest.py",
-      "sha256": "6102adb61123f80ece203ddb6f5b8d586261774744074d9d115dd8baff835609"
+      "sha256": "87afa0e728c04a1643dc3bcfeb1a6c6926082573f29c264e8bf81362a76885c4"
     },
     {
       "class": "evidence",

@@ -8,8 +8,8 @@ qualify:
     GIT_DEPTH: "0"
   before_script:
     - 'python3 -m pip install -r requirements.txt'
+    - 'eval "$(ci/provision-engine.sh)"'
+    - 'eval "$(ci/provision-browser.sh)"'
   script:
-    - 'rm -rf /tmp/forge-ci && git clone --no-checkout "$CI_PROJECT_DIR" /tmp/forge-ci'
-    - 'cd /tmp/forge-ci && git checkout "$CI_COMMIT_SHA"'
-    - 'cd /tmp/forge-ci && ci/local-ci.sh --no-clone'
+    - 'python3 -m tools.ci'
   timeout: 1h
