@@ -8,6 +8,7 @@ qualify:
     GIT_DEPTH: "0"
     RUNNER_TEMP: "$CI_PROJECT_DIR/.ci-cache"
   before_script:
+    - 'git checkout -- .'
     - 'python3 -m pip install -r requirements.txt'
     - 'eval "$(ci/provision-engine.sh)"'
     - 'eval "$(ci/provision-browser.sh)"'
