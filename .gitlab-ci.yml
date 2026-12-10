@@ -6,13 +6,10 @@ qualify:
   variables:
     GIT_STRATEGY: clone
     GIT_DEPTH: "0"
-    RUNNER_TEMP: "$CI_PROJECT_DIR/.ci-cache"
   before_script:
-    - 'git checkout -- .'
-    - 'pwd; git rev-parse HEAD; git ls-files .gitlab-ci.yml figcraft tools/eye.py; ls -la .gitlab-ci.yml figcraft tools/eye.py; git status --porcelain | head; python3 -c "import tools.ci; print(tools.ci.ROOT)"'
     - 'python3 -m pip install -r requirements.txt'
-    - 'eval "$(ci/provision-engine.sh)"'
-    - 'eval "$(ci/provision-browser.sh)"'
   script:
-    - 'python3 -m tools.ci'
+    - 'rm -rf /tmp/forge-ci && git clone --no-checkout "$CI_PROJECT_DIR" /tmp/forge-ci'
+    - 'cd /tmp/forge-ci && git checkout "$CI_COMMIT_SHA"'
+    - 'cd /tmp/forge-ci && ci/local-ci.sh --no-clone'
   timeout: 1h
