@@ -1,12 +1,14 @@
-stages: [test]
+stages: [qualify]
 
-test:
-  stage: test
-  image: python:3.14-slim
+qualify:
+  stage: qualify
+  image: forge/gnosix-ds-ci:1
+  variables:
+    RUNNER_TEMP: "$CI_PROJECT_DIR/.ci-cache"
   before_script:
-    - apt-get update
-    - apt-get install -y --no-install-recommends git nodejs
-    - python3 -m pip install --upgrade pip
-    - python3 -m pip install -r requirements.txt
+    - 'python3 -m pip install -r requirements.txt'
+    - 'eval "$(ci/provision-engine.sh)"'
+    - 'eval "$(ci/provision-browser.sh)"'
   script:
-    - python3 -m unittest discover -s tests -v
+    - 'python3 -m tools.ci'
+  timeout: 1h

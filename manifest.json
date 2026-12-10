@@ -16,6 +16,11 @@
     },
     {
       "class": "evidence",
+      "path": ".gitlab-ci.yml",
+      "sha256": "1188847eeb6147909de3d6e73e1e5cc7e545c0a267b1cd44b3561274bafa6d0f"
+    },
+    {
+      "class": "evidence",
       "path": "CHANGELOG.md",
       "sha256": "e65669ae528f107d875f660b09bf5f8fe3c62ff29fa917a093fcc766581d9851"
     },
