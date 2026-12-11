@@ -123,6 +123,17 @@
       "test": "Inspect active control/reference surfaces."
     },
     {
+      "id": "CMP-002",
+      "level": "MUST NOT",
+      "domain": "components",
+      "statement": "Mark a selection, a state or an emphasis with a solid colour on one edge of an element — an edge stripe, straight or bent by a radius — under any name. Removing it is not enough: each use takes the sign of what it means.",
+      "applies_to": [
+        "all"
+      ],
+      "observable": "Where you are: the current row is of its content's matter and opens onto it. What is open: the source is the neck of its extrusion. Which one among peers: a ridge raised out of a groove. What is in force: one chip, a state pip before the name. Urgency: a row of chips in the role's colour (AMD-001). An underline stays valid when it is horizontal, under the text and no wider than it; a 1 px hairline that divides two regions marks nothing and stays valid.",
+      "test": "tools/check_edge_stripes.py reads every stylesheet the system ships to the end of its cascade and fails on a side border of 2 px or more, or an inset shadow pushed from one vertical edge without blur; inspect consumers for the five meanings."
+    },
+    {
       "id": "SUR-001",
       "level": "MUST",
       "domain": "surfaces",

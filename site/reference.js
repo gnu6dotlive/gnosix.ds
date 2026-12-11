@@ -241,6 +241,12 @@ const GNOSIX_INDEX = [
   "anchor": "rule-cmp-001"
  },
  {
+  "id": "CMP-002",
+  "kind": "Rule",
+  "title": "Mark a selection, a state or an emphasis with a solid colour on one ed",
+  "anchor": "rule-cmp-002"
+ },
+ {
   "id": "COL-001",
   "kind": "Rule",
   "title": "Read exact approved colors from core/TOKENS.json and generate platform",

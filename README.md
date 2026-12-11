@@ -6,7 +6,7 @@
 inspectable reference scenes that carry one design system from the browser to
 Compose to GPUI — without turning any toolkit into the design system.
 
-`v4.6.0` · MIT · 36 gates, one command
+`v4.6.0` · MIT · 37 gates, one command
 
 </div>
 
@@ -27,7 +27,7 @@ The system is in four tiers, and each one is a file you can read:
 
 | Tier | File | What it holds |
 |---|---|---|
-| Rules | `core/rules.json` | 29 numbered obligations — `COL-001`, `A11Y-001`, `SUR-001` — each with an observable and a test |
+| Rules | `core/rules.json` | 30 numbered obligations — `COL-001`, `A11Y-001`, `SUR-001` — each with an observable and a test |
 | Envelope | `core/ENVELOPE.md` | the shell's composition invariants — compose first and paint once, one curvature authority, a settled pose rebuilt from the canonical state — and what the field's prototype proves of them |
 | Palette & surfaces | `core/TOKENS.json`, `core/SURFACES.json` | the approved colours, the elevation ramps, the spacing steps, the family and the weights |
 | Semantic roles | `core/ROLES.json` | 16 roles — `surface`, `ink`, `accent`, `focus`, `positive` — bound to a token on each substrate |
@@ -291,7 +291,8 @@ the gates stay inside the repository                the surfaces render as the s
 the work's own places are inside the repository     the native profile carries the contract's states
 every scheme keeps the system's guarantees          the register of retractions is honest
 the register of intent is honest                    the consultation suite is what the contract says
-the register of upstream is honest                  test suite
+the register of upstream is honest                  no edge stripe survives the cascade
+test suite
 ```
 
 ### What each gate must say
