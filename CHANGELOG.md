@@ -10,6 +10,19 @@ package states a version is a slot that `tools/version.py` keeps in step, and
 
 ## [Unreleased]
 
+**No edge stripe.** A solid colour on one edge of an element — the accent
+rule on the left of a selected row, bent into a bracket by its radius — is
+prohibited under any name (CMP-002). Removing it is not enough: each use
+says something, and takes the sign of what it says. Where you are, the
+current row is of its content's matter and opens onto it; what is open,
+the source is the neck of its extrusion; which one among peers, a ridge
+raised out of a groove; what is in force, one chip as a state pip; urgency,
+a row of chips in the role's colour (AMD-001). An underline stays valid
+when it is horizontal, under the text and no wider than it. The `selection`
+role no longer names a "structural edge". A new gate reads each shipped
+sheet to the end of its cascade: the field's code block and note still
+write a stripe, and AMD-001 replaces both.
+
 **The chip.** The rule on the left edge of a note and of a code block
 becomes a row of equal triangles, joined and pointing at the content, in
 the element's identity colour; the table of contents points at the entry

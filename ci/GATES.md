@@ -297,4 +297,16 @@ python3 tools/check_upstream.py
 
 Expected: `PASS: the register of upstream holds (4 rails, 4 pins, 1 observations, 1 handoffs)`.
 
+## 36. No edge stripe survives the cascade
+
+```bash
+python3 tools/check_edge_stripes.py
+```
+
+Expected: `PASS: no edge stripe survives the cascade`, then the count of sheets
+read (eight in the repository; the release archive ships fewer). Each shipped
+sheet is read to the end of its cascade (CMP-002): the field's code block
+and note still write a stripe in `gnu6.css`, and AMD-001, appended last,
+replaces both. The frozen legacy copy is not read.
+
 ---

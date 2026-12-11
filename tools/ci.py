@@ -72,6 +72,7 @@ GATES: list[tuple[str, list[str]]] = [
     ("the register of intent is honest", ["tools/check_intent.py"]),
     ("the consultation suite is what the contract says", ["tools/project_reference.py", "--check"]),
     ("the register of upstream is honest", ["tools/check_upstream.py"]),
+    ("no edge stripe survives the cascade", ["tools/check_edge_stripes.py"]),
 ]
 
 # A gate may report that it could not run, rather than that it passed or
