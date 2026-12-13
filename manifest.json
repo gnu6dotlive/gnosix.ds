@@ -857,12 +857,12 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "83577189fd7dad1bfd8e7365a8d147c6d4136af92d7285f78e1930e2fd9a765b"
+      "sha256": "a3ed1ad6f10dec0fee2f5a7c8e075c30975e4d0cc016c48fa71682a715682890"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "e4371a15ff9d94d12c7c022cd9b6feb1f1a8990ae378fb6c4320301aceb8f2d7"
+      "sha256": "a64abe4104ce260daf19891e8a86f386d1ad3dbacfbfe962215281fc3f18802a"
     },
     {
       "class": "evidence",
