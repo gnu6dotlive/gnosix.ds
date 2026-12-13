@@ -681,5 +681,49 @@ class AssetTests(unittest.TestCase):
             self.assertEqual(status["status"], "mapped")
             self.assertIn("native font", " ".join(status["gaps"]).lower())
 
+
+class AgnosixMarkTests(unittest.TestCase):
+    """The Agnosix mark is authored geometry, so it must stay vector-native.
+
+    The three cubes are packaged as exact SVG containers for ratified PNGs; the
+    Agnosix mark is the opposite case. A container that embeds a raster would
+    silently turn it into a second kind of master, and the contract in
+    core/IDENTITY.md would no longer describe what ships.
+    """
+
+    PATH = ROOT / "assets/identity/agnosix-cube.svg"
+
+    def test_mark_is_present_and_vector_native(self):
+        self.assertTrue(self.PATH.is_file())
+        content = self.PATH.read_text()
+        self.assertNotIn("data:image/", content, "the mark must not embed a raster")
+        self.assertNotIn("<image", content)
+        self.assertNotIn("<text", content)
+
+    def test_mark_declares_an_intrinsic_size(self):
+        head = self.PATH.read_text()[:400]
+        self.assertRegex(head, r'\bwidth="(\d+)"')
+        self.assertRegex(head, r'\bheight="(\d+)"')
+        self.assertIn("viewBox=", head)
+
+    def test_mark_keeps_its_three_faces_and_one_dot(self):
+        content = self.PATH.read_text()
+        self.assertEqual(content.count("<path"), 7, "three faces, three seams, one clip silhouette")
+        self.assertEqual(content.count('fill="#F7F3ED"'), 1, "one shellWhite face group")
+        self.assertEqual(content.count('fill="#FF6A00"'), 1, "one signalOrange dot")
+        self.assertEqual(content.count('fill="#111418"'), 2, "anthracite ground and dot ring")
+        self.assertEqual(content.count('stroke="#111418"'), 1, "one anthracite seam group")
+
+    def test_display_crop_is_the_same_artwork(self):
+        """The crop changes the viewBox only: a redraw would be a second master."""
+        master = self.PATH.read_text()
+        crop = (ROOT / "assets/identity/agnosix-mark.svg").read_text()
+        self.assertIn('viewBox="102 102 820 820"', crop)
+        import re
+
+        paths = re.compile(r'<path[^>]*d="([^"]+)"')
+        self.assertEqual(paths.findall(crop), paths.findall(master))
+        self.assertEqual(crop.count("<circle"), master.count("<circle"))
+
 if __name__ == "__main__":
     unittest.main()

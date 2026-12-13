@@ -2,7 +2,7 @@
 
 ## Canonical public names
 
-Use these spellings in user-facing copy and authored reference material: `gnosix`, `gnos.ux`, `gnu6.live`, `gnu.in.labs`, and `gnosix_DS`. Programming-language identifiers may use platform-appropriate casing such as `GnosixColors`; those identifiers are not display-name authority. The retired all-caps dotted spelling must not re-enter current surfaces.
+Use these spellings in user-facing copy and authored reference material: `gnosix`, `gnos.ux`, `agnosix`, `gnu6.live`, `gnu.in.labs`, and `gnosix_DS`. `agnosix` is the web shell and `gnosix` the native desktop; `gnosix/NAMING.md` is the naming authority for the pair. Programming-language identifiers may use platform-appropriate casing such as `GnosixColors`; those identifiers are not display-name authority. The retired all-caps dotted spelling must not re-enter current surfaces.
 
 `core/rules.json` provides stable rule IDs. Interface color tokens remain in `TOKENS.json`; the ratified identity masters below are authored material artwork and are not required to be pixel-flat token swatches.
 
@@ -45,6 +45,32 @@ This is rule `ID-004`. It is a substrate restriction only. It does not permit pe
 `assets/identity/gnosix-ds-mark.png` is the ratified orange / royal-blue / green layered-plate mark used beside the `gnosix_DS` wordmark. `gnosix-ds-mark-master.svg` is an exact pixel-for-pixel SVG wrapper of that master. `gnosix-ds-mark.svg` changes only the SVG viewBox to remove presentation whitespace for UI placement; it does not redraw the artwork.
 
 The mark and the three cubes are distinct identity objects. Do not fuse them into a rainbow cube or substitute Syster for either.
+
+## Agnosix mark
+
+`assets/identity/agnosix-cube.svg` is the mark of Agnosix, the web shell. It is
+authored geometry in system tokens: three flat `shellWhite` rhombi on an
+`anthracite` ground, three anthracite seams meeting at the centre, and one
+`signalOrange` dot at that vertex. The operator selected the cube direction on
+2026-12-13; this file is the authored master.
+
+It is **vector-native**, unlike the three cubes, whose SVG files are exact
+containers for ratified PNGs. The difference is intentional: the cube masters
+are painted artwork that no ratified vector trace has replaced, while the
+Agnosix mark was drawn as geometry from the start. The generated candidate it
+was drawn from is ideation material under `.ci-cache/comfyui/` and is not
+package content.
+
+`assets/identity/agnosix-mark.svg` is a display crop of the same artwork: the
+viewBox is tightened around the cube for small UI slots, and no pixel is
+redrawn. It is the form the shell places in its bar and its About tile; the
+grounded master is the favicon and app icon.
+
+The mark is a fourth identity object, not a variant of the three ratified
+cubes. It carries no glyph, its seams are structural rather than painted, and
+it ships grounded only. It has no alpha variant: the off-white faces would
+vanish on a light substrate, and the inverted treatment that would fix that is
+not authored. Do not recolour it, re-seam it, or substitute it for a cube.
 
 Syster remains a mascot reference under `assets/mascot/`. Artwork defines appearance only; it says nothing about runtime behavior or authority.
 

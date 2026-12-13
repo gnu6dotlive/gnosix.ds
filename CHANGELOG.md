@@ -38,6 +38,15 @@ in the field's components is now written once in
 stays the one the field vendors. The specification of the arrangements is
 measured again from the re-cut sheet.
 
+**The Agnosix mark.** The web shell gets its own identity object,
+`assets/identity/agnosix-cube.svg`: three flat off-white rhombi on a charcoal
+ground, three structural seams, one orange dot at the central vertex. It is
+drawn as geometry rather than packaged as a raster in an SVG container, and it
+is a fourth identity rather than a variant of the three ratified cubes; the
+generated candidate it follows is ideation material and stays outside the
+package. `agnosix-mark.svg` is its display crop. `core/IDENTITY.md` states the
+boundary, including why the mark ships grounded only.
+
 **The README counts right again.** It announced v4.0.0, twenty-two gates and
 fourteen roles; the package was at 4.6.0, the qualification ran thirty-six
 gates and the contract bound sixteen roles, and its list of gates had lost
