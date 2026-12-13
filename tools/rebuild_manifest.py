@@ -70,7 +70,10 @@ def iter_package_files(root: Path) -> list[str]:
     # not part of the package. The local simulation of the runner is the
     # same: it is how the machine proves the run, not what the run is. The
     # document that says what each gate must say is neither, and it travels.
-    skip_files = {".release-proof.json", ".gitlab-ci.yml", "local-ci.sh", "pre-push.sh",
+    # The Dockerfile is CI configuration too: it describes the runner's
+    # image, not a file the package ships.
+    skip_files = {".release-proof.json", ".gitlab-ci.yml", "gnosix-ds.Dockerfile",
+                  "local-ci.sh", "pre-push.sh",
                   "provision-engine.sh", "provision-browser.sh"}
     out = []
     for path in sorted(root.rglob("*")):
