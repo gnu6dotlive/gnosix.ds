@@ -16,5 +16,8 @@ target/
 # The eye's browser and its installed packages. The browser is pinned by
 # the lockfile and provisioned by ci/provision-browser.sh; neither the
 # browser nor the packages are package content.
-.ci-cache/
+# The cache is a symlink to /mnt/sandbox on this machine. A trailing slash
+# matches only directories, so a symlink stayed untracked and the pre-push
+# hook saw a dirty tree. Match the name instead.
+.ci-cache
 qa/eye/node_modules/
