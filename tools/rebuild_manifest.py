@@ -59,13 +59,21 @@ def iter_package_files(root: Path) -> list[str]:
     # manifest hashes.
     # "target" is the Rust build output of the native projection, and a
     # build output is never package content.
-    skip_dirs = {".git", "__pycache__", ".pytest_cache", ".venv", "node_modules", ".DS_Store", "dist", ".github", "figcraft", "handoff", "target", ".ci-cache"}
+    # "docs" holds repository documentation that the release archive does
+    # not carry: tools/release.py packages assets, core, profiles,
+    # references, site, qa, tools and tests. The manifest describes the
+    # package, so hashing a file the archive leaves out would make the two
+    # disagree and fail tests/test_release.py.
+    skip_dirs = {".git", "__pycache__", ".pytest_cache", ".venv", "node_modules", ".DS_Store", "dist", ".github", "figcraft", "handoff", "target", ".ci-cache", "docs"}
 
     # The local release proof is a record of what was proved on this machine,
     # not part of the package. The local simulation of the runner is the
     # same: it is how the machine proves the run, not what the run is. The
     # document that says what each gate must say is neither, and it travels.
-    skip_files = {".release-proof.json", ".gitlab-ci.yml", "local-ci.sh", "pre-push.sh",
+    # The Dockerfile is CI configuration too: it describes the runner's
+    # image, not a file the package ships.
+    skip_files = {".release-proof.json", ".gitlab-ci.yml", "gnosix-ds.Dockerfile",
+                  "local-ci.sh", "pre-push.sh",
                   "provision-engine.sh", "provision-browser.sh"}
     out = []
     for path in sorted(root.rglob("*")):

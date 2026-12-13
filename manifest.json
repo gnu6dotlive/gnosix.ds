@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "e78a68be386d6436eb040e9b5f5510811d478a7646c8c0c182029b0a8065f3b1",
+  "contract_digest": "4e687ceba0831fa7a631e4ef68fab30e52e2f1500b19e4bd704fec08f86a522d",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -12,12 +12,12 @@
     {
       "class": "evidence",
       "path": ".gitignore",
-      "sha256": "a8da3ed5e1fdcd6331b4d31f86495c86e814f14baa856acd2dd82b76791718fd"
+      "sha256": "336b41aabc95ee32f9b2fbeb61a5030953000903521313b74b8b7b3e4b6ef729"
     },
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "232585fc9fa96ebfc66aa98b0e0f5f9a523055e679ffe5292d35b559bdac224d"
+      "sha256": "55e922dc7a7e4d7c6609f168ed0236dbcc05af25ea14675732830b3435b12b9e"
     },
     {
       "class": "evidence",
@@ -371,6 +371,16 @@
     },
     {
       "class": "core",
+      "path": "assets/identity/agnosix-cube.svg",
+      "sha256": "9f709305a79ac782288eca5480c3abb99f86064e69e93d0e81246bddd94c3348"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/agnosix-mark.svg",
+      "sha256": "a0c564e9e8e0c180e3e26cc548cd181c226b4b5a3b864215710db2ecbe1da50f"
+    },
+    {
+      "class": "core",
       "path": "assets/identity/gnosix-cube-alpha.png",
       "sha256": "af177020fb05dd726638de592c1241105ea7e4c3a0eb3532f4c646bda4b0cff4"
     },
@@ -492,7 +502,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "ca783706273faa0911e8776041068985fdbd1c1617b4a700ce3c680b9e79560b"
+      "sha256": "c79c7b749d156ea3b8b0bec654c626917e08f8cbd1f58edf1fe1b6cc69837a5d"
     },
     {
       "class": "core",
@@ -847,12 +857,12 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "83577189fd7dad1bfd8e7365a8d147c6d4136af92d7285f78e1930e2fd9a765b"
+      "sha256": "a3ed1ad6f10dec0fee2f5a7c8e075c30975e4d0cc016c48fa71682a715682890"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "e4371a15ff9d94d12c7c022cd9b6feb1f1a8990ae378fb6c4320301aceb8f2d7"
+      "sha256": "a64abe4104ce260daf19891e8a86f386d1ad3dbacfbfe962215281fc3f18802a"
     },
     {
       "class": "evidence",
@@ -1007,7 +1017,7 @@
     {
       "class": "evidence",
       "path": "site/reference.html",
-      "sha256": "b107d1b2b38ff86b553cc128b4d226a1176d64f436cfb926bb269f36969f1dff"
+      "sha256": "36d9dad180282ea83aae501e2c2701ee99397a11f8456474c8b925256225050c"
     },
     {
       "class": "evidence",
@@ -1042,7 +1052,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "2e68c61b07404b22170a67a717eb5a5a1f679fc26fa5caa34bb7c871a58f36e0"
+      "sha256": "46980e75f72aad0690b6d2b7fea3b2ae6b62396105a9d4706e60fd223707f9b0"
     },
     {
       "class": "evidence",
@@ -1287,7 +1297,7 @@
     {
       "class": "evidence",
       "path": "tools/rebuild_manifest.py",
-      "sha256": "87afa0e728c04a1643dc3bcfeb1a6c6926082573f29c264e8bf81362a76885c4"
+      "sha256": "ac00a4ae0f2de2fcdb3e852f412fc1bb6648e6d036e122c5563f308c93cb85c9"
     },
     {
       "class": "evidence",

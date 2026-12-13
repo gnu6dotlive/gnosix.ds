@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Agnosix — cube mark</title>
+  <desc>Vector-native identity mark for the Agnosix web shell: three flat off-white rhombi on a charcoal ground, three charcoal seams meeting at the centre, and one orange dot at that vertex. Authored as geometry; not a trace of a generated raster and not a variant of the three ratified cubes.</desc>
+  <clipPath id="agnosix-silhouette">
+    <path d="M512 120 851 316 851 708 512 904 173 708 173 316Z"/>
+  </clipPath>
+  <rect width="1024" height="1024" fill="#111418"/>
+  <g fill="#F7F3ED">
+    <path d="M512 120 851 316 512 512 173 316Z"/>
+    <path d="M173 316 512 512 512 904 173 708Z"/>
+    <path d="M851 316 851 708 512 904 512 512Z"/>
+  </g>
+  <g clip-path="url(#agnosix-silhouette)" stroke="#111418" stroke-width="26">
+    <path d="M512 512 173 316"/>
+    <path d="M512 512 851 316"/>
+    <path d="M512 512 512 904"/>
+  </g>
+  <circle cx="512" cy="512" r="58" fill="#111418"/>
+  <circle cx="512" cy="512" r="30" fill="#FF6A00"/>
+</svg>
