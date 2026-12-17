@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "4e687ceba0831fa7a631e4ef68fab30e52e2f1500b19e4bd704fec08f86a522d",
+  "contract_digest": "d4ea245492b7bf0b0bf8ffe2b3b7eb76e35701cdf32371de6bcaecc4f9de36ee",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "55e922dc7a7e4d7c6609f168ed0236dbcc05af25ea14675732830b3435b12b9e"
+      "sha256": "f37ebe228b64f873a073eb66de8ed2c588ffbf9690324f202a119b58d10dc0dd"
     },
     {
       "class": "evidence",
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "78f92f9189d3bbbd045e2647c385021af76cd5e7e7aba545e658c1ef2dc0a412"
+      "sha256": "096dd0b4a660bcba68a5144ceed23db47e99f7b20e0baa2bff9f53956a663970"
     },
     {
       "class": "evidence",
@@ -552,7 +552,7 @@
     {
       "class": "core",
       "path": "core/rules.json",
-      "sha256": "e61c388ff5bad523563087c8e83795f37729f044a3c5882bc660db5598e462b5"
+      "sha256": "6449028bffb03f089ed7207f0ab3d24cad4debd91af17b9a58acad8efd029deb"
     },
     {
       "class": "core",
@@ -857,12 +857,12 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "a3ed1ad6f10dec0fee2f5a7c8e075c30975e4d0cc016c48fa71682a715682890"
+      "sha256": "fc653b33e31f9798dc08ace4aac8a193dd557935ecf0000578867cd7641790a0"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "a64abe4104ce260daf19891e8a86f386d1ad3dbacfbfe962215281fc3f18802a"
+      "sha256": "cbbab3f0ea00dcc5cba6551231a8fea146e9e5af6ea684c5d0ca6296e353de48"
     },
     {
       "class": "evidence",
@@ -1017,12 +1017,12 @@
     {
       "class": "evidence",
       "path": "site/reference.html",
-      "sha256": "36d9dad180282ea83aae501e2c2701ee99397a11f8456474c8b925256225050c"
+      "sha256": "4f7c22e7bb0d6e530d018436e482f0690d5aeff97fc669ab35b9e7a9e164c0b1"
     },
     {
       "class": "evidence",
       "path": "site/reference.js",
-      "sha256": "6cc7f3c2ad7ce9d950acd576714685b1145c75260c2fac9e3c2193574a9e9634"
+      "sha256": "d95c70d2d65378247e2557a8bacc54bc0548540b84ebde00ea893549d29a9f48"
     },
     {
       "class": "evidence",

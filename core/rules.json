@@ -322,6 +322,17 @@
       "test": "Declare a scheme that derives an ink from an unknown ground and run tools/audit_scheme.py. A floor under the pairing's minimum fails, and a clamped derivation with no deviation fails."
     },
     {
+      "id": "SUR-012",
+      "level": "MUST",
+      "domain": "surfaces",
+      "statement": "A surface exists by a stated decision. It declares what it is for and the decision it replaces; a new surface is a decided change, never an accretion of options, and a value that is not the user's to choose is a design default or a token, not a setting.",
+      "applies_to": [
+        "all"
+      ],
+      "observable": "Every surface names its purpose and the user decision it carries. A product's settings are pages by subject with few controls that matter first; a surface has no catch-all page of implementation values, and a control whose value the user would not change is a fixed default or a design token.",
+      "test": "Review each surface's declaration and its settings pages: a surface that names no decision it replaces, an advanced catch-all page, or a setting that restates a design constant fails the review."
+    },
+    {
       "id": "COL-006",
       "level": "MUST",
       "domain": "color",

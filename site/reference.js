@@ -397,6 +397,12 @@ const GNOSIX_INDEX = [
   "anchor": "rule-sur-011"
  },
  {
+  "id": "SUR-012",
+  "kind": "Rule",
+  "title": "A surface exists by a stated decision. It declares what it is for and ",
+  "anchor": "rule-sur-012"
+ },
+ {
   "id": "TYP-001",
   "kind": "Rule",
   "title": "Use Space Grotesk as the primary family for interface and authored ref",
