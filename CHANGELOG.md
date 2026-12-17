@@ -10,6 +10,14 @@ package states a version is a slot that `tools/version.py` keeps in step, and
 
 ## [Unreleased]
 
+**A surface exists by a stated decision (SUR-012).** A surface declares
+what it is for and the decision it replaces; a new surface is a decided
+change, never an accretion of options. A value that is not the user's to
+choose is a design default or a token, not a setting: settings are pages
+by subject with few controls that matter first, and no catch-all page of
+implementation values. The rule is held by review, as the identity rules
+are; the count of obligations in the README follows.
+
 **No edge stripe.** A solid colour on one edge of an element — the accent
 rule on the left of a selected row, bent into a bracket by its radius — is
 prohibited under any name (CMP-002). Removing it is not enough: each use
