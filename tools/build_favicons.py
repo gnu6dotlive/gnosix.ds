@@ -32,7 +32,7 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-MARK = ROOT / "assets" / "identity" / "gnosix-ds-mark.png"
+MARK = ROOT / "assets" / "identity" / "v1" / "gnosix-ds-mark.png"
 SITE = ROOT / "site"
 
 # Must match the viewBox declared for gnosix-ds-mark.svg in tools/rebuild_svg_wrappers.py.

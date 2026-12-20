@@ -489,7 +489,7 @@ def build_web_page(ctx: Ctx, script: Script, source: Path, colour: dict, mains: 
     # The identity master, the alpha variant, on the other substrate. This
     # is ID-004 in practice: the alpha master is sanctioned on a neutral
     # substrate, and pure white is one.
-    image = script.add("file.import", path="assets/identity/gnosix-cube-alpha.png")
+    image = script.add("file.import", path="assets/identity/v1/gnosix-cube-alpha.png")
     script.add("object.rename", ids=[script.ref(image)], name="Identity / gnosix")
     script.add("node.reparent", ids=[script.ref(image)], parent=board)
     script.add("node.set", ids=[script.ref(image)],
@@ -862,7 +862,7 @@ def build_components_page(ctx: Ctx, script: Script, manifest: dict, colour: dict
                      fill=substrate or colour["pureWhite"], radius=12)
         script.add("node.set", ids=[script.ref(cell)], props={"strokes": [
             {"type": "solid", "color": colour["hairline"], "strokeWeight": 1}]})
-        image = script.add("file.import", path=f"assets/identity/{filename}")
+        image = script.add("file.import", path=f"assets/identity/v1/{filename}")
         script.add("object.rename", ids=[script.ref(image)], name=label)
         script.add("node.reparent", ids=[script.ref(image)], parent=script.ref(cell))
         script.add("node.set", ids=[script.ref(image)], props={"x": 8, "y": 8,

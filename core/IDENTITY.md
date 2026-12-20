@@ -8,9 +8,9 @@ Use these spellings in user-facing copy and authored reference material: `gnosix
 
 | Identity | Semantic color family | Dark face | Symbol | Ratified master | Exact SVG container | Alpha master |
 |---|---|---|---|---|---|---|
-| gnosix | Signal Orange | right | `>_` | `assets/identity/gnosix-cube.png` | `assets/identity/gnosix-cube.svg` | `assets/identity/gnosix-cube-alpha.png` |
-| gnu6.live | Royal Blue | left | `>$` | `assets/identity/gnu6-live-cube.png` | `assets/identity/gnu6-live-cube.svg` | `assets/identity/gnu6-live-cube-alpha.png` |
-| gnu.in.labs | Beret Green | top | `>#` | `assets/identity/gnuinlabs-cube.png` | `assets/identity/gnuinlabs-cube.svg` | `assets/identity/gnuinlabs-cube-alpha.png` |
+| gnosix | Signal Orange | right | `>_` | `assets/identity/v1/gnosix-cube.png` | `assets/identity/v1/gnosix-cube.svg` | `assets/identity/v1/gnosix-cube-alpha.png` |
+| gnu6.live | Royal Blue | left | `>$` | `assets/identity/v1/gnu6-live-cube.png` | `assets/identity/v1/gnu6-live-cube.svg` | `assets/identity/v1/gnu6-live-cube-alpha.png` |
+| gnu.in.labs | Beret Green | top | `>#` | `assets/identity/v1/gnuinlabs-cube.png` | `assets/identity/v1/gnuinlabs-cube.svg` | `assets/identity/v1/gnuinlabs-cube-alpha.png` |
 
 The three cube PNG files are the **ratified visual masters**. Preserve each image as authored: topology, dark-face assignment, glyph scale, material response, highlight, edge treatment and local color modulation belong to the artwork. Do not regenerate a cube from tokens, reconstruct its glyph with live text, perspective-transform the glyph, or normalize the three masters into a synthetic shared geometry. The semantic color-family names above connect the marks to the wider system; they do not imply that every painted pixel equals the flat base token.
 
@@ -42,7 +42,7 @@ This is rule `ID-004`. It is a substrate restriction only. It does not permit pe
 
 ## gnosix_DS mark
 
-`assets/identity/gnosix-ds-mark.png` is the ratified orange / royal-blue / green layered-plate mark used beside the `gnosix_DS` wordmark. `gnosix-ds-mark-master.svg` is an exact pixel-for-pixel SVG wrapper of that master. `gnosix-ds-mark.svg` changes only the SVG viewBox to remove presentation whitespace for UI placement; it does not redraw the artwork.
+`assets/identity/v1/gnosix-ds-mark.png` is the ratified orange / royal-blue / green layered-plate mark used beside the `gnosix_DS` wordmark. `gnosix-ds-mark-master.svg` is an exact pixel-for-pixel SVG wrapper of that master. `gnosix-ds-mark.svg` changes only the SVG viewBox to remove presentation whitespace for UI placement; it does not redraw the artwork.
 
 The mark and the three cubes are distinct identity objects. Do not fuse them into a rainbow cube or substitute Syster for either.
 

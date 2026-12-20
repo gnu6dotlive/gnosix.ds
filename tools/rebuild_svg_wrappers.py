@@ -27,7 +27,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IDENTITY = ROOT / "assets" / "identity"
+IDENTITY = ROOT / "assets" / "identity" / "v1"
 
 # stem -> (png it wraps, intrinsic width, intrinsic height, viewBox)
 WRAPPERS = {

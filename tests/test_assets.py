@@ -7,12 +7,14 @@ from PIL import Image
 from tools.check_fonts import font_has_glyphs
 
 ROOT = Path(__file__).resolve().parents[1]
+# The v1 masters, retired on 2026-12-20 and kept as provenance (core/IDENTITY.md).
+V1 = ROOT / "assets/identity/v1"
 
 RATIFIED = {
-    "gnosix-cube.png": "c5b5d61ac2bb71211bd1caf18fb5b0a1dca2e18c5e96cf4ea74d27561ed42958",
-    "gnu6-live-cube.png": "20f6a4970d4375851738b9a0ef6ec0ddce36803f0fb001657bd0337b3d87b858",
-    "gnuinlabs-cube.png": "45e6c00f4a845c2291fd95c8b1e75ebb0d24dfee2b7a44294cd14e96301e8896",
-    "gnosix-ds-mark.png": "72d6c8264deff81f3b7f535d063086204cc03921eee3fee804c5f3f7e1b4aaa9",
+    "gnosix-cube.png": "d6a793e216bb769bc78363b5f8f160b8a214bc753d3c97a10ac1be3c7c9580ca",
+    "gnu6-live-cube.png": "6a5eb9c565545159737176bfe296652f162dd66a215cebafb36427bb5c5544ab",
+    "gnuinlabs-cube.png": "b4a46ce6f06831833714588d339ab18eaacf6b0df28455fc5c193b7538ec4241",
+    "gnosix-ds-mark.png": "727afdec15b345dfe5ac26435a6b523617645448c13cc6a20cb724573fd2a274",
 }
 
 # V3.4.1 compositing variants. Ratified in their own right: packaged and hashed, so ID-003's
@@ -62,7 +64,7 @@ class AssetTests(unittest.TestCase):
     def test_ratified_identity_masters_are_byte_exact(self):
         for name, expected in RATIFIED.items():
             with self.subTest(name=name):
-                path = ROOT / "assets/identity" / name
+                path = V1 / name
                 self.assertTrue(path.is_file())
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), expected)
                 with Image.open(path) as im:
@@ -71,7 +73,7 @@ class AssetTests(unittest.TestCase):
 
     def test_exact_svg_containers_embed_ratified_png(self):
         for stem in IDENTITY_SVGS:
-            content = (ROOT / "assets/identity" / f"{stem}.svg").read_text()
+            content = (V1 / f"{stem}.svg").read_text()
             self.assertIn("data:image/png;base64,", content)
             self.assertNotIn("<text", content)
 
@@ -99,7 +101,7 @@ class AssetTests(unittest.TestCase):
         pattern = re.compile(r"data:image/png;base64,([A-Za-z0-9+/=]+)")
         for stem, png_name in expected_png.items():
             with self.subTest(stem=stem):
-                content = (ROOT / "assets/identity" / f"{stem}.svg").read_text()
+                content = (V1 / f"{stem}.svg").read_text()
                 payloads = pattern.findall(content)
                 self.assertEqual(
                     len(payloads), 1,
@@ -108,7 +110,7 @@ class AssetTests(unittest.TestCase):
                 self.assertNotIn("xlink:href", content, f"{stem}.svg keeps a duplicate href")
                 self.assertEqual(
                     base64.b64decode(payloads[0]),
-                    (ROOT / "assets/identity" / png_name).read_bytes(),
+                    (V1 / png_name).read_bytes(),
                     f"{stem}.svg does not embed the current {png_name}",
                 )
 
@@ -120,7 +122,7 @@ class AssetTests(unittest.TestCase):
 
         for stem in IDENTITY_SVGS:
             with self.subTest(stem=stem):
-                head = (ROOT / "assets/identity" / f"{stem}.svg").read_text()[:400]
+                head = (V1 / f"{stem}.svg").read_text()[:400]
                 width = re.search(r'\bwidth="(\d+)"', head)
                 height = re.search(r'\bheight="(\d+)"', head)
                 self.assertIsNotNone(width, f"{stem}.svg declares no width")
@@ -132,7 +134,7 @@ class AssetTests(unittest.TestCase):
     def test_alpha_masters_are_byte_exact(self):
         for name, expected in ALPHA.items():
             with self.subTest(name=name):
-                path = ROOT / "assets/identity" / name
+                path = V1 / name
                 self.assertTrue(path.is_file())
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), expected)
                 with Image.open(path) as im:
@@ -148,8 +150,8 @@ class AssetTests(unittest.TestCase):
         """
         for alpha_name, opaque_name in ALPHA_PAIRS.items():
             with self.subTest(pair=(alpha_name, opaque_name)):
-                with Image.open(ROOT / "assets/identity" / alpha_name) as alpha_im:
-                    with Image.open(ROOT / "assets/identity" / opaque_name) as opaque_im:
+                with Image.open(V1 / alpha_name) as alpha_im:
+                    with Image.open(V1 / opaque_name) as opaque_im:
                         self.assertEqual(alpha_im.size, opaque_im.size)
                         alpha_px = alpha_im.convert("RGBA").load()
                         opaque_px = opaque_im.convert("RGB").load()
@@ -193,8 +195,8 @@ class AssetTests(unittest.TestCase):
         field = None
         for alpha_name, opaque_name in ALPHA_PAIRS.items():
             with self.subTest(pair=(alpha_name, opaque_name)):
-                rgba = _load_rgba(ROOT / "assets/identity" / alpha_name)
-                opaque = _load_rgb(ROOT / "assets/identity" / opaque_name)
+                rgba = _load_rgba(V1 / alpha_name)
+                opaque = _load_rgb(V1 / opaque_name)
                 alpha = rgba.getchannel("A")
                 band_mask = alpha.point(lambda value: 255 if 0 < value < 255 else 0)
                 band_coords = [
@@ -234,7 +236,7 @@ class AssetTests(unittest.TestCase):
         """
         for alpha_name in ALPHA:
             with self.subTest(asset=alpha_name):
-                alpha = _load_rgba(ROOT / "assets/identity" / alpha_name).getchannel("A")
+                alpha = _load_rgba(V1 / alpha_name).getchannel("A")
                 levels = {value for value in alpha.getdata() if 0 < value < 255}
                 self.assertGreater(
                     len(levels), 32,
@@ -401,7 +403,7 @@ class AssetTests(unittest.TestCase):
         opaque pixel has been repainted, which a redraw or a regrade would change by far
         more than this.
         """
-        with Image.open(ROOT / "assets/identity/gnosix-ds-mark.png") as handle:
+        with Image.open(V1 / "gnosix-ds-mark.png") as handle:
             mark = handle.convert("RGB")
         crop = mark.crop((250, 205, 1000, 955))
         with Image.open(ROOT / "site/favicon-32.png") as handle:
@@ -598,7 +600,7 @@ class AssetTests(unittest.TestCase):
 
         for name in ALPHA:
             with self.subTest(asset=name):
-                self.assertIn(f"assets/identity/{name}", html,
+                self.assertIn(f"assets/identity/v1/{name}", html,
                               f"the site never places {name}")
 
         self.assertIn('id="compositing"', html)

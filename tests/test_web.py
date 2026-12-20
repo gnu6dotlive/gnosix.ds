@@ -94,10 +94,10 @@ class WebTests(unittest.TestCase):
 
     def test_ratified_identity_assets_are_used_by_site(self):
         html = (ROOT / "site/index.html").read_text()
-        self.assertIn('../assets/identity/gnosix-ds-mark.svg', html)
-        self.assertIn('../assets/identity/gnosix-cube.png', html)
-        self.assertIn('../assets/identity/gnu6-live-cube.png', html)
-        self.assertIn('../assets/identity/gnuinlabs-cube.png', html)
+        self.assertIn('../assets/identity/v1/gnosix-ds-mark.svg', html)
+        self.assertIn('../assets/identity/v1/gnosix-cube.png', html)
+        self.assertIn('../assets/identity/v1/gnu6-live-cube.png', html)
+        self.assertIn('../assets/identity/v1/gnuinlabs-cube.png', html)
 
     def test_native_profile_and_projection_matrix_are_linked(self):
         html = (ROOT / "site/index.html").read_text()
@@ -116,10 +116,10 @@ class WebTests(unittest.TestCase):
 
     def test_web_demo_lays_out_components_and_identity_assets(self):
         html = (ROOT / "profiles/web/demo.html").read_text()
-        self.assertIn('../../assets/identity/gnosix-ds-mark.svg', html)
-        self.assertIn('../../assets/identity/gnosix-cube.png', html)
-        self.assertIn('../../assets/identity/gnu6-live-cube.png', html)
-        self.assertIn('../../assets/identity/gnuinlabs-cube.png', html)
+        self.assertIn('../../assets/identity/v1/gnosix-ds-mark.svg', html)
+        self.assertIn('../../assets/identity/v1/gnosix-cube.png', html)
+        self.assertIn('../../assets/identity/v1/gnu6-live-cube.png', html)
+        self.assertIn('../../assets/identity/v1/gnuinlabs-cube.png', html)
         self.assertIn('component layout', html.lower())
 
     def test_canonical_public_nomenclature(self):
