@@ -2,7 +2,7 @@ stages: [qualify]
 
 qualify:
   stage: qualify
-  image: forge/gnosix-ds-ci:1
+  image: forge/gnosix-ds-ci:2
   variables:
     GIT_STRATEGY: clone
     GIT_DEPTH: "0"

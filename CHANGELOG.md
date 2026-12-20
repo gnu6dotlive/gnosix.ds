@@ -33,6 +33,8 @@ are unchanged, by decision: brand is not interface, and any later alignment
 is decided token by token; how they differ from the v2 tones is recorded in
 `assets/identity/palette.json`. The package's
 own demonstration surfaces still show v1, and move in the next change.
+The qualification image is revision 2 (`forge/gnosix-ds-ci:2`): it adds
+rsvg-convert, so the favicon gate renders on the forge instead of skipping.
 
 **The Agnosix mark is the hand.** `assets/identity/agnosix-hand.svg` replaces
 the cube: three off-white cards on a charcoal ground, a crescent and a star on
