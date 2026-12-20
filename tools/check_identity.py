@@ -18,7 +18,9 @@ hold instead:
   tones (assets/identity/palette.json), and the dark face sits where the brand says: right for gnosix,
   left for gnu6.live, top for gnu.in.labs (ID-001);
 - a logotype writes its name in the prompt white or the terminal colour,
-  never in the colour of the brand.
+  never in the colour of the brand;
+- the record of how the v2 tones differ from the interface tokens still
+  quotes the tokens as they are.
 
 The PNG files left in the identity tree (the retired v1 masters and the
 guide's plates) are held to the same rule about provenance: a PNG may
@@ -183,6 +185,29 @@ def logo_problems() -> list[str]:
     return out
 
 
+def token_record_problems() -> list[str]:
+    """The record of how the v2 tones differ from the tokens must not rot.
+
+    The tokens stay as they are until the operator decides; if they change,
+    the record has to change with them, or it would describe a difference
+    that no longer exists.
+    """
+    out = []
+    tokens = json.loads((ROOT / "core" / "TOKENS.json").read_text(encoding="utf-8"))["color"]
+    tones = {f"{brand}.{tone}": value for brand, entry in TONES.items()
+             for tone, value in entry.items()}
+    tones.update({f"neutrals.{name}": value for name, value in _entries("neutrals").items()})
+    for name, entry in _entries("token_differences").items():
+        _, family, step = name.split(".")
+        if tokens.get(family, {}).get(step) != entry["token"]:
+            out.append(f"palette.json: {name} is no longer {entry['token']} in core/TOKENS.json")
+        quoted = entry["v2"] if isinstance(entry["v2"], list) else [entry["v2"]]
+        named = [tones.get(key.strip()) for key in entry["tone"].split(",")]
+        if quoted != named:
+            out.append(f"palette.json: {name} quotes {quoted}, the tones it names are {named}")
+    return out
+
+
 def provenance_problems() -> list[str]:
     out = []
     for path in sorted(IDENTITY.rglob("*")):
@@ -206,7 +231,8 @@ def provenance_problems() -> list[str]:
 
 
 def main() -> int:
-    problems = master_problems() + logo_problems() + provenance_problems()
+    problems = (master_problems() + logo_problems() + token_record_problems()
+                + provenance_problems())
     if problems:
         for problem in problems:
             print(f"FAIL: {problem}")

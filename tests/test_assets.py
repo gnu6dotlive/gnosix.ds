@@ -796,6 +796,7 @@ class IdentityV2Tests(unittest.TestCase):
         self.assertEqual(sorted(check_identity.MASTERS), sorted(self.MASTERS))
         self.assertEqual(check_identity.master_problems(), [])
         self.assertEqual(check_identity.logo_problems(), [])
+        self.assertEqual(check_identity.token_record_problems(), [])
         self.assertEqual(check_identity.provenance_problems(), [])
 
     def test_masters_are_vector_native(self):

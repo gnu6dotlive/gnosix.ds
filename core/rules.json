@@ -10,7 +10,7 @@
         "all"
       ],
       "observable": "Orange/right/>_; blue/left/>$; green/top/>#; accepted master appearance remains unchanged.",
-      "test": "Verify the packaged PNG masters against their ratified SHA-256 hashes and inspect the site/reference usage."
+      "test": "Verify the packaged masters against their recorded SHA-256 hashes, the dark face of each small master (tools/check_identity.py), and inspect the site/reference usage."
     },
     {
       "id": "ID-002",

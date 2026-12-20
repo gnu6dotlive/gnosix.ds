@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "e5deaeb49444ee650dc97f701b3848ee85881cf57e506bc5d14ef15c0368840e",
+  "contract_digest": "dc630e827b91e22920e09c497a2ebe411ae93c9d2fd6af0b911bbb005f734e48",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "8b9a3adbbd029d5e30f1f1e26993c8906be8781849295aceb5f9649712b725a5"
+      "sha256": "76fa7309b59303b96ffded73b48d5a2414c4945a7ba97211e3c51869aba4c077"
     },
     {
       "class": "evidence",
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "35447e5230ae8ce9b6026d36aa98701c2da080916dcea51ac0276e45fa0cd289"
+      "sha256": "8aa4a1913e4881c09d03422d439a41d9c3f82ac20efcb6611ba35e4fa2bec67c"
     },
     {
       "class": "evidence",
@@ -52,7 +52,7 @@
     {
       "class": "evidence",
       "path": "assets/LICENSES.md",
-      "sha256": "aa5d48cbe2de52d9f3a3c8723e4769b2d6d09338c930d7ce49a72e9a88632b26"
+      "sha256": "b3d720a8af9ece9f876ce032000b424f2df3430d83cf333a06cf1a5507907f14"
     },
     {
       "class": "core",
@@ -471,6 +471,11 @@
     },
     {
       "class": "reference",
+      "path": "assets/identity/guide/README.md",
+      "sha256": "ef12bd4ca2cdefaa99f4610a6db2bac364f64d1be1a0caa9c43cc48d028cec2c"
+    },
+    {
+      "class": "reference",
       "path": "assets/identity/guide/construction.svg",
       "sha256": "fc9cb5133c8ecada811ced8cbd5befd4bfbd56b1e2aed6b973a6201abac455bd"
     },
@@ -617,7 +622,7 @@
     {
       "class": "core",
       "path": "assets/identity/palette.json",
-      "sha256": "2ae3a6e28e31f14d7e71ca62d7a07be4e57495acc003ef25a4b0dd75305e33de"
+      "sha256": "160709f8e21917d694dfb2a6ba40755b013a48564e15ef40b1e4948504d89bd3"
     },
     {
       "class": "core",
@@ -742,7 +747,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "90e2bfe6825f1af9aeef9c2c4dda763cf255ddf6e8c4112b87b4306284bf9fc8"
+      "sha256": "3f4402f26c03a130736141e8366839f71089e37bda0382d2e3b4261aeb05729f"
     },
     {
       "class": "core",
@@ -792,7 +797,7 @@
     {
       "class": "core",
       "path": "core/rules.json",
-      "sha256": "6449028bffb03f089ed7207f0ab3d24cad4debd91af17b9a58acad8efd029deb"
+      "sha256": "d5e73f5e49e884edfa96f5dfb497bcfab281721f2444b139c2db9a23c01e6ae8"
     },
     {
       "class": "core",
@@ -1097,12 +1102,12 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "fc653b33e31f9798dc08ace4aac8a193dd557935ecf0000578867cd7641790a0"
+      "sha256": "33e76c965d5a107a72048bb3de1f8a63724ce0b3ae0658af9477d438f4698951"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "cbbab3f0ea00dcc5cba6551231a8fea146e9e5af6ea684c5d0ca6296e353de48"
+      "sha256": "ca98b0e0d84403ebebfd1c4c77a9ac6175d671b2605cf21bd71d47f5280bd21a"
     },
     {
       "class": "evidence",
@@ -1257,7 +1262,7 @@
     {
       "class": "evidence",
       "path": "site/reference.html",
-      "sha256": "7eb4fa280ab38bfc0d8fbf4ba14e8760abfc34a0f8aed34a344f18b144746767"
+      "sha256": "f93cb690e7f7a5602d271c736859ca72f4637d609cf05ad5dc0330fb9c6a0429"
     },
     {
       "class": "evidence",
@@ -1292,7 +1297,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "802a46707fefca8a4d7c4ef92f5bbd55a7167d4687bedd62190d84285ab8ab12"
+      "sha256": "9d3b049e92510316fa457ef3aeef323f544269ecd69622f3a6752d429439caf8"
     },
     {
       "class": "evidence",
@@ -1422,7 +1427,7 @@
     {
       "class": "evidence",
       "path": "tools/check_identity.py",
-      "sha256": "1f9c7e4f0aa880e22b08d47bdbb987a68df56b180799a16e33e7e4e892771f80"
+      "sha256": "5eb68572abfc4fa8023f24964ab07eeab66f1adad170188fe28bfa7f85d0c948"
     },
     {
       "class": "evidence",

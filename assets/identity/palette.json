@@ -269,5 +269,66 @@
       "#F06A10",
       "#FF8A2E"
     ]
+  },
+  "token_differences": {
+    "about": "The v2 tones against the interface tokens of core/TOKENS.json, reading light/base/shadow as 300/base/700. The tokens are unchanged; whether they follow the v2 tones is the operator's decision. The step mapping is a reading, not a statement of the guide.",
+    "color.signalOrange.300": {
+      "token": "#FF8E40",
+      "v2": "#FF8A2E",
+      "tone": "gnosix-cube.clair"
+    },
+    "color.signalOrange.base": {
+      "token": "#FF6A00",
+      "v2": "#F06A10",
+      "tone": "gnosix-cube.base"
+    },
+    "color.signalOrange.700": {
+      "token": "#C95400",
+      "v2": "#C24E0A",
+      "tone": "gnosix-cube.ombre"
+    },
+    "color.royalBlue.300": {
+      "token": "#87A0F4",
+      "v2": "#6386F0",
+      "tone": "gnu6-live-cube.clair"
+    },
+    "color.royalBlue.base": {
+      "token": "#4169E1",
+      "v2": "#4068DD",
+      "tone": "gnu6-live-cube.base"
+    },
+    "color.royalBlue.700": {
+      "token": "#2446A8",
+      "v2": "#2E50BF",
+      "tone": "gnu6-live-cube.ombre"
+    },
+    "color.beretGreen.300": {
+      "token": "#8DA982",
+      "v2": "#7CB766",
+      "tone": "gnuinlabs-cube.clair"
+    },
+    "color.beretGreen.base": {
+      "token": "#5F7F52",
+      "v2": "#5C9A45",
+      "tone": "gnuinlabs-cube.base"
+    },
+    "color.beretGreen.700": {
+      "token": "#455F3D",
+      "v2": "#457B35",
+      "tone": "gnuinlabs-cube.ombre"
+    },
+    "color.neutral.anthracite": {
+      "token": "#111418",
+      "v2": [
+        "#0B0E12",
+        "#1E2228"
+      ],
+      "tone": "neutrals.fondNuit, neutrals.terminal"
+    },
+    "color.neutral.shellWhite": {
+      "token": "#F7F3ED",
+      "v2": "#F4F6F8",
+      "tone": "neutrals.blancInvite"
+    }
   }
 }

@@ -426,19 +426,20 @@ SHA-256.
 
 ### Identity
 
-The ratified `gnosix`, `gnu6.live` and `gnu.in.labs` cube images are the
-visual masters, and the ratified overlapping orange / Royal Blue / green
-plate mark is unchanged.
+The identity is v2 (operator, 2026-12-20): one cube, one door, one prompt.
+`gnosix` (orange, dark right face, `>_`), `gnu6.live` (blue, dark left face,
+`>$`) and `gnu.in.labs` (green, dark top face, `>#`) are the same cube in
+three colours, and the `gnosix_DS` mark is a stack of three plates of it.
+The masters are native vectors in `assets/identity/`, in three sizes — full
+(256 px and up), mid (48 to 255 px) and small (16 to 47 px) — opaque or
+transparent (`-alpha`); sixteen logotypes sit in `assets/identity/logos/`
+and the guide's plates in `assets/identity/guide/`. Per `ID-004` a
+transparent master goes on a neutral substrate only; over Signal Orange,
+Royal Blue or Beret Green the opaque master is used.
 
-One **alpha compositing variant** per identity ships as `*-cube-alpha.png`
-plus an exact-fidelity SVG wrapper. These are the same artwork with the
-authored dark field carried as alpha: the RGB of every fully opaque pixel is
-byte-identical to the corresponding opaque master, and the asset suite
-verifies that rather than asserting it. The edge pixels are straight alpha —
-the subject colour at true coverage, not a premultiplied blend. Per `ID-004`
-they are sanctioned on neutral substrates only. Over Signal Orange, Royal
-Blue or Beret Green the opaque master is used, because a chromatic substrate
-would collapse the cube's dark faces into the brand hue.
+The v1 masters — painted rasters in exact-fidelity SVG containers, with
+their straight-alpha compositing variants — stay in `assets/identity/v1/` as
+provenance, still held byte-exact. `core/IDENTITY.md` is the contract.
 
 ### Motion
 
