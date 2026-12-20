@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "66e0584a5cf013460eecc236a8bfb14ec3c28b7e9167431e2ddc91927214ee0e",
+  "contract_digest": "8964c12defe23437fdcaab0336396984e69191f0d4926dfc9749a7c920c7c767",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -388,6 +388,231 @@
       "class": "core",
       "path": "assets/identity/agnosix-mark.svg",
       "sha256": "a0c564e9e8e0c180e3e26cc548cd181c226b4b5a3b864215710db2ecbe1da50f"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-cube-alpha.svg",
+      "sha256": "b4f820825f3d0f1a0460c0ec0113ac181af2097ed80ed3aea030371c20442b8c"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-cube-mid-alpha.svg",
+      "sha256": "7901d6eda96c850075166ebf2fb44fc31e34a719d84d69b5a3923c3182403fe1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-cube-small-alpha.svg",
+      "sha256": "a79d9855257a9459cd86a728f5a695713b6ea35686f4d4ec11194e3673eea4e6"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-cube.svg",
+      "sha256": "ebe0dc7f5618d937a3392735969c51af1521ebb34cba0795a80088ad0a53d7ca"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-ds-mark-alpha.svg",
+      "sha256": "2099cc51c62f675ef3493ae609a42a62cc827a7f713e114d30df66bb99d3d185"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-ds-mark-mid-alpha.svg",
+      "sha256": "1ad5574d05af4ec6b87f6b5db28a8101232ae49a00fce24de8a3f51193c74d0d"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-ds-mark-small-alpha.svg",
+      "sha256": "99a80ee0f0579b9970b5dcbc0dda489625b6e0074c18c05401864d9259d487f3"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-ds-mark.svg",
+      "sha256": "a1b6e7f7974523d7f44ffa05df63fb8427111a86795c58257c3368c698a953ed"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnu6-live-cube-alpha.svg",
+      "sha256": "e9029647ff2da97db53cc0facfda2aadb13d6373119526a0214e0408a6589427"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnu6-live-cube-mid-alpha.svg",
+      "sha256": "ac23696ddbcdcee8022ec4a2fdbd87a9730ed1d253f0c6f52e896f578b3b363e"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnu6-live-cube-small-alpha.svg",
+      "sha256": "784c01ef62fbc703a247a906f9f8ecaf0e5d5782a1e1762f47b11e24dd75ee58"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnu6-live-cube.svg",
+      "sha256": "fc0befaa0360418a8e6b5bf1860a4f3e7f4f785f4ac32addc5c9de8edc7ccd88"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnuinlabs-cube-alpha.svg",
+      "sha256": "bce09ee8ef282cb6f9bc18fef137f79deb551f881f90a41fd50639c310e9c343"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnuinlabs-cube-mid-alpha.svg",
+      "sha256": "aab01f15dc649530e24870b527d978fbed61fd4c6d881fdfa2d35f13866ea5a0"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnuinlabs-cube-small-alpha.svg",
+      "sha256": "626fa4c99d23c342fa9b681b89294f80b32368e5424d7a014dee81fff527304f"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnuinlabs-cube.svg",
+      "sha256": "c4a4b8b14216ce3d17160d0f96ce419f8984c1d5fa251ae045c86ed083f08dc5"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/construction.svg",
+      "sha256": "fc9cb5133c8ecada811ced8cbd5befd4bfbd56b1e2aed6b973a6201abac455bd"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-biseau-tailles.png",
+      "sha256": "663095ad9e04765078362cea84af1f4304b529de8f070b14d0f529fda0a460a2"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-biseau.png",
+      "sha256": "3a413729286780c78d015e4fb64d32f6094f61ac2be335c9db7edaf4798d9916"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-filet-tailles.png",
+      "sha256": "9582d8824346486a4c2a6c8f3d3ab3d4643c0dc79fad10c56fce7f50f157e5e6"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-filet.png",
+      "sha256": "4f577ee96942c9a390f70ff6a47263fa645c709d88807de4ca4bc345e0f8c62d"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-plateau-tailles.png",
+      "sha256": "56af8c0d23d664da4d2763682f5f10c15972db7d4dd73a8f9cb15ac7dc190b6b"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-plateau.png",
+      "sha256": "821b73e68e6565c17f3a791bcb284584fcee9f4206af414b0a3f300b585de94a"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/glyphes-avant-apres.png",
+      "sha256": "fcbfc442f73a294211ae94ad6eadcdc96805b76a15dd34be3d06e6fa8c7e8a60"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/glyphes-styles.svg",
+      "sha256": "a5d64677bc09c8b0cf1963fd69988ed735f3323bbd01b5a0cd98d0b0653e45d4"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/logotype-grille.svg",
+      "sha256": "dd6572818357731a2d7b0815f999f328dd050cc721269b037ad50ed410287f6d"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/lumiere.svg",
+      "sha256": "fb98c4ae5e2af739d090efc1fd5dd905d0c5b1a73546c36cced35e83bc31b3ea"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/mark-construction.svg",
+      "sha256": "2522e1f118ecbe5ac86985f4197f7a0cead062f7c943b33ed4eafc6d0c50af14"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/protection.svg",
+      "sha256": "34349294f50217023e41a9d6faf5259e2b731dbf6cccb205f468cbbb52dc55e1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-horizontal-clair.svg",
+      "sha256": "ff8281530997bd1931541479dbcfccb10619d3ee0f7637a920bb839887f0786a"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-horizontal-sombre.svg",
+      "sha256": "ae520a3c23ad7133088414d0e33597a477b46f5c619306587c2705bf0ed95e66"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-vertical-clair.svg",
+      "sha256": "89544b6ccdee610043c7ab8862fd284ed95e8e7465bca2052f8c11cb4324db14"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-vertical-sombre.svg",
+      "sha256": "13f725bb705335d1060304dc657fd8a5d511ed98c08150c4e82509edaedce7f4"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-horizontal-clair.svg",
+      "sha256": "64643b5edd708a090277beb928e8fd9cda62527bc13606c88f2c1fefef6c0ba1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-horizontal-sombre.svg",
+      "sha256": "e92a277798be29b6851885933d5a2ec218ddb0baea7a970cc06f198f673654dc"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-vertical-clair.svg",
+      "sha256": "1d079eb7ba4e3c12d6c8242eb2ab38ea843c7401b11ba6b1b3e6d197c3ac2aa5"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-vertical-sombre.svg",
+      "sha256": "1515ae01f14e65259fbc7757777a4569c52e6eb730a06f75380513b54f5746a9"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-horizontal-clair.svg",
+      "sha256": "0023d424fccbabadd395dd6233f5e468104ddc69a7863c6032d28dc787425830"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-horizontal-sombre.svg",
+      "sha256": "85fbc31152ff970b16e766edc22d283b840ac13e81ca236f74394a39bb54b4e4"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-vertical-clair.svg",
+      "sha256": "94871d4c9fc9a5284c1ef334ae33d88e7a30e99c2b4877b4a06b51c5b4cc073f"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-vertical-sombre.svg",
+      "sha256": "36ba2d5709957a501e9581604b39a93e145dd5f44dd553f9185008b09e9e6abf"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-horizontal-clair.svg",
+      "sha256": "c0a6c9bb59ecd40055ee12491ae571fa2cae3f193f4ca1ab1e2bef6f7e95f049"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-horizontal-sombre.svg",
+      "sha256": "671f2b255689fcac242b1c00825e62db53eed6fdb33629df04314c6d43be0495"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-vertical-clair.svg",
+      "sha256": "8e1cb2ff7f24c6b4ad40c581c55982eb096201a9b1ad1b8c058ce7dc671d196e"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-vertical-sombre.svg",
+      "sha256": "58e3116917181d9cd1bb9a0b6e8aea5f3eaa493ec221a926a0a1cd60b6809841"
     },
     {
       "class": "core",
@@ -1307,7 +1532,7 @@
     {
       "class": "evidence",
       "path": "tools/rebuild_manifest.py",
-      "sha256": "ac00a4ae0f2de2fcdb3e852f412fc1bb6648e6d036e122c5563f308c93cb85c9"
+      "sha256": "6a2c56855f673abf73b66491135cdecc8db9f20d0e720c3582ce824cd36a9d80"
     },
     {
       "class": "evidence",
