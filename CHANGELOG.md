@@ -10,6 +10,14 @@ package states a version is a slot that `tools/version.py` keeps in step, and
 
 ## [Unreleased]
 
+**The Agnosix mark is the hand.** `assets/identity/agnosix-hand.svg` replaces
+the cube: three off-white cards on a charcoal ground, a crescent and a star on
+the side cards, an orange dot in a charcoal ring on the front one, drawn as
+geometry in the system's tokens. It follows the raster the forge already used
+as the project's mark, which stays outside the package. `agnosix-hand-mark.svg`
+is its display crop. The cube and its crop stay as provenance, retired;
+`core/IDENTITY.md` records the change (operator, 2026-12-20).
+
 **A surface exists by a stated decision (SUR-012).** A surface declares
 what it is for and the decision it replaces; a new surface is a decided
 change, never an accretion of options. A value that is not the user's to

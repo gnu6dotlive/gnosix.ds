@@ -725,5 +725,39 @@ class AgnosixMarkTests(unittest.TestCase):
         self.assertEqual(paths.findall(crop), paths.findall(master))
         self.assertEqual(crop.count("<circle"), master.count("<circle"))
 
+class AgnosixHandMarkTests(unittest.TestCase):
+    """The hand replaced the cube on 2026-12-20; it is authored geometry too."""
+
+    PATH = ROOT / "assets/identity/agnosix-hand.svg"
+    CROP = ROOT / "assets/identity/agnosix-hand-mark.svg"
+
+    def test_mark_is_present_and_vector_native(self):
+        for path in (self.PATH, self.CROP):
+            content = path.read_text()
+            self.assertNotIn("data:image/", content, "the mark must not embed a raster")
+            self.assertNotIn("<image", content)
+            self.assertNotIn("<text", content)
+
+    def test_mark_declares_an_intrinsic_size(self):
+        head = self.PATH.read_text()[:400]
+        self.assertIn('width="1024" height="1024" viewBox="0 0 1024 1024"', head)
+
+    def test_mark_keeps_its_three_cards_two_suits_and_one_dot(self):
+        content = self.PATH.read_text()
+        self.assertEqual(content.count("<rect"), 5, "ground, two side cards, the front card's seam and face")
+        self.assertEqual(content.count("<path"), 2, "a crescent and a star")
+        self.assertEqual(content.count('fill="#FF6A00"'), 1, "one signalOrange dot")
+        palette = set(__import__("re").findall(r'(?:fill|stroke)="(#[0-9A-Fa-f]{6})"', content))
+        self.assertEqual(palette, {"#111418", "#F7F3ED", "#FF6A00"}, "anthracite, shellWhite, signalOrange only")
+
+    def test_display_crop_is_the_same_artwork(self):
+        """The crop changes the size, the viewBox and the words only."""
+        import re
+
+        master, crop = self.PATH.read_text(), self.CROP.read_text()
+        self.assertIn('viewBox="180 173 664 664"', crop)
+        body = lambda s: re.sub(r"<svg[^>]*>|<title>.*?</title>|<desc>.*?</desc>", "", s, flags=re.S)
+        self.assertEqual(body(crop), body(master))
+
 if __name__ == "__main__":
     unittest.main()

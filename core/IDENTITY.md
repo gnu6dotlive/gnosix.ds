@@ -48,29 +48,36 @@ The mark and the three cubes are distinct identity objects. Do not fuse them int
 
 ## Agnosix mark
 
-`assets/identity/agnosix-cube.svg` is the mark of Agnosix, the web shell. It is
-authored geometry in system tokens: three flat `shellWhite` rhombi on an
-`anthracite` ground, three anthracite seams meeting at the centre, and one
-`signalOrange` dot at that vertex. The operator selected the cube direction on
-2026-12-13; this file is the authored master.
+`assets/identity/agnosix-hand.svg` is the mark of Agnosix, the web shell. It is
+authored geometry in system tokens: a hand of three `shellWhite` cards on an
+`anthracite` ground, the two side cards tilted behind the front one and parted
+from it by an anthracite seam; a crescent on the left card, a four-point star on
+the right, and on the front card an anthracite ring around one `signalOrange`
+dot. The operator chose the hand on 2026-12-20, after it had already become the
+project's mark on the forge; this file is the authored master.
 
 It is **vector-native**, unlike the three cubes, whose SVG files are exact
 containers for ratified PNGs. The difference is intentional: the cube masters
 are painted artwork that no ratified vector trace has replaced, while the
-Agnosix mark was drawn as geometry from the start. The generated candidate it
-was drawn from is ideation material under `.ci-cache/comfyui/` and is not
-package content.
+Agnosix mark is drawn as geometry. The generated raster it follows (the forge
+avatar of `gnu6/desk`) is ideation material and is not package content.
 
-`assets/identity/agnosix-mark.svg` is a display crop of the same artwork: the
-viewBox is tightened around the cube for small UI slots, and no pixel is
+`assets/identity/agnosix-hand-mark.svg` is a display crop of the same artwork:
+the viewBox is tightened around the hand for small UI slots, and no pixel is
 redrawn. It is the form the shell places in its bar and its About tile; the
-grounded master is the favicon and app icon.
+grounded master is the favicon and app icon. At 16 px the crescent and the star
+fall below a pixel; the orange dot and the three cards carry the mark there.
 
 The mark is a fourth identity object, not a variant of the three ratified
-cubes. It carries no glyph, its seams are structural rather than painted, and
-it ships grounded only. It has no alpha variant: the off-white faces would
-vanish on a light substrate, and the inverted treatment that would fix that is
-not authored. Do not recolour it, re-seam it, or substitute it for a cube.
+cubes. It carries no glyph from the icon set, and it ships grounded only. It has
+no alpha variant: the off-white cards would vanish on a light substrate, and the
+inverted treatment that would fix that is not authored. Do not recolour it,
+re-seam it, or substitute it for a cube.
+
+**Retired: the cube mark.** `assets/identity/agnosix-cube.svg` and its crop
+`agnosix-mark.svg` were the Agnosix mark from 2026-12-13 to 2026-12-20 (three
+rhombi, three seams, one orange dot). They stay in the package as provenance,
+and no current surface may place them.
 
 Syster remains a mascot reference under `assets/mascot/`. Artwork defines appearance only; it says nothing about runtime behavior or authority.
 
