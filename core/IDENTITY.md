@@ -113,7 +113,7 @@ Sixteen logotypes ship in `assets/identity/logos/`: four brands × horizontal an
 
 ## Icons
 
-`site/favicon-*.png` are the gnosix_DS mark rendered by `tools/build_favicons.py` at 16, 32, 48, 180, 192 and 512 px, each from the master for its size range: `-small-alpha` for 16 and 32, `-mid-alpha` for 48, 180 and 192, `-alpha` for 512. None is a downscale of a larger one. The masters are transparent, so the icons carry no field. The site also ships `site.webmanifest` and an `apple-touch-icon`.
+`site/favicon-*.png` are the gnosix_DS mark rendered by `tools/build_favicons.py` at 16, 32, 48, 180, 192 and 512 px, each from its own master: `-small-alpha` for 16, 32 and 48, `-mid-alpha` for 180 and 192, `-alpha` for 512. The three sizes of the `.ico` (16, 32, 48) all come from the favicon variant (operator decision, 2026-12-20): the guide's "48 to 255 px = mid" governs interface placements, not the `.ico`. None is a downscale of a larger one. The masters are transparent, so the icons carry no field. The site also ships `site.webmanifest` and an `apple-touch-icon`.
 
 ## What the package does not carry
 

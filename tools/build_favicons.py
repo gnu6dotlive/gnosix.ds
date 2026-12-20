@@ -3,12 +3,15 @@
 
 Until the v2 identity (operator, 2026-12-20) the icons were cut from the v1
 mark, a painted raster: a crop of the PNG, its dark field keyed to alpha by a
-flood fill. The v2 mark is drawn, and it is drawn three times, once for each
-size range the guide sets, because what holds at 512 px is a blot at 16:
+flood fill. The v2 mark is drawn, and it is drawn three times, because what
+holds at 512 px is a blot at 16:
 
-    256 px and up   gnosix-ds-mark-alpha.svg        (full)
-    48 to 255 px    gnosix-ds-mark-mid-alpha.svg    (mid)
-    16 to 47 px     gnosix-ds-mark-small-alpha.svg  (small, flat)
+    16, 32, 48 px   gnosix-ds-mark-small-alpha.svg  (small, flat: the .ico set)
+    180, 192 px     gnosix-ds-mark-mid-alpha.svg    (mid)
+    512 px          gnosix-ds-mark-alpha.svg        (full)
+
+The .ico sizes all come from the favicon variant (operator, 2026-12-20);
+the guide's ranges (mid from 48 px) govern the other, interface icons.
 
 So each icon is the master for its size, rendered by rsvg-convert at that
 size, never a downscale of a larger one. The masters are transparent, so the
@@ -42,8 +45,16 @@ SITE = ROOT / "site"
 
 SIZES = (16, 32, 48, 180, 192, 512)
 
-# The guide's size ranges (core/IDENTITY.md).
+# The three sizes of the .ico (16, 32, 48) come from the favicon variant,
+# the small master (operator, 2026-12-20): the guide's "48 to 255 px = mid"
+# governs interface placements, not the .ico. The touch and PWA icons are
+# interface placements and follow the guide's ranges (core/IDENTITY.md).
+ICO = (16, 32, 48)
+
+
 def master_for(size: int) -> Path:
+    if size in ICO:
+        return IDENTITY / "gnosix-ds-mark-small-alpha.svg"
     if size >= 256:
         return IDENTITY / "gnosix-ds-mark-alpha.svg"
     if size >= 48:

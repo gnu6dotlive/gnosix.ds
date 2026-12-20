@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "78648db46dbf5e31046417646ec862d6bcbb44d082acbc9e4078293d5d1fb0f7",
+  "contract_digest": "760a8ba37adde0f1ef89cdb26c34b278a3293588bd806850d50e23995ad59bc4",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -717,7 +717,7 @@
     {
       "class": "evidence",
       "path": "ci/GATES.md",
-      "sha256": "5eec3a32eed1080598fc3e4fbf1b9728144d901e1ae0da1901e885a2371374fb"
+      "sha256": "f07604027cf8db8c40e5dc33e02029c9e05ce30f7facad23b6a908c3a29d459d"
     },
     {
       "class": "core",
@@ -747,7 +747,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "015635620482205457a0b0adfeb184f5b50d6ba124f23c22de286987020248cc"
+      "sha256": "3ac2aaa95daaec8b940c9a80d2ed16d1a8cdebedbe0f8eefbd4e5e34400c4cae"
     },
     {
       "class": "core",
@@ -1237,7 +1237,7 @@
     {
       "class": "evidence",
       "path": "site/favicon-48.png",
-      "sha256": "dcb38f2d362725ff6071a335d35d0278e02eba20e38c88db7b22250a2ee2201e"
+      "sha256": "678f55808e754745e647dab16a8b368981ec3f5c9ff598aba5101a804ca46d1f"
     },
     {
       "class": "evidence",
@@ -1297,7 +1297,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "9d3b049e92510316fa457ef3aeef323f544269ecd69622f3a6752d429439caf8"
+      "sha256": "468fcf04528c79d3c53ac4ca339447310e31a263876a685a2f2f8d7d9572c689"
     },
     {
       "class": "evidence",
@@ -1397,7 +1397,7 @@
     {
       "class": "evidence",
       "path": "tools/build_favicons.py",
-      "sha256": "723c2c9a59ffd487ba70e9471747ce619ae2a9e6cbbe95cd0a25c1c8c9bb2fed"
+      "sha256": "fcd1420ee1e1ca28e0f35fd26f1974cd33480d901805ec1faedf57ec9f763223"
     },
     {
       "class": "evidence",

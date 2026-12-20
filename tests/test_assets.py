@@ -397,9 +397,11 @@ class AssetTests(unittest.TestCase):
         range, rendered at that size (tools/build_favicons.py, whose gate
         compares a fresh render when rsvg-convert is present). This test needs
         no renderer, so it holds wherever the suite runs: the small master is
-        flat, nine tones and nothing else, so most opaque pixels of the 16
-        and 32 px icons must be exactly one of those tones. A recoloured or
-        redrawn icon, or one cut from the v1 raster, falls far below.
+        flat, nine tones and nothing else, so most opaque pixels of the 16,
+        32 and 48 px icons (the .ico set, all from the small master) must
+        be exactly one of those tones. A recoloured or redrawn icon, one cut
+        from the v1 raster, or a 48 px icon rendered from the mid master
+        (gradients), falls far below.
         """
         small = (ROOT / "assets/identity/gnosix-ds-mark-small-alpha.svg").read_text()
         tones = {
@@ -407,7 +409,7 @@ class AssetTests(unittest.TestCase):
             for colour in re.findall(r'fill="(#[0-9A-Fa-f]{6})"', small)
         }
         self.assertEqual(len(tones), 9, "the small mark is three plates in three tones")
-        for size, floor in ((16, 0.30), (32, 0.50)):
+        for size, floor in ((16, 0.30), (32, 0.50), (48, 0.50)):
             with self.subTest(size=size):
                 with Image.open(ROOT / f"site/favicon-{size}.png") as handle:
                     icon = handle.convert("RGBA")

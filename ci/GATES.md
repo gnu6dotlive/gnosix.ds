@@ -136,8 +136,9 @@ python3 tools/build_favicons.py --check
 ```
 
 Expected: `--check: nothing written`. Each icon is the gnosix_DS mark's
-vector master for its size range (small to 47 px, mid to 255 px, full
-above), rendered by rsvg-convert and compared with the shipped icon.
+vector master for its size: small for the three sizes of the `.ico`
+(16, 32, 48), mid for the touch and PWA icons (180, 192), full for 512;
+rendered by rsvg-convert and compared with the shipped icon.
 Without rsvg-convert the gate skips (exit 3): it has nothing to render
 with, and a skip is not a pass.
 
