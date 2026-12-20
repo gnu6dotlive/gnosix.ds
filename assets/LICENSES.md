@@ -34,4 +34,4 @@ Tabler icons are drawn on a 24×24 grid with a 2px stroke and paint in `currentC
 
 ## Ratified Gnosix identity artwork
 
-The PNG identity masters and the exact-fidelity SVG containers in `assets/identity/` are project artwork ratified for gnu.in.labs / Gnosix use in this design-system package. They are not third-party font files and must not be substituted with regenerated approximations inside the package.
+The vector identity masters, logotypes and guide plates in `assets/identity/`, and the retired v1 PNG masters and exact-fidelity SVG containers in `assets/identity/v1/`, are project artwork adopted for gnu.in.labs / Gnosix use in this design-system package. They are not third-party files and must not be substituted with regenerated approximations inside the package.

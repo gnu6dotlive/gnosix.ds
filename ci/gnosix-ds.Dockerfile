@@ -1,8 +1,11 @@
 # The qualification image for gnu6/gnosix.ds.
 #
-#   docker build -f ci/gnosix-ds.Dockerfile -t forge/gnosix-ds-ci:1 ci
+#   docker build -f ci/gnosix-ds.Dockerfile -t forge/gnosix-ds-ci:2 ci
 #
-# A new revision is a new tag (forge/gnosix-ds-ci:2) and one line in
+# Revision 2 adds rsvg-convert (librsvg2-bin): the favicon gate renders the
+# gnosix_DS mark's vector masters, and without a renderer it can only skip.
+#
+# A new revision is a new tag (forge/gnosix-ds-ci:3) and one line in
 # .gitlab-ci.yml: the image never changes under a pipeline.
 #
 # The image carries the four runtimes the gates reach for, and nothing
@@ -25,11 +28,12 @@ RUN ln -sf /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
 
 # curl fetches the pinned FigCraft engine and the Rust installer;
 # fontconfig lays out the packaged font the way the gates measure it;
-# build-essential is the linker the native profile needs.
+# build-essential is the linker the native profile needs; librsvg2-bin is
+# rsvg-convert, which renders the identity's vector masters into the icons.
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       build-essential ca-certificates curl fontconfig fonts-dejavu-core git \
-      libssl-dev pkg-config \
+      librsvg2-bin libssl-dev pkg-config \
  && rm -rf /var/lib/apt/lists/*
 
 # Rust: tools/native_check.py compiles and tests profiles/native, and a

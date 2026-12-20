@@ -6,7 +6,7 @@
 inspectable reference scenes that carry one design system from the browser to
 Compose to GPUI — without turning any toolkit into the design system.
 
-`v4.6.0` · MIT · 37 gates, one command
+`v4.6.0` · MIT · 38 gates, one command
 
 </div>
 
@@ -279,9 +279,9 @@ the contrast table measures what the palette says   the token exports are curren
 the role layer is bound to the contract             the component stylesheet is what the spec projects
 every colour is one of ours                         the surfaces use the system's colours
 version authority                                   contract validates
-manifest matches the tree                           alpha masters are straight
-mascot alpha is repaired                            svg wrappers embed once
-favicons are the right crop                         icon subset is vendored
+manifest matches the tree                           the retired v1 alpha masters are straight
+mascot alpha is repaired                            the retired v1 svg wrappers embed once
+the favicons are the mark rendered at their size    icon subset is vendored
 no ad-hoc glyphs                                    the FigCraft projection matches the source
 the two token projections agree                     the web code matches the design
 the native profile compiles and its tests pass      the gnu6-design package is what the contract cuts
@@ -292,7 +292,7 @@ the work's own places are inside the repository     the native profile carries t
 every scheme keeps the system's guarantees          the register of retractions is honest
 the register of intent is honest                    the consultation suite is what the contract says
 the register of upstream is honest                  no edge stripe survives the cascade
-test suite
+the identity masters are native vectors             test suite
 ```
 
 ### What each gate must say
@@ -426,19 +426,20 @@ SHA-256.
 
 ### Identity
 
-The ratified `gnosix`, `gnu6.live` and `gnu.in.labs` cube images are the
-visual masters, and the ratified overlapping orange / Royal Blue / green
-plate mark is unchanged.
+The identity is v2 (operator, 2026-12-20): one cube, one door, one prompt.
+`gnosix` (orange, dark right face, `>_`), `gnu6.live` (blue, dark left face,
+`>$`) and `gnu.in.labs` (green, dark top face, `>#`) are the same cube in
+three colours, and the `gnosix_DS` mark is a stack of three plates of it.
+The masters are native vectors in `assets/identity/`, in three sizes — full
+(256 px and up), mid (48 to 255 px) and small (16 to 47 px) — opaque or
+transparent (`-alpha`); sixteen logotypes sit in `assets/identity/logos/`
+and the guide's plates in `assets/identity/guide/`. Per `ID-004` a
+transparent master goes on a neutral substrate only; over Signal Orange,
+Royal Blue or Beret Green the opaque master is used.
 
-One **alpha compositing variant** per identity ships as `*-cube-alpha.png`
-plus an exact-fidelity SVG wrapper. These are the same artwork with the
-authored dark field carried as alpha: the RGB of every fully opaque pixel is
-byte-identical to the corresponding opaque master, and the asset suite
-verifies that rather than asserting it. The edge pixels are straight alpha —
-the subject colour at true coverage, not a premultiplied blend. Per `ID-004`
-they are sanctioned on neutral substrates only. Over Signal Orange, Royal
-Blue or Beret Green the opaque master is used, because a chromatic substrate
-would collapse the cube's dark faces into the brand hue.
+The v1 masters — painted rasters in exact-fidelity SVG containers, with
+their straight-alpha compositing variants — stay in `assets/identity/v1/` as
+provenance, still held byte-exact. `core/IDENTITY.md` is the contract.
 
 ### Motion
 

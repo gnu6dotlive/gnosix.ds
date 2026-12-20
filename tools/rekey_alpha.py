@@ -37,7 +37,7 @@ import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-IDENTITY = ROOT / "assets" / "identity"
+IDENTITY = ROOT / "assets" / "identity" / "v1"
 
 PAIRS = {
     "gnosix-cube-alpha.png": "gnosix-cube.png",

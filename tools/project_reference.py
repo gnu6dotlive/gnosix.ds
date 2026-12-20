@@ -379,7 +379,7 @@ def render_page(sections: list[tuple[str, str, str]], index: list[dict], version
   <a class="skip-link" href="#main">Skip to the reference</a>
   <header class="site-head">
     <a class="brand" href="../site/index.html">
-      <span class="brand-mark" aria-hidden="true"><img src="../assets/identity/gnosix-ds-mark.svg" alt=""></span>
+      <span class="brand-mark" aria-hidden="true"><img src="../assets/identity/v1/gnosix-ds-mark.svg" alt=""></span>
       <span>gnosix<span class="brand-under">_DS</span></span>
     </a>
     <nav aria-label="Main sections">

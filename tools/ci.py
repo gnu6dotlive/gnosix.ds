@@ -48,10 +48,10 @@ GATES: list[tuple[str, list[str]]] = [
     ("version authority", ["tools/version.py", "--check"]),
     ("contract validates", ["tools/contract.py", "--validate", "."]),
     ("manifest matches the tree", ["tools/rebuild_manifest.py", "--check"]),
-    ("alpha masters are straight", ["tools/rekey_alpha.py", "--check"]),
+    ("the retired v1 alpha masters are straight", ["tools/rekey_alpha.py", "--check"]),
     ("mascot alpha is repaired", ["tools/repair_mascot_alpha.py", "--check"]),
-    ("svg wrappers embed once", ["tools/rebuild_svg_wrappers.py", "--check"]),
-    ("favicons are the right crop", ["tools/build_favicons.py", "--check"]),
+    ("the retired v1 svg wrappers embed once", ["tools/rebuild_svg_wrappers.py", "--check"]),
+    ("the favicons are the mark rendered at their size", ["tools/build_favicons.py", "--check"]),
     ("icon subset is vendored", ["tools/vendor_icons.py", "--check"]),
     ("no ad-hoc glyphs", ["tools/apply_icons.py", "--check"]),
     ("the FigCraft projection matches the source", ["figcraft/generate.py", "--check"]),
@@ -73,6 +73,7 @@ GATES: list[tuple[str, list[str]]] = [
     ("the consultation suite is what the contract says", ["tools/project_reference.py", "--check"]),
     ("the register of upstream is honest", ["tools/check_upstream.py"]),
     ("no edge stripe survives the cascade", ["tools/check_edge_stripes.py"]),
+    ("the identity masters are native vectors", ["tools/check_identity.py"]),
 ]
 
 # A gate may report that it could not run, rather than that it passed or

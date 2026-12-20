@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "f41848b09dfb4a15a8de9b2e1a4609b795950516f303ff9fc976d590bccb8499",
+  "contract_digest": "760a8ba37adde0f1ef89cdb26c34b278a3293588bd806850d50e23995ad59bc4",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "8b9a3adbbd029d5e30f1f1e26993c8906be8781849295aceb5f9649712b725a5"
+      "sha256": "b7d2be288af3eb9cfd50adb6bda70509794f8cc09b77781e757e92b4d2c2ca74"
     },
     {
       "class": "evidence",
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "096dd0b4a660bcba68a5144ceed23db47e99f7b20e0baa2bff9f53956a663970"
+      "sha256": "8aa4a1913e4881c09d03422d439a41d9c3f82ac20efcb6611ba35e4fa2bec67c"
     },
     {
       "class": "evidence",
@@ -52,7 +52,7 @@
     {
       "class": "evidence",
       "path": "assets/LICENSES.md",
-      "sha256": "aa5d48cbe2de52d9f3a3c8723e4769b2d6d09338c930d7ce49a72e9a88632b26"
+      "sha256": "b3d720a8af9ece9f876ce032000b424f2df3430d83cf333a06cf1a5507907f14"
     },
     {
       "class": "core",
@@ -391,78 +391,313 @@
     },
     {
       "class": "core",
-      "path": "assets/identity/gnosix-cube-alpha.png",
-      "sha256": "af177020fb05dd726638de592c1241105ea7e4c3a0eb3532f4c646bda4b0cff4"
-    },
-    {
-      "class": "core",
       "path": "assets/identity/gnosix-cube-alpha.svg",
-      "sha256": "cb8deeeaf5b5f442d86dd585b60cb0e8fd8e6b932c232ed66eb1de87ad0934cc"
+      "sha256": "b4f820825f3d0f1a0460c0ec0113ac181af2097ed80ed3aea030371c20442b8c"
     },
     {
       "class": "core",
-      "path": "assets/identity/gnosix-cube.png",
-      "sha256": "c5b5d61ac2bb71211bd1caf18fb5b0a1dca2e18c5e96cf4ea74d27561ed42958"
+      "path": "assets/identity/gnosix-cube-mid-alpha.svg",
+      "sha256": "7901d6eda96c850075166ebf2fb44fc31e34a719d84d69b5a3923c3182403fe1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-cube-small-alpha.svg",
+      "sha256": "a79d9855257a9459cd86a728f5a695713b6ea35686f4d4ec11194e3673eea4e6"
     },
     {
       "class": "core",
       "path": "assets/identity/gnosix-cube.svg",
-      "sha256": "ee01ce71145ce261bdd81fc9fa842a93d46ef1be7b7c94dedeb5d449ad8f8bee"
+      "sha256": "ebe0dc7f5618d937a3392735969c51af1521ebb34cba0795a80088ad0a53d7ca"
     },
     {
       "class": "core",
-      "path": "assets/identity/gnosix-ds-mark-master.svg",
-      "sha256": "d2d266201f169d04d5c9d7a2163631bd9b70ccd0e89018e59c4a133e34bacb7b"
+      "path": "assets/identity/gnosix-ds-mark-alpha.svg",
+      "sha256": "2099cc51c62f675ef3493ae609a42a62cc827a7f713e114d30df66bb99d3d185"
     },
     {
       "class": "core",
-      "path": "assets/identity/gnosix-ds-mark.png",
-      "sha256": "72d6c8264deff81f3b7f535d063086204cc03921eee3fee804c5f3f7e1b4aaa9"
+      "path": "assets/identity/gnosix-ds-mark-mid-alpha.svg",
+      "sha256": "1ad5574d05af4ec6b87f6b5db28a8101232ae49a00fce24de8a3f51193c74d0d"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnosix-ds-mark-small-alpha.svg",
+      "sha256": "99a80ee0f0579b9970b5dcbc0dda489625b6e0074c18c05401864d9259d487f3"
     },
     {
       "class": "core",
       "path": "assets/identity/gnosix-ds-mark.svg",
-      "sha256": "3b40d9f09436d5856158a0a1e229bf28136b6141aa0d178beb52f2438437bca8"
-    },
-    {
-      "class": "core",
-      "path": "assets/identity/gnu6-live-cube-alpha.png",
-      "sha256": "ff1e1467ba5e1d5a3891c90bc210272de55b60e5109ec474c764a692c2f2f910"
+      "sha256": "a1b6e7f7974523d7f44ffa05df63fb8427111a86795c58257c3368c698a953ed"
     },
     {
       "class": "core",
       "path": "assets/identity/gnu6-live-cube-alpha.svg",
-      "sha256": "e7fbc7ffff49ad875b591f8e9cba8641bc0c074ab23b1b31669b2447a5798eeb"
+      "sha256": "e9029647ff2da97db53cc0facfda2aadb13d6373119526a0214e0408a6589427"
     },
     {
       "class": "core",
-      "path": "assets/identity/gnu6-live-cube.png",
-      "sha256": "20f6a4970d4375851738b9a0ef6ec0ddce36803f0fb001657bd0337b3d87b858"
+      "path": "assets/identity/gnu6-live-cube-mid-alpha.svg",
+      "sha256": "ac23696ddbcdcee8022ec4a2fdbd87a9730ed1d253f0c6f52e896f578b3b363e"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnu6-live-cube-small-alpha.svg",
+      "sha256": "784c01ef62fbc703a247a906f9f8ecaf0e5d5782a1e1762f47b11e24dd75ee58"
     },
     {
       "class": "core",
       "path": "assets/identity/gnu6-live-cube.svg",
-      "sha256": "4e397f0335b507ce367a6f3fe0208a3914bb60a13ec871390e7f9e25358d7055"
-    },
-    {
-      "class": "core",
-      "path": "assets/identity/gnuinlabs-cube-alpha.png",
-      "sha256": "097438a515864050e095ff57b6fbc85a938f3dd0c5aa482940e810e64b6018ed"
+      "sha256": "fc0befaa0360418a8e6b5bf1860a4f3e7f4f785f4ac32addc5c9de8edc7ccd88"
     },
     {
       "class": "core",
       "path": "assets/identity/gnuinlabs-cube-alpha.svg",
-      "sha256": "e8e91ecbf06aa5fae2e3e98bf3c01e10ba69787fdb792b7a7904abe402cb86ae"
+      "sha256": "bce09ee8ef282cb6f9bc18fef137f79deb551f881f90a41fd50639c310e9c343"
     },
     {
       "class": "core",
-      "path": "assets/identity/gnuinlabs-cube.png",
-      "sha256": "45e6c00f4a845c2291fd95c8b1e75ebb0d24dfee2b7a44294cd14e96301e8896"
+      "path": "assets/identity/gnuinlabs-cube-mid-alpha.svg",
+      "sha256": "aab01f15dc649530e24870b527d978fbed61fd4c6d881fdfa2d35f13866ea5a0"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/gnuinlabs-cube-small-alpha.svg",
+      "sha256": "626fa4c99d23c342fa9b681b89294f80b32368e5424d7a014dee81fff527304f"
     },
     {
       "class": "core",
       "path": "assets/identity/gnuinlabs-cube.svg",
-      "sha256": "5fdd7862eaea179638470748239d45d50191067dfc8400c40211d595c3b82555"
+      "sha256": "c4a4b8b14216ce3d17160d0f96ce419f8984c1d5fa251ae045c86ed083f08dc5"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/README.md",
+      "sha256": "ef12bd4ca2cdefaa99f4610a6db2bac364f64d1be1a0caa9c43cc48d028cec2c"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/construction.svg",
+      "sha256": "fc9cb5133c8ecada811ced8cbd5befd4bfbd56b1e2aed6b973a6201abac455bd"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-biseau-tailles.png",
+      "sha256": "663095ad9e04765078362cea84af1f4304b529de8f070b14d0f529fda0a460a2"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-biseau.png",
+      "sha256": "3a413729286780c78d015e4fb64d32f6094f61ac2be335c9db7edaf4798d9916"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-filet-tailles.png",
+      "sha256": "9582d8824346486a4c2a6c8f3d3ab3d4643c0dc79fad10c56fce7f50f157e5e6"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-filet.png",
+      "sha256": "4f577ee96942c9a390f70ff6a47263fa645c709d88807de4ca4bc345e0f8c62d"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-plateau-tailles.png",
+      "sha256": "56af8c0d23d664da4d2763682f5f10c15972db7d4dd73a8f9cb15ac7dc190b6b"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/contours/contours-plateau.png",
+      "sha256": "821b73e68e6565c17f3a791bcb284584fcee9f4206af414b0a3f300b585de94a"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/glyphes-avant-apres.png",
+      "sha256": "fcbfc442f73a294211ae94ad6eadcdc96805b76a15dd34be3d06e6fa8c7e8a60"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/glyphes-styles.svg",
+      "sha256": "a5d64677bc09c8b0cf1963fd69988ed735f3323bbd01b5a0cd98d0b0653e45d4"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/logotype-grille.svg",
+      "sha256": "dd6572818357731a2d7b0815f999f328dd050cc721269b037ad50ed410287f6d"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/lumiere.svg",
+      "sha256": "fb98c4ae5e2af739d090efc1fd5dd905d0c5b1a73546c36cced35e83bc31b3ea"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/mark-construction.svg",
+      "sha256": "2522e1f118ecbe5ac86985f4197f7a0cead062f7c943b33ed4eafc6d0c50af14"
+    },
+    {
+      "class": "reference",
+      "path": "assets/identity/guide/protection.svg",
+      "sha256": "34349294f50217023e41a9d6faf5259e2b731dbf6cccb205f468cbbb52dc55e1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-horizontal-clair.svg",
+      "sha256": "ff8281530997bd1931541479dbcfccb10619d3ee0f7637a920bb839887f0786a"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-horizontal-sombre.svg",
+      "sha256": "ae520a3c23ad7133088414d0e33597a477b46f5c619306587c2705bf0ed95e66"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-vertical-clair.svg",
+      "sha256": "89544b6ccdee610043c7ab8862fd284ed95e8e7465bca2052f8c11cb4324db14"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-ds-logo-vertical-sombre.svg",
+      "sha256": "13f725bb705335d1060304dc657fd8a5d511ed98c08150c4e82509edaedce7f4"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-horizontal-clair.svg",
+      "sha256": "64643b5edd708a090277beb928e8fd9cda62527bc13606c88f2c1fefef6c0ba1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-horizontal-sombre.svg",
+      "sha256": "e92a277798be29b6851885933d5a2ec218ddb0baea7a970cc06f198f673654dc"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-vertical-clair.svg",
+      "sha256": "1d079eb7ba4e3c12d6c8242eb2ab38ea843c7401b11ba6b1b3e6d197c3ac2aa5"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnosix-logo-vertical-sombre.svg",
+      "sha256": "1515ae01f14e65259fbc7757777a4569c52e6eb730a06f75380513b54f5746a9"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-horizontal-clair.svg",
+      "sha256": "0023d424fccbabadd395dd6233f5e468104ddc69a7863c6032d28dc787425830"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-horizontal-sombre.svg",
+      "sha256": "85fbc31152ff970b16e766edc22d283b840ac13e81ca236f74394a39bb54b4e4"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-vertical-clair.svg",
+      "sha256": "94871d4c9fc9a5284c1ef334ae33d88e7a30e99c2b4877b4a06b51c5b4cc073f"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnu6-live-logo-vertical-sombre.svg",
+      "sha256": "36ba2d5709957a501e9581604b39a93e145dd5f44dd553f9185008b09e9e6abf"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-horizontal-clair.svg",
+      "sha256": "c0a6c9bb59ecd40055ee12491ae571fa2cae3f193f4ca1ab1e2bef6f7e95f049"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-horizontal-sombre.svg",
+      "sha256": "671f2b255689fcac242b1c00825e62db53eed6fdb33629df04314c6d43be0495"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-vertical-clair.svg",
+      "sha256": "8e1cb2ff7f24c6b4ad40c581c55982eb096201a9b1ad1b8c058ce7dc671d196e"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/logos/gnuinlabs-logo-vertical-sombre.svg",
+      "sha256": "58e3116917181d9cd1bb9a0b6e8aea5f3eaa493ec221a926a0a1cd60b6809841"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/palette.json",
+      "sha256": "ac4650b76b8be4525071eaeb33d93816d1ebe210f8d65d064f370bdeb7922ea1"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-cube-alpha.png",
+      "sha256": "af177020fb05dd726638de592c1241105ea7e4c3a0eb3532f4c646bda4b0cff4"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-cube-alpha.svg",
+      "sha256": "cb8deeeaf5b5f442d86dd585b60cb0e8fd8e6b932c232ed66eb1de87ad0934cc"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-cube.png",
+      "sha256": "d6a793e216bb769bc78363b5f8f160b8a214bc753d3c97a10ac1be3c7c9580ca"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-cube.svg",
+      "sha256": "09169295a7e32a4632ffc06acbf0c31a9f13498d646ebba17aa49c97bc41d4c8"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-ds-mark-master.svg",
+      "sha256": "1f8af0ca2e60c2e72cdad53f2757873afa8e373a0f360e4e8f1c5273b6dd2b94"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-ds-mark.png",
+      "sha256": "727afdec15b345dfe5ac26435a6b523617645448c13cc6a20cb724573fd2a274"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnosix-ds-mark.svg",
+      "sha256": "6ef8cff0ef46f2c21de0d5b302b2da1ff2f8f9880cf63ef9cb67ae3a36ae318e"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnu6-live-cube-alpha.png",
+      "sha256": "ff1e1467ba5e1d5a3891c90bc210272de55b60e5109ec474c764a692c2f2f910"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnu6-live-cube-alpha.svg",
+      "sha256": "e7fbc7ffff49ad875b591f8e9cba8641bc0c074ab23b1b31669b2447a5798eeb"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnu6-live-cube.png",
+      "sha256": "6a5eb9c565545159737176bfe296652f162dd66a215cebafb36427bb5c5544ab"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnu6-live-cube.svg",
+      "sha256": "568d3f239564c2bbd94902b2bab165bf606571c9506039505b62f4178d42abbf"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnuinlabs-cube-alpha.png",
+      "sha256": "097438a515864050e095ff57b6fbc85a938f3dd0c5aa482940e810e64b6018ed"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnuinlabs-cube-alpha.svg",
+      "sha256": "e8e91ecbf06aa5fae2e3e98bf3c01e10ba69787fdb792b7a7904abe402cb86ae"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnuinlabs-cube.png",
+      "sha256": "b4a46ce6f06831833714588d339ab18eaacf6b0df28455fc5c193b7538ec4241"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/v1/gnuinlabs-cube.svg",
+      "sha256": "2483c509be7260cb04a2441a64f5d80a567e92bcc8093c59ad515b03c55c8bf3"
     },
     {
       "class": "evidence",
@@ -482,7 +717,7 @@
     {
       "class": "evidence",
       "path": "ci/GATES.md",
-      "sha256": "7653e6746e8f0ef8ffa077cc680b49117ae48c6e96a2074f5b074d6fd5c6d2e4"
+      "sha256": "f07604027cf8db8c40e5dc33e02029c9e05ce30f7facad23b6a908c3a29d459d"
     },
     {
       "class": "core",
@@ -512,7 +747,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "f5469965dc9bc393f4124af9f54f2fb61bbbbfd20aa47f3792ac5b6120929d0c"
+      "sha256": "3ac2aaa95daaec8b940c9a80d2ed16d1a8cdebedbe0f8eefbd4e5e34400c4cae"
     },
     {
       "class": "core",
@@ -562,7 +797,7 @@
     {
       "class": "core",
       "path": "core/rules.json",
-      "sha256": "6449028bffb03f089ed7207f0ab3d24cad4debd91af17b9a58acad8efd029deb"
+      "sha256": "d5e73f5e49e884edfa96f5dfb497bcfab281721f2444b139c2db9a23c01e6ae8"
     },
     {
       "class": "core",
@@ -812,7 +1047,7 @@
     {
       "class": "profile",
       "path": "profiles/web/demo.html",
-      "sha256": "395f025abdcfc1a79c26161393f98e7697688f256aff3da0376a42964bf02fd6"
+      "sha256": "99b637de94bb0719a874798001832478783824279ccc1087af7542855d1c4e9b"
     },
     {
       "class": "profile",
@@ -867,12 +1102,12 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "fc653b33e31f9798dc08ace4aac8a193dd557935ecf0000578867cd7641790a0"
+      "sha256": "33e76c965d5a107a72048bb3de1f8a63724ce0b3ae0658af9477d438f4698951"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "cbbab3f0ea00dcc5cba6551231a8fea146e9e5af6ea684c5d0ca6296e353de48"
+      "sha256": "ca98b0e0d84403ebebfd1c4c77a9ac6175d671b2605cf21bd71d47f5280bd21a"
     },
     {
       "class": "evidence",
@@ -917,12 +1152,12 @@
     {
       "class": "reference",
       "path": "references/identity.json",
-      "sha256": "415cacc9f045d596dcbffe4e8faea16e4aa097731e07b75ab9a4d1152ba5a98d"
+      "sha256": "5b3059e338a87a80a268d59d818bd807740f8f86a93501ebe2a46ecd614e148e"
     },
     {
       "class": "reference",
       "path": "references/identity.svg",
-      "sha256": "a4c58654401cbcbbf706dbf0f97aae980591ed2a055cedbe973067f613dea608"
+      "sha256": "1599762f573a17adff2569be90257c1c785e9549992d0561afeda79b4f6b5efa"
     },
     {
       "class": "reference",
@@ -982,42 +1217,42 @@
     {
       "class": "evidence",
       "path": "site/favicon-16.png",
-      "sha256": "8609b63015e34ec8da83347ccf84ccafa730d1c19b68dd89b7cd54810638c977"
+      "sha256": "6ff4dba6de200dc1e8f4900441b0751a4b5df0906ba5b3ec94709c926af82347"
     },
     {
       "class": "evidence",
       "path": "site/favicon-180.png",
-      "sha256": "f7efcdaf36895fbbc848348cfe85755da0f9d16b29e5d34025b3cae7cf24167e"
+      "sha256": "36692a53cb19edd932f8fdc79d79d0befa50c910dd73986859d09d2ee25ebd61"
     },
     {
       "class": "evidence",
       "path": "site/favicon-192.png",
-      "sha256": "b8abd0f20647b0e38ad8179c009d09fa7351d30f33be783bbf92256ae8706cb9"
+      "sha256": "95ec2a6ec50899776b3137541ea2cddcc13c5780f7129379073b29de99a7a164"
     },
     {
       "class": "evidence",
       "path": "site/favicon-32.png",
-      "sha256": "927e481f8d69b8922b71a6df3e7e47da75288be15402819524407c1af2756de9"
+      "sha256": "864d0563dd1fd157468bad21c7a5bb9b1d978a3395066643c359706b67416082"
     },
     {
       "class": "evidence",
       "path": "site/favicon-48.png",
-      "sha256": "49071737735fdbf420137c28c64257fba29908c3906dee961c3e0bd8be64f43b"
+      "sha256": "678f55808e754745e647dab16a8b368981ec3f5c9ff598aba5101a804ca46d1f"
     },
     {
       "class": "evidence",
       "path": "site/favicon-512.png",
-      "sha256": "5b8b0424161ef32236fccc420293d05f3d89ebe3304b2e6cbfd608e3ac44eb26"
+      "sha256": "589d5cd3bb300f916fd43f4b596d9105c7795803efdee23f4e319b2a5d453274"
     },
     {
       "class": "evidence",
       "path": "site/favicon.png",
-      "sha256": "927e481f8d69b8922b71a6df3e7e47da75288be15402819524407c1af2756de9"
+      "sha256": "864d0563dd1fd157468bad21c7a5bb9b1d978a3395066643c359706b67416082"
     },
     {
       "class": "evidence",
       "path": "site/index.html",
-      "sha256": "b14afc429cb28346fe991e506783c41462bd1c8c5b9cb8c5646a5b14d002f7a3"
+      "sha256": "71aa2071afab2e4df96cac4b481b71e16a65f6a7657c053ccf5a25f0d7293e35"
     },
     {
       "class": "evidence",
@@ -1027,7 +1262,7 @@
     {
       "class": "evidence",
       "path": "site/reference.html",
-      "sha256": "4f7c22e7bb0d6e530d018436e482f0690d5aeff97fc669ab35b9e7a9e164c0b1"
+      "sha256": "f93cb690e7f7a5602d271c736859ca72f4637d609cf05ad5dc0330fb9c6a0429"
     },
     {
       "class": "evidence",
@@ -1062,7 +1297,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "f7954881567d8df69d96fea5b799a5425706d3367f5df9816c5fbc7dc5605ab4"
+      "sha256": "468fcf04528c79d3c53ac4ca339447310e31a263876a685a2f2f8d7d9572c689"
     },
     {
       "class": "evidence",
@@ -1127,7 +1362,7 @@
     {
       "class": "evidence",
       "path": "tests/test_web.py",
-      "sha256": "482e9d58ebd9df9ec600c1ff794eac1bdb14d56e0eaa0781b3a7cc50e4430132"
+      "sha256": "37673dc19eed94dc3e8829de1a43e5a27d34f056bcd1133e2890e97887d0fcc4"
     },
     {
       "class": "evidence",
@@ -1162,7 +1397,7 @@
     {
       "class": "evidence",
       "path": "tools/build_favicons.py",
-      "sha256": "4c03a90fdff246665611e0abc7ffe21f9701609d025234ff36f36059a5a47b19"
+      "sha256": "fcd1420ee1e1ca28e0f35fd26f1974cd33480d901805ec1faedf57ec9f763223"
     },
     {
       "class": "evidence",
@@ -1188,6 +1423,11 @@
       "class": "evidence",
       "path": "tools/check_fonts.py",
       "sha256": "960b15f4c144b4979f0ff422df45f6b22d1f82d1fcd9a9e0ac6e0b97c81dade0"
+    },
+    {
+      "class": "evidence",
+      "path": "tools/check_identity.py",
+      "sha256": "5eb68572abfc4fa8023f24964ab07eeab66f1adad170188fe28bfa7f85d0c948"
     },
     {
       "class": "evidence",
@@ -1217,7 +1457,7 @@
     {
       "class": "evidence",
       "path": "tools/ci.py",
-      "sha256": "cd476da29003b1395aa16e229c911ae84cef6f600240c7a599bd62c41fbfe8b7"
+      "sha256": "c1f563f59540d30eb1309a372fd02ede1b60594671fc22590828e5fdf5926ab9"
     },
     {
       "class": "evidence",
@@ -1292,7 +1532,7 @@
     {
       "class": "evidence",
       "path": "tools/project_reference.py",
-      "sha256": "0203a64df45403aa824af1d4d9a4b88e421e2b210eb630c5b591a5e9955c75c2"
+      "sha256": "4c29ce10309068ac1b4d08092bd8106469eca209d64abd11f6c26bb1e88c7d88"
     },
     {
       "class": "evidence",
@@ -1307,17 +1547,17 @@
     {
       "class": "evidence",
       "path": "tools/rebuild_manifest.py",
-      "sha256": "ac00a4ae0f2de2fcdb3e852f412fc1bb6648e6d036e122c5563f308c93cb85c9"
+      "sha256": "6a2c56855f673abf73b66491135cdecc8db9f20d0e720c3582ce824cd36a9d80"
     },
     {
       "class": "evidence",
       "path": "tools/rebuild_svg_wrappers.py",
-      "sha256": "df1121a2d58a9a920daca22e7036c18e05db9fb1df35763c1793bbe97013483b"
+      "sha256": "10da173839b9686daf5fa71640d2ab8cf337c64182692288368f71857612c509"
     },
     {
       "class": "evidence",
       "path": "tools/rekey_alpha.py",
-      "sha256": "f9fb230ec5283831f97fdd570e51ee41da6c43ab06d8b301a13a4491616258d2"
+      "sha256": "b551f7f4e1d83e5e53c0c7e5d4104468d78706b61c478193366bdc6c31cb08f0"
     },
     {
       "class": "evidence",

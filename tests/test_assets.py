@@ -7,12 +7,14 @@ from PIL import Image
 from tools.check_fonts import font_has_glyphs
 
 ROOT = Path(__file__).resolve().parents[1]
+# The v1 masters, retired on 2026-12-20 and kept as provenance (core/IDENTITY.md).
+V1 = ROOT / "assets/identity/v1"
 
 RATIFIED = {
-    "gnosix-cube.png": "c5b5d61ac2bb71211bd1caf18fb5b0a1dca2e18c5e96cf4ea74d27561ed42958",
-    "gnu6-live-cube.png": "20f6a4970d4375851738b9a0ef6ec0ddce36803f0fb001657bd0337b3d87b858",
-    "gnuinlabs-cube.png": "45e6c00f4a845c2291fd95c8b1e75ebb0d24dfee2b7a44294cd14e96301e8896",
-    "gnosix-ds-mark.png": "72d6c8264deff81f3b7f535d063086204cc03921eee3fee804c5f3f7e1b4aaa9",
+    "gnosix-cube.png": "d6a793e216bb769bc78363b5f8f160b8a214bc753d3c97a10ac1be3c7c9580ca",
+    "gnu6-live-cube.png": "6a5eb9c565545159737176bfe296652f162dd66a215cebafb36427bb5c5544ab",
+    "gnuinlabs-cube.png": "b4a46ce6f06831833714588d339ab18eaacf6b0df28455fc5c193b7538ec4241",
+    "gnosix-ds-mark.png": "727afdec15b345dfe5ac26435a6b523617645448c13cc6a20cb724573fd2a274",
 }
 
 # V3.4.1 compositing variants. Ratified in their own right: packaged and hashed, so ID-003's
@@ -62,7 +64,7 @@ class AssetTests(unittest.TestCase):
     def test_ratified_identity_masters_are_byte_exact(self):
         for name, expected in RATIFIED.items():
             with self.subTest(name=name):
-                path = ROOT / "assets/identity" / name
+                path = V1 / name
                 self.assertTrue(path.is_file())
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), expected)
                 with Image.open(path) as im:
@@ -71,7 +73,7 @@ class AssetTests(unittest.TestCase):
 
     def test_exact_svg_containers_embed_ratified_png(self):
         for stem in IDENTITY_SVGS:
-            content = (ROOT / "assets/identity" / f"{stem}.svg").read_text()
+            content = (V1 / f"{stem}.svg").read_text()
             self.assertIn("data:image/png;base64,", content)
             self.assertNotIn("<text", content)
 
@@ -99,7 +101,7 @@ class AssetTests(unittest.TestCase):
         pattern = re.compile(r"data:image/png;base64,([A-Za-z0-9+/=]+)")
         for stem, png_name in expected_png.items():
             with self.subTest(stem=stem):
-                content = (ROOT / "assets/identity" / f"{stem}.svg").read_text()
+                content = (V1 / f"{stem}.svg").read_text()
                 payloads = pattern.findall(content)
                 self.assertEqual(
                     len(payloads), 1,
@@ -108,7 +110,7 @@ class AssetTests(unittest.TestCase):
                 self.assertNotIn("xlink:href", content, f"{stem}.svg keeps a duplicate href")
                 self.assertEqual(
                     base64.b64decode(payloads[0]),
-                    (ROOT / "assets/identity" / png_name).read_bytes(),
+                    (V1 / png_name).read_bytes(),
                     f"{stem}.svg does not embed the current {png_name}",
                 )
 
@@ -120,7 +122,7 @@ class AssetTests(unittest.TestCase):
 
         for stem in IDENTITY_SVGS:
             with self.subTest(stem=stem):
-                head = (ROOT / "assets/identity" / f"{stem}.svg").read_text()[:400]
+                head = (V1 / f"{stem}.svg").read_text()[:400]
                 width = re.search(r'\bwidth="(\d+)"', head)
                 height = re.search(r'\bheight="(\d+)"', head)
                 self.assertIsNotNone(width, f"{stem}.svg declares no width")
@@ -132,7 +134,7 @@ class AssetTests(unittest.TestCase):
     def test_alpha_masters_are_byte_exact(self):
         for name, expected in ALPHA.items():
             with self.subTest(name=name):
-                path = ROOT / "assets/identity" / name
+                path = V1 / name
                 self.assertTrue(path.is_file())
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), expected)
                 with Image.open(path) as im:
@@ -148,8 +150,8 @@ class AssetTests(unittest.TestCase):
         """
         for alpha_name, opaque_name in ALPHA_PAIRS.items():
             with self.subTest(pair=(alpha_name, opaque_name)):
-                with Image.open(ROOT / "assets/identity" / alpha_name) as alpha_im:
-                    with Image.open(ROOT / "assets/identity" / opaque_name) as opaque_im:
+                with Image.open(V1 / alpha_name) as alpha_im:
+                    with Image.open(V1 / opaque_name) as opaque_im:
                         self.assertEqual(alpha_im.size, opaque_im.size)
                         alpha_px = alpha_im.convert("RGBA").load()
                         opaque_px = opaque_im.convert("RGB").load()
@@ -193,8 +195,8 @@ class AssetTests(unittest.TestCase):
         field = None
         for alpha_name, opaque_name in ALPHA_PAIRS.items():
             with self.subTest(pair=(alpha_name, opaque_name)):
-                rgba = _load_rgba(ROOT / "assets/identity" / alpha_name)
-                opaque = _load_rgb(ROOT / "assets/identity" / opaque_name)
+                rgba = _load_rgba(V1 / alpha_name)
+                opaque = _load_rgb(V1 / opaque_name)
                 alpha = rgba.getchannel("A")
                 band_mask = alpha.point(lambda value: 255 if 0 < value < 255 else 0)
                 band_coords = [
@@ -234,7 +236,7 @@ class AssetTests(unittest.TestCase):
         """
         for alpha_name in ALPHA:
             with self.subTest(asset=alpha_name):
-                alpha = _load_rgba(ROOT / "assets/identity" / alpha_name).getchannel("A")
+                alpha = _load_rgba(V1 / alpha_name).getchannel("A")
                 levels = {value for value in alpha.getdata() if 0 < value < 255}
                 self.assertGreater(
                     len(levels), 32,
@@ -386,42 +388,39 @@ class AssetTests(unittest.TestCase):
                         histogram[255], 0, f"{path.name} has no opaque artwork"
                     )
 
-    def test_favicon_artwork_is_the_ratified_mark(self):
-        """The icons must be derived from the ratified mark, not redrawn.
+    def test_favicon_artwork_is_the_v2_mark(self):
+        """The icons are the gnosix_DS mark's own small master, not a redraw.
 
-        The V3.4.0 favicon was exactly a LANCZOS downscale of the crop declared in
-        gnosix-ds-mark.svg. Re-deriving from that same crop is what makes regenerating the
-        icon a container repair under ID-003 rather than a new drawing.
-
-        The comparison is made on fully opaque pixels and allows a small tolerance.
-        Resizing an RGBA and an RGB image are not bit-identical under LANCZOS, because
-        the filter sees a different number of channels and the transparent surround
-        contributes no premultiplied colour; demanding exact equality would be asserting
-        a property of the resampler rather than of the asset. What matters is that no
-        opaque pixel has been repainted, which a redraw or a regrade would change by far
-        more than this.
+        Until the v2 identity this compared favicon-32 with a LANCZOS
+        downscale of the v1 crop. The v1 mark is retired, and the v2 icons are
+        not a downscale of anything: each is the vector master for its size
+        range, rendered at that size (tools/build_favicons.py, whose gate
+        compares a fresh render when rsvg-convert is present). This test needs
+        no renderer, so it holds wherever the suite runs: the small master is
+        flat, nine tones and nothing else, so most opaque pixels of the 16,
+        32 and 48 px icons (the .ico set, all from the small master) must
+        be exactly one of those tones. A recoloured or redrawn icon, one cut
+        from the v1 raster, or a 48 px icon rendered from the mid master
+        (gradients), falls far below.
         """
-        with Image.open(ROOT / "assets/identity/gnosix-ds-mark.png") as handle:
-            mark = handle.convert("RGB")
-        crop = mark.crop((250, 205, 1000, 955))
-        with Image.open(ROOT / "site/favicon-32.png") as handle:
-            icon = handle.convert("RGBA")
-        self.assertEqual(icon.size, (32, 32))
-        reference = crop.resize((32, 32), Image.LANCZOS).convert("RGBA")
-        icon_px = icon.load()
-        reference_px = reference.load()
-        checked = 0
-        for y in range(32):
-            for x in range(32):
-                if icon_px[x, y][3] != 255:
-                    continue
-                checked += 1
-                for channel in range(3):
-                    self.assertLessEqual(
-                        abs(icon_px[x, y][channel] - reference_px[x, y][channel]), 4,
-                        f"favicon-32 artwork differs from the ratified mark at ({x},{y})",
-                    )
-        self.assertGreater(checked, 100, "favicon-32 has too little opaque artwork to verify")
+        small = (ROOT / "assets/identity/gnosix-ds-mark-small-alpha.svg").read_text()
+        tones = {
+            tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5))
+            for colour in re.findall(r'fill="(#[0-9A-Fa-f]{6})"', small)
+        }
+        self.assertEqual(len(tones), 9, "the small mark is three plates in three tones")
+        for size, floor in ((16, 0.30), (32, 0.50), (48, 0.50)):
+            with self.subTest(size=size):
+                with Image.open(ROOT / f"site/favicon-{size}.png") as handle:
+                    icon = handle.convert("RGBA")
+                opaque = [pixel[:3] for pixel in icon.get_flattened_data() if pixel[3] == 255]
+                self.assertGreater(len(opaque), size * size // 8, "too little opaque artwork")
+                exact = sum(1 for pixel in opaque if pixel in tones)
+                self.assertGreater(
+                    exact / len(opaque), floor,
+                    f"favicon-{size} is not the small mark: only "
+                    f"{exact / len(opaque) * 100:.0f}% of its opaque pixels are its tones",
+                )
 
     def test_site_references_the_icon_set(self):
         html = (ROOT / "site/index.html").read_text()
@@ -598,7 +597,7 @@ class AssetTests(unittest.TestCase):
 
         for name in ALPHA:
             with self.subTest(asset=name):
-                self.assertIn(f"assets/identity/{name}", html,
+                self.assertIn(f"assets/identity/v1/{name}", html,
                               f"the site never places {name}")
 
         self.assertIn('id="compositing"', html)
@@ -758,6 +757,110 @@ class AgnosixHandMarkTests(unittest.TestCase):
         self.assertIn('viewBox="180 173 664 664"', crop)
         body = lambda s: re.sub(r"<svg[^>]*>|<title>.*?</title>|<desc>.*?</desc>", "", s, flags=re.S)
         self.assertEqual(body(crop), body(master))
+
+class IdentityV2Tests(unittest.TestCase):
+    """The v2 masters (operator, 2026-12-20) are native vectors.
+
+    The v1 tests above judge containers: a PNG wrapped once, straight alpha,
+    the right crop. They stay, because the v1 files stay as provenance. The
+    v2 masters are drawn, so they are judged as drawings: byte-exact, self-
+    contained, sized, and with the palette and dark faces the guide gives.
+    """
+
+    MASTERS = {
+        "gnosix-cube.svg": "ebe0dc7f5618d937a3392735969c51af1521ebb34cba0795a80088ad0a53d7ca",
+        "gnosix-cube-alpha.svg": "b4f820825f3d0f1a0460c0ec0113ac181af2097ed80ed3aea030371c20442b8c",
+        "gnosix-cube-mid-alpha.svg": "7901d6eda96c850075166ebf2fb44fc31e34a719d84d69b5a3923c3182403fe1",
+        "gnosix-cube-small-alpha.svg": "a79d9855257a9459cd86a728f5a695713b6ea35686f4d4ec11194e3673eea4e6",
+        "gnu6-live-cube.svg": "fc0befaa0360418a8e6b5bf1860a4f3e7f4f785f4ac32addc5c9de8edc7ccd88",
+        "gnu6-live-cube-alpha.svg": "e9029647ff2da97db53cc0facfda2aadb13d6373119526a0214e0408a6589427",
+        "gnu6-live-cube-mid-alpha.svg": "ac23696ddbcdcee8022ec4a2fdbd87a9730ed1d253f0c6f52e896f578b3b363e",
+        "gnu6-live-cube-small-alpha.svg": "784c01ef62fbc703a247a906f9f8ecaf0e5d5782a1e1762f47b11e24dd75ee58",
+        "gnuinlabs-cube.svg": "c4a4b8b14216ce3d17160d0f96ce419f8984c1d5fa251ae045c86ed083f08dc5",
+        "gnuinlabs-cube-alpha.svg": "bce09ee8ef282cb6f9bc18fef137f79deb551f881f90a41fd50639c310e9c343",
+        "gnuinlabs-cube-mid-alpha.svg": "aab01f15dc649530e24870b527d978fbed61fd4c6d881fdfa2d35f13866ea5a0",
+        "gnuinlabs-cube-small-alpha.svg": "626fa4c99d23c342fa9b681b89294f80b32368e5424d7a014dee81fff527304f",
+        "gnosix-ds-mark.svg": "a1b6e7f7974523d7f44ffa05df63fb8427111a86795c58257c3368c698a953ed",
+        "gnosix-ds-mark-alpha.svg": "2099cc51c62f675ef3493ae609a42a62cc827a7f713e114d30df66bb99d3d185",
+        "gnosix-ds-mark-mid-alpha.svg": "1ad5574d05af4ec6b87f6b5db28a8101232ae49a00fce24de8a3f51193c74d0d",
+        "gnosix-ds-mark-small-alpha.svg": "99a80ee0f0579b9970b5dcbc0dda489625b6e0074c18c05401864d9259d487f3",
+    }
+
+    def test_masters_are_byte_exact(self):
+        for name, expected in self.MASTERS.items():
+            with self.subTest(name=name):
+                data = (ROOT / "assets/identity" / name).read_bytes()
+                self.assertEqual(hashlib.sha256(data).hexdigest(), expected)
+
+    def test_masters_and_logotypes_hold_the_gate(self):
+        from tools import check_identity
+
+        self.assertEqual(sorted(check_identity.MASTERS), sorted(self.MASTERS))
+        self.assertEqual(check_identity.master_problems(), [])
+        self.assertEqual(check_identity.logo_problems(), [])
+        self.assertEqual(check_identity.token_record_problems(), [])
+        self.assertEqual(check_identity.provenance_problems(), [])
+
+    def test_masters_are_vector_native(self):
+        for name in self.MASTERS:
+            with self.subTest(name=name):
+                content = (ROOT / "assets/identity" / name).read_text()
+                self.assertNotIn("<image", content)
+                self.assertNotIn("data:image/", content)
+                self.assertNotIn("<script", content)
+                self.assertNotIn("<metadata", content)
+                urls = set(re.findall(r"[a-z]+://[^\s\"')]+", content))
+                self.assertEqual(urls, {"http://www.w3.org/2000/svg"})
+                self.assertIn('width="1024" height="1024" viewBox="0 0 1024 1024"', content[:300])
+
+    def test_the_gate_refuses_what_a_vector_master_must_not_carry(self):
+        """Negative controls: each property the gate judges, broken once."""
+        from tools.check_identity import vector_problems
+
+        good = (ROOT / "assets/identity/gnosix-cube-small-alpha.svg").read_text()
+        self.assertEqual(vector_problems("good", good), [])
+        broken = {
+            "raster": good.replace("</svg>", '<image href="data:image/png;base64,AAAA"/></svg>'),
+            "script": good.replace("</svg>", "<script>alert(1)</script></svg>"),
+            "link": good.replace("<defs>", '<defs><linearGradient href="https://example.org/a"/>'),
+            "provenance": good.replace("</svg>", "<metadata><c2pa:manifest>AAAA</c2pa:manifest></metadata></svg>"),
+            "size": good.replace('width="1024" height="1024" ', "", 1),
+            "handler": good.replace("<path ", '<path onload="x()" ', 1),
+        }
+        for what, text in broken.items():
+            with self.subTest(what=what):
+                self.assertTrue(vector_problems(what, text), f"the gate let a {what} through")
+
+    def test_dark_faces_follow_the_brands(self):
+        """ID-001 in the flat size: the terminal is right for gnosix, left for
+        gnu6.live, top for gnu.in.labs; the lit faces carry the guide's tones."""
+        from tools import check_identity
+
+        self.assertEqual(check_identity.DARK_FACE,
+                         {"gnosix-cube": "right", "gnu6-live-cube": "left", "gnuinlabs-cube": "top"})
+        for brand in check_identity.TONES:
+            with self.subTest(brand=brand):
+                small = (ROOT / f"assets/identity/{brand}-small-alpha.svg").read_text()
+                fills = re.findall(r'<path[^>]*fill="(#[0-9A-Fa-f]{6})"', small)[:3]
+                dark = dict(zip(check_identity.FACES, fills))[check_identity.DARK_FACE[brand]]
+                r, g, b = (int(dark[i:i + 2], 16) for i in (1, 3, 5))
+                self.assertLess(max(r, g, b), 0x40, f"{brand}: the dark face is not dark")
+
+    def test_logotype_names_are_never_in_the_brand_colour(self):
+        from tools import check_identity
+
+        brand = {c for tones in check_identity.TONES.values() for c in tones.values()}
+        self.assertFalse(set(check_identity.NAME_COLOUR.values()) & brand)
+        self.assertEqual(len(check_identity.LOGOS), 16)
+
+    def test_retired_v1_masters_carry_no_provenance(self):
+        """The v1 PNG masters carried a C2PA box naming the generating tool;
+        it was removed with the pixels left identical. A PNG in the identity
+        tree may carry only the chunks a picture needs."""
+        from tools.check_identity import provenance_problems
+
+        self.assertEqual(provenance_problems(), [])
+
 
 if __name__ == "__main__":
     unittest.main()

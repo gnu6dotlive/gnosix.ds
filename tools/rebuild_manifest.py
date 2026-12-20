@@ -36,6 +36,11 @@ CORE_PREFIX = "core/"
 
 def infer_class(rel: str) -> str:
     """Classify a path the way the existing manifest does."""
+    # The identity guide's plates explain how the marks are built; they are
+    # consulted, never placed, so they are reference material rather than
+    # identity masters.
+    if rel.startswith("assets/identity/guide/"):
+        return "reference"
     if rel.startswith(CORE_PREFIX) or rel.startswith("assets/fonts/") or rel.startswith("assets/identity/"):
         return "core"
     if rel.startswith(PROFILE_PREFIX):

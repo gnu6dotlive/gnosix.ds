@@ -1099,42 +1099,42 @@
 {"command": "node.create", "params": {"type": "text", "text": "IDENTITY MASTERS", "x": 64, "y": 1118, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}], "fontStyle": "Bold", "letterSpacing": "12%"}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnosix", "x": 64, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1099}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnosix-cube.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnosix-cube.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1101}], "name": "gnosix"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1101}], "parent": {"$step": 1099}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1101}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
 {"command": "node.create", "params": {"type": "text", "text": "gnosix", "x": 64, "y": 1324, "width": 168, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}]}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnu6.live", "x": 248, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1106}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnu6-live-cube.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnu6-live-cube.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1108}], "name": "gnu6.live"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1108}], "parent": {"$step": 1106}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1108}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
 {"command": "node.create", "params": {"type": "text", "text": "gnu6.live", "x": 248, "y": 1324, "width": 168, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}]}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnu.in.labs", "x": 432, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1113}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnuinlabs-cube.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnuinlabs-cube.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1115}], "name": "gnu.in.labs"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1115}], "parent": {"$step": 1113}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1115}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
 {"command": "node.create", "params": {"type": "text", "text": "gnu.in.labs", "x": 432, "y": 1324, "width": 168, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}]}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnosix / alpha", "x": 616, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1120}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnosix-cube-alpha.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnosix-cube-alpha.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1122}], "name": "gnosix / alpha"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1122}], "parent": {"$step": 1120}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1122}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
 {"command": "node.create", "params": {"type": "text", "text": "gnosix / alpha", "x": 616, "y": 1324, "width": 168, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}]}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnu6.live / alpha", "x": 800, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1127}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnu6-live-cube-alpha.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnu6-live-cube-alpha.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1129}], "name": "gnu6.live / alpha"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1129}], "parent": {"$step": 1127}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1129}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
 {"command": "node.create", "params": {"type": "text", "text": "gnu6.live / alpha", "x": 800, "y": 1324, "width": 168, "props": {"fontSize": 12, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#667085"}]}, "parent": {"$step": 995}}}
 {"command": "node.create", "params": {"type": "frame", "name": "Identity / gnu.in.labs / alpha", "x": 984, "y": 1148, "width": 168, "height": 168, "props": {"fills": [{"type": "solid", "color": "#FFFFFF"}], "cornerRadius": 12}, "parent": {"$step": 995}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1134}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnuinlabs-cube-alpha.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnuinlabs-cube-alpha.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1136}], "name": "gnu.in.labs / alpha"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1136}], "parent": {"$step": 1134}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1136}], "props": {"x": 8, "y": 8, "width": 152, "height": 152}}}
@@ -1294,7 +1294,7 @@
 {"command": "node.set", "params": {"ids": [{"$step": 1292}], "props": {"sizingH": "hug"}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1292}], "props": {"strokes": [{"type": "solid", "color": "#D7DADF", "strokeWeight": 1}]}}}
 {"command": "node.create", "params": {"type": "text", "text": "See the library", "x": 24, "y": 15, "props": {"fontSize": 16, "fontFamily": "Space Grotesk", "fills": [{"type": "solid", "color": "#111418"}], "fontStyle": "Bold"}, "parent": {"$step": 1292}}}
-{"command": "file.import", "params": {"path": "assets/identity/gnosix-cube-alpha.png"}}
+{"command": "file.import", "params": {"path": "assets/identity/v1/gnosix-cube-alpha.png"}}
 {"command": "object.rename", "params": {"ids": [{"$step": 1296}], "name": "Identity / gnosix"}}
 {"command": "node.reparent", "params": {"ids": [{"$step": 1296}], "parent": {"$step": 1276}}}
 {"command": "node.set", "params": {"ids": [{"$step": 1296}], "props": {"x": 1024, "y": 150, "width": 320, "height": 320}}}
