@@ -1,5 +1,5 @@
 {
-  "about": "The v2 identity's colours, as the operator's guide states them and as the masters carry them (read 2026-12-20). Artwork colours, not interface tokens: core/TOKENS.json stays the interface authority, and the differences between the two are listed in core/IDENTITY.md for the operator to settle. tools/check_identity.py holds the masters to this record.",
+  "about": "The v2 identity's colours, as the operator's guide states them and as the masters carry them (read 2026-12-20). Artwork colours, not interface tokens: core/TOKENS.json stays the interface authority, and the two are separate objects by operator decision (2026-12-20, core/IDENTITY.md): the differences are recorded under token_differences, and any alignment will be decided token by token. tools/check_identity.py holds the masters to this record.",
   "tones": {
     "about": "The guide's colour table: three tones per brand, which follow the light. Clair is the top face, base the left face, ombre the right face. Only the flat small size paints these exact values; the full and mid sizes paint gradients of their own.",
     "gnosix-cube": {
@@ -271,7 +271,7 @@
     ]
   },
   "token_differences": {
-    "about": "The v2 tones against the interface tokens of core/TOKENS.json, reading light/base/shadow as 300/base/700. The tokens are unchanged; whether they follow the v2 tones is the operator's decision. The step mapping is a reading, not a statement of the guide.",
+    "about": "The v2 tones against the interface tokens of core/TOKENS.json, reading light/base/shadow as 300/base/700. The tokens are unchanged: brand is not interface (operator, 2026-12-20); any alignment is decided token by token. The step mapping is a reading, not a statement of the guide.",
     "color.signalOrange.300": {
       "token": "#FF8E40",
       "v2": "#FF8A2E",

@@ -83,7 +83,9 @@ The guide's contrast notes, checked: prompt white on the terminal is 14.7:1; eve
 
 ### The v2 colours and the interface tokens
 
-The identity's tones are not the interface tokens, and this change does not touch `core/TOKENS.json`. The two differ on every brand step — the three steps of `signalOrange`, `royalBlue` and `beretGreen` read as `300`/`base`/`700` against light/base/shadow — and on `neutral.anthracite` (night ground and terminal) and `neutral.shellWhite` (prompt white). The exact pairs are recorded in `assets/identity/palette.json` under `token_differences`, and the gate checks that the record still quotes the current tokens. **Whether the tokens follow the v2 tones is a design decision left to the operator**, and the step mapping is a reading, not a statement of the guide.
+The identity's tones are not the interface tokens, and this change does not touch `core/TOKENS.json`. The two differ on every brand step — the three steps of `signalOrange`, `royalBlue` and `beretGreen` read as `300`/`base`/`700` against light/base/shadow — and on `neutral.anthracite` (night ground and terminal) and `neutral.shellWhite` (prompt white). The exact pairs are recorded in `assets/identity/palette.json` under `token_differences`, and the gate checks that the record still quotes the current tokens. The step mapping is a reading, not a statement of the guide.
+
+**Brand is not interface (operator decision, 2026-12-20):** the cubes' brand colours and the interface tokens are two objects; the v2 tones stay the artwork's, in `palette.json`, the interface tokens do not move, and any later alignment will be decided token by token.
 
 ## gnosix_DS mark
 

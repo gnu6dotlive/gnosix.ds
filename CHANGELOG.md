@@ -29,8 +29,9 @@ the v1 hashes change accordingly. The site's icons are now the gnosix_DS
 mark rendered at each size from its own master. The container gates keep
 judging the v1 files, under names that say so, and a new gate judges the
 v2 masters as drawings (`tools/check_identity.py`). The interface tokens
-are unchanged: how they differ from the v2 tones is recorded in
-`assets/identity/palette.json` for the operator to decide. The package's
+are unchanged, by decision: brand is not interface, and any later alignment
+is decided token by token; how they differ from the v2 tones is recorded in
+`assets/identity/palette.json`. The package's
 own demonstration surfaces still show v1, and move in the next change.
 
 **The Agnosix mark is the hand.** `assets/identity/agnosix-hand.svg` replaces

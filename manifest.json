@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "dc630e827b91e22920e09c497a2ebe411ae93c9d2fd6af0b911bbb005f734e48",
+  "contract_digest": "78648db46dbf5e31046417646ec862d6bcbb44d082acbc9e4078293d5d1fb0f7",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "76fa7309b59303b96ffded73b48d5a2414c4945a7ba97211e3c51869aba4c077"
+      "sha256": "8f9d6951b61160ae3373314e20d2b578a8ef059c56d85b42071f3ecec23c2fdd"
     },
     {
       "class": "evidence",
@@ -622,7 +622,7 @@
     {
       "class": "core",
       "path": "assets/identity/palette.json",
-      "sha256": "160709f8e21917d694dfb2a6ba40755b013a48564e15ef40b1e4948504d89bd3"
+      "sha256": "ac4650b76b8be4525071eaeb33d93816d1ebe210f8d65d064f370bdeb7922ea1"
     },
     {
       "class": "core",
@@ -747,7 +747,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "3f4402f26c03a130736141e8366839f71089e37bda0382d2e3b4261aeb05729f"
+      "sha256": "015635620482205457a0b0adfeb184f5b50d6ba124f23c22de286987020248cc"
     },
     {
       "class": "core",
