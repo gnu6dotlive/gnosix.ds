@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="664" height="664" viewBox="180 173 664 664">
+  <title>Agnosix — hand mark, display crop</title>
+  <desc>Vector-native identity mark for the Agnosix web shell: a hand of three off-white cards on a charcoal ground, the side cards tilted behind the front one and parted from it by a charcoal seam; a crescent on the left card, a four-point star on the right, and on the front card a charcoal ring around one orange dot. Display crop of the master: the same artwork, only the viewBox is tighter, so the hand fills a small UI slot. No pixel is redrawn.</desc>
+  <rect width="1024" height="1024" fill="#111418"/>
+  <g fill="#F7F3ED">
+    <rect x="232" y="352" width="250" height="350" rx="34" transform="rotate(-15 357 527)"/>
+    <rect x="542" y="352" width="250" height="350" rx="34" transform="rotate(15 667 527)"/>
+  </g>
+  <g fill="#111418">
+    <path d="M318 497a34 34 0 1 0 26 56a27 27 0 1 1 -26 -56z"/>
+    <path d="M714 495l14 33l33 14l-33 14l-14 33l-14 -33l-33 -14l33 -14z" transform="rotate(15 714 542)"/>
+  </g>
+  <rect x="352" y="296" width="320" height="418" rx="44" fill="#111418"/>
+  <rect x="368" y="310" width="288" height="390" rx="34" fill="#F7F3ED"/>
+  <circle cx="512" cy="505" r="98" fill="#111418"/>
+  <circle cx="512" cy="505" r="76" fill="#F7F3ED"/>
+  <circle cx="512" cy="505" r="56" fill="#FF6A00"/>
+</svg>

@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "d4ea245492b7bf0b0bf8ffe2b3b7eb76e35701cdf32371de6bcaecc4f9de36ee",
+  "contract_digest": "f41848b09dfb4a15a8de9b2e1a4609b795950516f303ff9fc976d590bccb8499",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "f37ebe228b64f873a073eb66de8ed2c588ffbf9690324f202a119b58d10dc0dd"
+      "sha256": "8b9a3adbbd029d5e30f1f1e26993c8906be8781849295aceb5f9649712b725a5"
     },
     {
       "class": "evidence",
@@ -376,6 +376,16 @@
     },
     {
       "class": "core",
+      "path": "assets/identity/agnosix-hand-mark.svg",
+      "sha256": "ccc5a59e0a315773c1e153836b3b9a305511e4ee87e7f3c059ec757abc355fc8"
+    },
+    {
+      "class": "core",
+      "path": "assets/identity/agnosix-hand.svg",
+      "sha256": "7dd5a5987f1953be8dd0a83510b4a1fa5496c77d7e259a96ebfc2e74689660d7"
+    },
+    {
+      "class": "core",
       "path": "assets/identity/agnosix-mark.svg",
       "sha256": "a0c564e9e8e0c180e3e26cc548cd181c226b4b5a3b864215710db2ecbe1da50f"
     },
@@ -502,7 +512,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "c79c7b749d156ea3b8b0bec654c626917e08f8cbd1f58edf1fe1b6cc69837a5d"
+      "sha256": "f5469965dc9bc393f4124af9f54f2fb61bbbbfd20aa47f3792ac5b6120929d0c"
     },
     {
       "class": "core",
@@ -1052,7 +1062,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "46980e75f72aad0690b6d2b7fea3b2ae6b62396105a9d4706e60fd223707f9b0"
+      "sha256": "f7954881567d8df69d96fea5b799a5425706d3367f5df9816c5fbc7dc5605ab4"
     },
     {
       "class": "evidence",
