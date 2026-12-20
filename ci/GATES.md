@@ -105,7 +105,7 @@ python3 tools/rebuild_manifest.py --check
 
 Expected: `clean`.
 
-## 12. Alpha masters are straight
+## 12. The retired v1 alpha masters are straight
 
 ```bash
 python3 tools/rekey_alpha.py --check
@@ -121,7 +121,7 @@ python3 tools/repair_mascot_alpha.py --check
 
 Expected: `[ok]`.
 
-## 14. Svg wrappers embed once
+## 14. The retired v1 svg wrappers embed once
 
 ```bash
 python3 tools/rebuild_svg_wrappers.py --check
@@ -129,13 +129,17 @@ python3 tools/rebuild_svg_wrappers.py --check
 
 Expected: `--check: nothing written`.
 
-## 15. Favicons are the right crop
+## 15. The favicons are the mark rendered at their size
 
 ```bash
 python3 tools/build_favicons.py --check
 ```
 
-Expected: `--check: nothing written`.
+Expected: `--check: nothing written`. Each icon is the gnosix_DS mark's
+vector master for its size range (small to 47 px, mid to 255 px, full
+above), rendered by rsvg-convert and compared with the shipped icon.
+Without rsvg-convert the gate skips (exit 3): it has nothing to render
+with, and a skip is not a pass.
 
 ## 16. Icon subset is vendored
 
@@ -308,5 +312,20 @@ read (eight in the repository; the release archive ships fewer). Each shipped
 sheet is read to the end of its cascade (CMP-002): the field's code block
 and note still write a stripe in `gnu6.css`, and AMD-001, appended last,
 replaces both. The frozen legacy copy is not read.
+
+## 37. The identity masters are native vectors
+
+```bash
+python3 tools/check_identity.py
+```
+
+Expected: `PASS: the identity masters are native vectors (16 masters, 16 logotypes, no provenance)`.
+The v2 masters and logotypes are drawn, so the container gates (12, 14)
+have nothing to judge in them; this gate judges what a vector master
+holds: drawing elements only, no raster, script, link or foreign URL, an
+intrinsic size, the palette recorded from the files, the guide's tones and
+dark face in the flat size, the name of a logotype never in its brand's
+colour, and no provenance metadata anywhere in the identity
+tree (a PNG may carry only the chunks a picture needs).
 
 ---

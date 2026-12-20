@@ -1,123 +1,125 @@
 #!/usr/bin/env python3
-"""Rebuild the site favicon as a transparent, correctly sized icon set.
+"""Render the site's icon set from the gnosix_DS mark's vector masters.
 
-The V3.4.0 `site/favicon.png` was 128x128, fully opaque, and carried the ratified
-mark's dark field baked into every corner. On a light browser tab or a light title bar
-it rendered as a dark square, which is the most visible possible failure for the one
-asset a visitor cannot opt out of seeing.
+Until the v2 identity (operator, 2026-12-20) the icons were cut from the v1
+mark, a painted raster: a crop of the PNG, its dark field keyed to alpha by a
+flood fill. The v2 mark is drawn, and it is drawn three times, once for each
+size range the guide sets, because what holds at 512 px is a blot at 16:
 
-It was also a single undersized file. 128px is not a size any browser requests for a
-tab; browsers ask for 32, 16, 180 (touch) and 192 (PWA). Shipping one size means the
-browser always has to downscale, and downscale a 128 with no alpha does it badly.
+    256 px and up   gnosix-ds-mark-alpha.svg        (full)
+    48 to 255 px    gnosix-ds-mark-mid-alpha.svg    (mid)
+    16 to 47 px     gnosix-ds-mark-small-alpha.svg  (small, flat)
 
-This tool regenerates the icon from the ratified mark master rather than editing the
-existing bitmap. The existing file is exactly a LANCZOS downscale of the `viewBox`
-crop declared in `gnosix-ds-mark.svg`, so re-deriving from that crop reproduces the
-ratified appearance and changes only the container: the dark field becomes alpha, and
-the artwork itself is untouched. That is a container repair under ID-003.
+So each icon is the master for its size, rendered by rsvg-convert at that
+size, never a downscale of a larger one. The masters are transparent, so the
+icons carry no field to key: a light tab shows the mark, not a dark square.
 
-The field is keyed with a flood fill from the image border rather than a global
-threshold. The mark's dark plate outlines sit close to the field colour, so a threshold
-would either eat the outlines or leave a halo; a border-connected fill cannot reach them
-because they are enclosed by the plates.
+`--check` renders again and compares with the icons the site ships. The
+comparison allows a small difference, because two builds of a rasteriser
+need not antialias identically; a redrawn or re-coloured mark differs by far
+more. Without rsvg-convert there is nothing to render with, and the gate
+says so (exit 3) instead of passing; the suite still judges the shipped
+icons without a renderer (tests/test_assets.py).
+
+    python3 tools/build_favicons.py           # write site/favicon-*.png
+    python3 tools/build_favicons.py --check   # compare, write nothing
 """
 
 from __future__ import annotations
 
 import argparse
+import shutil
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
-import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parents[1]
-MARK = ROOT / "assets" / "identity" / "v1" / "gnosix-ds-mark.png"
+IDENTITY = ROOT / "assets" / "identity"
 SITE = ROOT / "site"
-
-# Must match the viewBox declared for gnosix-ds-mark.svg in tools/rebuild_svg_wrappers.py.
-CROP = (250, 205, 1000, 955)
 
 SIZES = (16, 32, 48, 180, 192, 512)
 
-# A pixel counts as field while it is within this distance of the seed field colour.
-FIELD_TOLERANCE = 10.0
+# The guide's size ranges (core/IDENTITY.md).
+def master_for(size: int) -> Path:
+    if size >= 256:
+        return IDENTITY / "gnosix-ds-mark-alpha.svg"
+    if size >= 48:
+        return IDENTITY / "gnosix-ds-mark-mid-alpha.svg"
+    return IDENTITY / "gnosix-ds-mark-small-alpha.svg"
 
 
-def extract_rgba() -> Image.Image:
-    """Return the mark crop with its authored field carried as alpha."""
-    with Image.open(MARK) as handle:
-        mark = np.array(handle.convert("RGB")).astype(np.float64)
-    x0, y0, x1, y1 = CROP
-    crop = mark[y0:y1, x0:x1]
+# Largest per-channel difference allowed between a fresh render and the
+# shipped icon, composited on black and on white, and the share of pixels
+# that may differ at all.
+TOLERANCE = 24
+SHARE = 0.02
 
-    field = np.array([12.0, 13.0, 18.0])
-    seed = crop[0, 0]
-    if np.abs(seed - field).max() > FIELD_TOLERANCE:
-        raise ValueError(f"expected a dark field at the crop origin, found {seed}")
+SKIP = 3
 
-    # Border-connected flood fill: the field is what the corners can reach without
-    # crossing artwork. Iterating a binary dilation to a fixed point is simple and, at
-    # this image size, fast enough to run inside a test.
-    close = np.abs(crop - seed).max(axis=2) <= FIELD_TOLERANCE
-    reachable = np.zeros(close.shape, dtype=bool)
-    reachable[0, :] = close[0, :]
-    reachable[-1, :] = close[-1, :]
-    reachable[:, 0] = close[:, 0]
-    reachable[:, -1] = close[:, -1]
 
-    while True:
-        grown = reachable.copy()
-        for dy in (-1, 0, 1):
-            for dx in (-1, 0, 1):
-                grown |= np.roll(reachable, (dy, dx), axis=(0, 1))
-        grown &= close
-        if np.array_equal(grown, reachable):
-            break
-        reachable = grown
+def render(size: int, out: Path) -> Image.Image:
+    subprocess.run(["rsvg-convert", "-w", str(size), "-h", str(size),
+                    "-o", str(out), str(master_for(size))], check=True)
+    with Image.open(out) as handle:
+        return handle.convert("RGBA")
 
-    alpha = np.where(reachable, 0, 255).astype(np.uint8)
-    return Image.fromarray(np.dstack([crop.astype(np.uint8), alpha]), mode="RGBA")
+
+def differs(fresh: Image.Image, shipped: Image.Image) -> str | None:
+    if fresh.size != shipped.size:
+        return f"size {shipped.size}, expected {fresh.size}"
+    for ground in ((0, 0, 0), (255, 255, 255)):
+        a = Image.new("RGBA", fresh.size, ground + (255,))
+        b = a.copy()
+        a.alpha_composite(fresh)
+        b.alpha_composite(shipped)
+        delta = ImageChops.difference(a.convert("RGB"), b.convert("RGB"))
+        worst = max(high for _, high in delta.getextrema())
+        moved = sum(1 for value in delta.convert("L").get_flattened_data() if value > 2)
+        if worst > TOLERANCE or moved > SHARE * fresh.width * fresh.height:
+            return f"differs from a fresh render (worst {worst}, {moved} pixels)"
+    return None
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true",
-                        help="report what would change without writing")
+                        help="compare with the shipped icons without writing")
     args = parser.parse_args()
 
-    source = extract_rgba()
-    width, height = source.size
+    if not shutil.which("rsvg-convert"):
+        print("SKIP: rsvg-convert is not installed, so there is nothing to render with")
+        return SKIP
 
-    # Interior pixels must be untouched artwork; only the field may become transparent.
-    array = np.array(source)
-    opaque = array[:, :, 3] == 255
-    if not opaque.any():
-        print("FAIL: flood fill removed the whole mark", file=sys.stderr)
+    problems = []
+    with tempfile.TemporaryDirectory() as scratch:
+        for size in SIZES:
+            fresh = render(size, Path(scratch) / f"{size}.png")
+            path = SITE / f"favicon-{size}.png"
+            if args.check:
+                if not path.is_file():
+                    problems.append(f"{path.name}: missing")
+                    continue
+                with Image.open(path) as handle:
+                    problem = differs(fresh, handle.convert("RGBA"))
+                if problem:
+                    problems.append(f"{path.name}: {problem}")
+            else:
+                fresh.save(path, optimize=True)
+                # favicon.png stays the 32 px icon, so older references resolve.
+                if size == 32:
+                    fresh.save(SITE / "favicon.png", optimize=True)
+
+    for problem in problems:
+        print(f"FAIL: {problem}")
+    if problems:
         return 1
-    if opaque.mean() > 0.97:
-        print("FAIL: field was not removed", file=sys.stderr)
-        return 1
-
-    written = []
-    for size in SIZES:
-        resized = source.resize((size, size), Image.LANCZOS)
-        path = SITE / f"favicon-{size}.png"
-        if not args.check:
-            resized.save(path, optimize=True)
-        written.append((path, resized))
-
-    # Keep favicon.png as the 32px icon so existing references still resolve.
-    legacy = dict(written)[SITE / "favicon-32.png"]
-    if not args.check:
-        legacy.save(SITE / "favicon.png", optimize=True)
-
-    total = sum(p.stat().st_size for p, _ in written if p.exists()) if not args.check else 0
-    verb = "would write" if args.check else "wrote"
-    print(
-        f"{verb} {len(written)} icon sizes from the {width}x{height} mark crop; "
-        f"opaque coverage {opaque.mean() * 100:.1f}%; total {total / 1024:.0f} KB"
-    )
+    ranges = ", ".join(f"{size}:{master_for(size).stem.replace('gnosix-ds-mark-', '')}"
+                       for size in SIZES)
+    print(f"{'checked' if args.check else 'wrote'} {len(SIZES)} icons from the mark's "
+          f"vector masters ({ranges})")
     if args.check:
         print("--check: nothing written")
     return 0

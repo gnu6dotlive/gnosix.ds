@@ -6,7 +6,7 @@
 inspectable reference scenes that carry one design system from the browser to
 Compose to GPUI — without turning any toolkit into the design system.
 
-`v4.6.0` · MIT · 37 gates, one command
+`v4.6.0` · MIT · 38 gates, one command
 
 </div>
 
@@ -279,9 +279,9 @@ the contrast table measures what the palette says   the token exports are curren
 the role layer is bound to the contract             the component stylesheet is what the spec projects
 every colour is one of ours                         the surfaces use the system's colours
 version authority                                   contract validates
-manifest matches the tree                           alpha masters are straight
-mascot alpha is repaired                            svg wrappers embed once
-favicons are the right crop                         icon subset is vendored
+manifest matches the tree                           the retired v1 alpha masters are straight
+mascot alpha is repaired                            the retired v1 svg wrappers embed once
+the favicons are the mark rendered at their size    icon subset is vendored
 no ad-hoc glyphs                                    the FigCraft projection matches the source
 the two token projections agree                     the web code matches the design
 the native profile compiles and its tests pass      the gnu6-design package is what the contract cuts
@@ -292,7 +292,7 @@ the work's own places are inside the repository     the native profile carries t
 every scheme keeps the system's guarantees          the register of retractions is honest
 the register of intent is honest                    the consultation suite is what the contract says
 the register of upstream is honest                  no edge stripe survives the cascade
-test suite
+the identity masters are native vectors             test suite
 ```
 
 ### What each gate must say

@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
   "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "8964c12defe23437fdcaab0336396984e69191f0d4926dfc9749a7c920c7c767",
+  "contract_digest": "e5deaeb49444ee650dc97f701b3848ee85881cf57e506bc5d14ef15c0368840e",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "096dd0b4a660bcba68a5144ceed23db47e99f7b20e0baa2bff9f53956a663970"
+      "sha256": "35447e5230ae8ce9b6026d36aa98701c2da080916dcea51ac0276e45fa0cd289"
     },
     {
       "class": "evidence",
@@ -616,6 +616,11 @@
     },
     {
       "class": "core",
+      "path": "assets/identity/palette.json",
+      "sha256": "2ae3a6e28e31f14d7e71ca62d7a07be4e57495acc003ef25a4b0dd75305e33de"
+    },
+    {
+      "class": "core",
       "path": "assets/identity/v1/gnosix-cube-alpha.png",
       "sha256": "af177020fb05dd726638de592c1241105ea7e4c3a0eb3532f4c646bda4b0cff4"
     },
@@ -707,7 +712,7 @@
     {
       "class": "evidence",
       "path": "ci/GATES.md",
-      "sha256": "7653e6746e8f0ef8ffa077cc680b49117ae48c6e96a2074f5b074d6fd5c6d2e4"
+      "sha256": "5eec3a32eed1080598fc3e4fbf1b9728144d901e1ae0da1901e885a2371374fb"
     },
     {
       "class": "core",
@@ -1207,37 +1212,37 @@
     {
       "class": "evidence",
       "path": "site/favicon-16.png",
-      "sha256": "8609b63015e34ec8da83347ccf84ccafa730d1c19b68dd89b7cd54810638c977"
+      "sha256": "6ff4dba6de200dc1e8f4900441b0751a4b5df0906ba5b3ec94709c926af82347"
     },
     {
       "class": "evidence",
       "path": "site/favicon-180.png",
-      "sha256": "f7efcdaf36895fbbc848348cfe85755da0f9d16b29e5d34025b3cae7cf24167e"
+      "sha256": "36692a53cb19edd932f8fdc79d79d0befa50c910dd73986859d09d2ee25ebd61"
     },
     {
       "class": "evidence",
       "path": "site/favicon-192.png",
-      "sha256": "b8abd0f20647b0e38ad8179c009d09fa7351d30f33be783bbf92256ae8706cb9"
+      "sha256": "95ec2a6ec50899776b3137541ea2cddcc13c5780f7129379073b29de99a7a164"
     },
     {
       "class": "evidence",
       "path": "site/favicon-32.png",
-      "sha256": "927e481f8d69b8922b71a6df3e7e47da75288be15402819524407c1af2756de9"
+      "sha256": "864d0563dd1fd157468bad21c7a5bb9b1d978a3395066643c359706b67416082"
     },
     {
       "class": "evidence",
       "path": "site/favicon-48.png",
-      "sha256": "49071737735fdbf420137c28c64257fba29908c3906dee961c3e0bd8be64f43b"
+      "sha256": "dcb38f2d362725ff6071a335d35d0278e02eba20e38c88db7b22250a2ee2201e"
     },
     {
       "class": "evidence",
       "path": "site/favicon-512.png",
-      "sha256": "5b8b0424161ef32236fccc420293d05f3d89ebe3304b2e6cbfd608e3ac44eb26"
+      "sha256": "589d5cd3bb300f916fd43f4b596d9105c7795803efdee23f4e319b2a5d453274"
     },
     {
       "class": "evidence",
       "path": "site/favicon.png",
-      "sha256": "927e481f8d69b8922b71a6df3e7e47da75288be15402819524407c1af2756de9"
+      "sha256": "864d0563dd1fd157468bad21c7a5bb9b1d978a3395066643c359706b67416082"
     },
     {
       "class": "evidence",
@@ -1287,7 +1292,7 @@
     {
       "class": "evidence",
       "path": "tests/test_assets.py",
-      "sha256": "68317ff87711a455b3f83c43052dcd9f100cbb270f3dfb37c5316743ba0c7b2c"
+      "sha256": "802a46707fefca8a4d7c4ef92f5bbd55a7167d4687bedd62190d84285ab8ab12"
     },
     {
       "class": "evidence",
@@ -1387,7 +1392,7 @@
     {
       "class": "evidence",
       "path": "tools/build_favicons.py",
-      "sha256": "b30363638c26f22e79f55131e418ef051a26403b7c94910bf85263d4e4d6da91"
+      "sha256": "723c2c9a59ffd487ba70e9471747ce619ae2a9e6cbbe95cd0a25c1c8c9bb2fed"
     },
     {
       "class": "evidence",
@@ -1413,6 +1418,11 @@
       "class": "evidence",
       "path": "tools/check_fonts.py",
       "sha256": "960b15f4c144b4979f0ff422df45f6b22d1f82d1fcd9a9e0ac6e0b97c81dade0"
+    },
+    {
+      "class": "evidence",
+      "path": "tools/check_identity.py",
+      "sha256": "1f9c7e4f0aa880e22b08d47bdbb987a68df56b180799a16e33e7e4e892771f80"
     },
     {
       "class": "evidence",
@@ -1442,7 +1452,7 @@
     {
       "class": "evidence",
       "path": "tools/ci.py",
-      "sha256": "cd476da29003b1395aa16e229c911ae84cef6f600240c7a599bd62c41fbfe8b7"
+      "sha256": "c1f563f59540d30eb1309a372fd02ede1b60594671fc22590828e5fdf5926ab9"
     },
     {
       "class": "evidence",
