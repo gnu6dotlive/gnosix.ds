@@ -15,9 +15,10 @@ renamed from their former name. Former-name spellings remain only in machine
 schema identifiers, technical filenames, identity artwork and historical
 entries below.
 
-**The Instagram profile, 2.0.0.** `profiles/instagram/` binds the platform's
-formats, three substrates and ten rules to the contract, for stills,
-carousels, stories and reels. A picture is one plate seen from the front: it
+**The Instagram profile, 2.1.0.** `profiles/instagram/` binds the platform's
+formats, five substrates and eleven rules to the contract, for stills,
+carousels, stories and reels. Signal Orange and Beret Green are full grounds
+beside night, Royal Blue and Shell White, each with its measured inks. A picture is one plate seen from the front: it
 is cut to state something and raised to show something. Depth may carry heat,
 a declared quantity drawn from values the contract already holds. Reels close
 on their own first frame. It adds no colour and no token, and its numbers are

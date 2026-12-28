@@ -458,7 +458,7 @@ declared reduced-motion projection, and seven seams. It deliberately does
 ### Instagram
 
 `profiles/instagram/` says how the system speaks on Instagram: the formats and
-their safe areas, three substrates and ten rules, each bound to a rule or a
+their safe areas, five substrates and eleven rules, each bound to a rule or a
 law of the contract. Its numbers are target-local, and it declares two
 typographic deviations. It is `mapped`; `status.json` lists what is not proven.
 

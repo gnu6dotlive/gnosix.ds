@@ -11,6 +11,16 @@ def load(rel):
     return json.loads((ROOT / rel).read_text(encoding="utf-8"))
 
 
+def contrast(one, other):
+    def luminance(value):
+        channels = [int(value[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        red, green, blue = [c / 12.92 if c <= .03928 else ((c + .055) / 1.055) ** 2.4
+                            for c in channels]
+        return .2126 * red + .7152 * green + .0722 * blue
+    high, low = sorted((luminance(one), luminance(other)), reverse=True)
+    return (high + .05) / (low + .05)
+
+
 def resolve(reference):
     """The value a colour binding points to, or a KeyError."""
     source, pointer = reference.split("#", 1)
@@ -45,6 +55,27 @@ class InstagramProfileTests(unittest.TestCase):
             for role, colour in roles.items():
                 with self.subTest(substrate=name, role=role):
                     self.assertIn(colour, bindings)
+
+    def test_every_text_reads_on_its_ground(self):
+        bindings = self.profile["colours"]["bindings"]
+        for name, roles in self.profile["substrates"].items():
+            for ink in ("ink", "ink_muted"):
+                with self.subTest(substrate=name, ink=ink):
+                    self.assertGreaterEqual(
+                        contrast(resolve(bindings[roles[ink]]), resolve(bindings[roles["ground"]])), 4.5)
+
+    def test_leads_and_action_are_declared_for_every_ground(self):
+        bindings = self.profile["colours"]["bindings"]
+        for name, roles in self.profile["substrates"].items():
+            with self.subTest(substrate=name):
+                leads = self.profile["leads"][name]
+                self.assertEqual(leads[0], roles["lead"])
+                self.assertLessEqual(set(leads), set(bindings))
+                action = self.profile["action"][name]
+                self.assertNotEqual(action["piece"], roles["ground"])
+                self.assertGreaterEqual(
+                    contrast(resolve(bindings[action["piece"]]), resolve(bindings[action["word"]])), 4.5)
+        self.assertLessEqual(set(self.profile["heat"]["grounds"]), set(self.profile["substrates"]))
 
     def test_heat_runs_from_surface_to_floor_on_bound_colours(self):
         stops = self.profile["heat"]["stops"]
