@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to gnosix_DS are recorded here. The format follows
+All notable changes to gnu6.live topological.ds are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 adheres to [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
@@ -10,10 +10,15 @@ package states a version is a slot that `tools/version.py` keeps in step, and
 
 ## [Unreleased]
 
+**Renamed to gnu6.live topological.ds (2026-12-28).** The repository and the design system are
+renamed from their former name. Former-name spellings remain only in machine
+schema identifiers, technical filenames, identity artwork and historical
+entries below.
+
 **The v2 identity: one cube, one door, one prompt.** The operator adopted
 it on 2026-12-20. Every brand is the same cube in its own colour, with a
 dark terminal face that carries its prompt: `>_` on the right for gnosix,
-`>$` on the left for gnu6.live, `>#` on top for gnu.in.labs; the gnosix_DS
+`>$` on the left for gnu6.live, `>#` on top for gnu.in.labs; the gnu6.live topological.ds
 mark is a stack of three plates of the same cube. The masters are native
 vectors, drawn on one module and one stroke, in three sizes (full from
 256 px, mid from 48 px, small from 16 px), opaque or transparent; sixteen
@@ -25,7 +30,7 @@ questions.
 The v1 masters move to `assets/identity/v1/` as provenance and stay held
 byte-exact. Their C2PA provenance box, and the manifest every v2 source
 file carried, are removed with the drawing proved identical to the pixel;
-the v1 hashes change accordingly. The site's icons are now the gnosix_DS
+the v1 hashes change accordingly. The site's icons are now the gnu6.live topological.ds
 mark rendered at each size from its own master. The container gates keep
 judging the v1 files, under names that say so, and a new gate judges the
 v2 masters as drawings (`tools/check_identity.py`). The interface tokens

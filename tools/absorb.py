@@ -139,7 +139,7 @@ def vendor(consumer: Path, where: str) -> list[str]:
         written.append(str((target / name).relative_to(consumer)))
     document = {
         "schema": "gnosix_DS.lock.v1",
-        "system": "gnosix.ds",
+        "system": "gnu6.live topological.ds",
         "version": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),
         "path": where,
         "files": lock,

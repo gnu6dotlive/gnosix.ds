@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the site's icon set from the gnosix_DS mark's vector masters.
+"""Render the site's icon set from the gnu6.live topological.ds mark's vector masters.
 
 Until the v2 identity (operator, 2026-12-20) the icons were cut from the v1
 mark, a painted raster: a crop of the PNG, its dark field keyed to alpha by a

@@ -1,6 +1,7 @@
 # The FigCraft projection
 
-`gnosix-ds.figcraft` is the gnosix design system as a FigCraft project: seven
+`gnosix-ds.figcraft` is the gnu6.live topological.ds design system as a FigCraft project (the
+artifact keeps its legacy filename): seven
 pages built from the token source, the rules, the icon manifest and the
 reference scenes.
 

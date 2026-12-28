@@ -109,22 +109,22 @@ TEXT_SLOTS: list[tuple[str, str, str]] = [
      r'(?P<pre><meta name="gnosix-contract-version" content=")' + VERSION_PATTERN + r'(?P<post>")',
      "the contract version the page declares"),
     ("site/index.html",
-     r'(?P<pre><title>gnosix_DS 0)' + VERSION_PATTERN + r'(?P<post> — Portable visual reference</title>)',
+     r'(?P<pre><title>gnu6\.live topological\.ds 0)' + VERSION_PATTERN + r'(?P<post> — Portable visual reference</title>)',
      "the document title"),
     ("site/index.html",
      r'(?P<pre><span class="version">0)' + VERSION_PATTERN + r'(?P<post> / PORTABLE CONTRACT</span>)',
      "the version badge"),
     ("site/index.html",
-     r'(?P<pre><span class="eyebrow">gnosix_DS / V)' + VERSION_PATTERN + r'(?P<post></span>)',
+     r'(?P<pre><span class="eyebrow">gnu6\.live topological\.ds / V)' + VERSION_PATTERN + r'(?P<post></span>)',
      "the hero eyebrow"),
     ("site/index.html",
      r'(?P<pre><code>0)' + VERSION_PATTERN + r'(?P<post> / 1440 / project://gnosix)',
      "the technical line"),
     ("site/index.html",
-     r'(?P<pre><span>gnosix_DS / 0)' + VERSION_PATTERN + r'(?P<post> / portable contract</span>)',
+     r'(?P<pre><span>gnu6\.live topological\.ds / 0)' + VERSION_PATTERN + r'(?P<post> / portable contract</span>)',
      "the footer credit"),
     ("site/site.webmanifest",
-     r'(?P<pre>"name": "gnosix_DS 0)' + VERSION_PATTERN + r'(?P<post> — Portable visual reference")',
+     r'(?P<pre>"name": "gnu6\.live topological\.ds 0)' + VERSION_PATTERN + r'(?P<post> — Portable visual reference")',
      "the installed application name"),
     ("README.md",
      r'(?P<pre>`v)' + VERSION_PATTERN + r'(?P<post>` · MIT · )',
@@ -136,7 +136,7 @@ def reference_svg_slots() -> list[tuple[str, str, str]]:
     slots = []
     for path in sorted((ROOT / "references").glob("*.svg")):
         slots.append((f"references/{path.name}",
-                      r'(?P<pre>gnosix_DS 0)' + VERSION_PATTERN + r'(?P<post>\s+•)',
+                      r'(?P<pre>gnu6\.live topological\.ds 0)' + VERSION_PATTERN + r'(?P<post>\s+•)',
                       "the sheet caption"))
     return slots
 
@@ -144,7 +144,7 @@ def reference_svg_slots() -> list[tuple[str, str, str]]:
 def manifest_slots() -> list[tuple[str, str, str]]:
     return [
         ("manifest.json", r'(?P<pre>"version": ")' + VERSION_PATTERN + r'(?P<post>")', "the package version"),
-        ("manifest.json", r'(?P<pre>"name": "gnosix_DS V)' + VERSION_PATTERN + r'(?P<post> )', "the package name"),
+        ("manifest.json", r'(?P<pre>"name": "gnu6\.live topological\.ds V)' + VERSION_PATTERN + r'(?P<post> )', "the package name"),
     ]
 
 
