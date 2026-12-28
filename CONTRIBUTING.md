@@ -1,6 +1,6 @@
 # Contributing
 
-gnosix_DS is a portable design contract: rules, tokens, reference scenes and
+gnu6.live topological.ds is a portable design contract: rules, tokens, reference scenes and
 explicit platform mappings. Contributions should preserve the project's
 authority and evidence boundaries rather than treating it as a conventional
 theme or a set of mockups.

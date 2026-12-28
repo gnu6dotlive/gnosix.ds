@@ -1,9 +1,9 @@
-# The qualification image for gnu6/gnosix.ds.
+# The qualification image for gnu6/gnu6-live-topological-ds.
 #
 #   docker build -f ci/gnosix-ds.Dockerfile -t forge/gnosix-ds-ci:2 ci
 #
 # Revision 2 adds rsvg-convert (librsvg2-bin): the favicon gate renders the
-# gnosix_DS mark's vector masters, and without a renderer it can only skip.
+# gnu6.live topological.ds mark's vector masters, and without a renderer it can only skip.
 #
 # A new revision is a new tag (forge/gnosix-ds-ci:3) and one line in
 # .gitlab-ci.yml: the image never changes under a pipeline.

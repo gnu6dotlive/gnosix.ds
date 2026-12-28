@@ -1,9 +1,9 @@
 {
   "package": "gnu6-design",
   "version": "4.6.0",
-  "source": "gnosix.ds — packaging/gnu6-design, re-cut from the contract",
+  "source": "gnu6.live topological.ds — packaging/gnu6-design, re-cut from the contract",
   "files": {
-    "gnu6.css": "2af8bb340a6dd10571fc6fe50bdbeb74e7c24f78a6c850a92bbce1ddfcc07f3b"
+    "gnu6.css": "2020f16e0c3a9f6e3a241b9566006dd00cca68d2ac530a16c6a8fc5286da0af9"
   },
   "note": "The package a consumer vendors. The sheet is the field's component vocabulary with the system's own namespace; the names are the ones the system publishes, and the values are the contract's."
 }

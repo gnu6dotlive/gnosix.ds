@@ -297,7 +297,7 @@ def build() -> tuple[str, list[str], str]:
     # the version it is cut from now.
     header = re.sub(r"^/\* gnu6-design [^*]*\*/",
                     f"/* gnu6-design — re-cut by tools/package_gnu6_design.py from\n"
-                    f"   gnosix.ds {(ROOT / 'VERSION').read_text(encoding='utf-8').strip()}. "
+                    f"   gnu6.live topological.ds {(ROOT / 'VERSION').read_text(encoding='utf-8').strip()}. "
                     "Do not edit. */",
                     rebound, count=1)
     sheet = (header.rstrip("\n") + "\n" + system_block() + role_block()
@@ -309,7 +309,7 @@ def lock_for(sheet: str) -> str:
     document = {
         "package": "gnu6-design",
         "version": (ROOT / "VERSION").read_text(encoding="utf-8").strip(),
-        "source": "gnosix.ds — packaging/gnu6-design, re-cut from the contract",
+        "source": "gnu6.live topological.ds — packaging/gnu6-design, re-cut from the contract",
         "files": {"gnu6.css": hashlib.sha256(sheet.encode("utf-8")).hexdigest()},
         "note": "The package a consumer vendors. The sheet is the field's component "
                 "vocabulary with the system's own namespace; the names are the ones "

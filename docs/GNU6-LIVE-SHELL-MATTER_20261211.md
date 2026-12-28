@@ -1,10 +1,10 @@
 # GNU6.LIVE SHELL — MATTER ET JETONS
 
-**Extrait d'autorité** du plan maître `gnu6-live/docs/superpowers/specs/2026-12-11-gnu6-live-desktop-shell-design.md`. Ce document fixe ce que le design system (`gnosix.ds`) possède dans le shell web : les jetons, la matière, les contrastes. La scène, la barre, le WM et le mouvement sont dans `gnosix/docs/reference/GNU6-LIVE-SHELL-WM_20261211.md`.
+**Extrait d'autorité** du plan maître `gnu6-live/docs/superpowers/specs/2026-12-11-gnu6-live-desktop-shell-design.md`. Ce document fixe ce que le design system (`gnu6.live topological.ds`) possède dans le shell web : les jetons, la matière, les contrastes. La scène, la barre, le WM et le mouvement sont dans `gnosix/docs/reference/GNU6-LIVE-SHELL-WM_20261211.md`.
 
 ## 1. Périmètre
 
-`gnosix.ds` possède :
+`gnu6.live topological.ds` possède :
 - les jetons sémantiques et leurs alias (`--gnu6-*`),
 - les rayons, la type, les espacements,
 - la matière (profils, régularisation, arête) et ses réglages,
@@ -26,7 +26,7 @@ Le paquet shell (`gnu6-live/public/gnu6/shell/`) consomme ces valeurs ; il ne le
 | rayons | forme | carte 6, contrôle 6, surface 20, fenêtre 10, icône d'app 8, badge 4 |
 | type | texte | 11 / 12.5 / 14 / 16 ; Space Grotesk, IBM Plex Mono |
 
-Les valeurs de couleur viennent du jeu `gnosix.ds` vendu dans `gnu6-live/public/gnu6/gnu6.css` (version 4.6.0, verrou `gnu6-design.lock.json`). Le shell ajoute ses alias de monde (`--studio`, `--docs`, `--in`) sans dupliquer les rampes.
+Les valeurs de couleur viennent du jeu `gnu6.live topological.ds` vendu dans `gnu6-live/public/gnu6/gnu6.css` (version 4.6.0, verrou `gnu6-design.lock.json`). Le shell ajoute ses alias de monde (`--studio`, `--docs`, `--in`) sans dupliquer les rampes.
 
 ## 3. La matière
 

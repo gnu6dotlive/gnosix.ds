@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build the gnosix.ds FigCraft project from the gnosix.ds repository.
+"""Build the gnu6.live topological.ds FigCraft project from the repository.
 
-The FigCraft project is a build artefact of the gnosix.ds repository, in the
+The FigCraft project is a build artefact of the gnu6.live topological.ds repository, in the
 same way the distributable tarball is: the repository is the source, the
 project is what you get from it. Nothing here is hand-placed, so the two
 cannot drift apart, and rebuilding after a token change is one command.
@@ -1186,9 +1186,9 @@ def find_cli(explicit: str | None) -> str | None:
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="build the gnosix.ds FigCraft project")
+    parser = argparse.ArgumentParser(description="build the gnu6.live topological.ds FigCraft project")
     parser.add_argument("--source", default=str(REPO_ROOT),
-                        help="the gnosix.ds repository")
+                        help="the gnu6.live topological.ds repository")
     parser.add_argument("--out", default=str(REPO_ROOT / "figcraft" / "gnosix-ds.figcraft"),
                         help="the .figcraft to write")
     parser.add_argument("--script", default=str(REPO_ROOT / "figcraft" / "gnosix-ds.figcraft.jsonl"),
@@ -1201,7 +1201,7 @@ def main(argv=None) -> int:
 
     source = Path(args.source).resolve()
     if not (source / "core/TOKENS.json").is_file():
-        raise SystemExit(f"not a gnosix.ds repository: {source}")
+        raise SystemExit(f"not a gnu6.live topological.ds repository: {source}")
 
     out = Path(args.out)
     script_path = Path(args.script)

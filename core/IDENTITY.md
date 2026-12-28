@@ -2,7 +2,7 @@
 
 ## Canonical public names
 
-Use these spellings in user-facing copy and authored reference material: `gnosix`, `gnos.ux`, `agnosix`, `gnu6.live`, `gnu.in.labs`, and `gnosix_DS`. `agnosix` is the web shell and `gnosix` the native desktop; `gnosix/NAMING.md` is the naming authority for the pair. Programming-language identifiers may use platform-appropriate casing such as `GnosixColors`; those identifiers are not display-name authority. The retired all-caps dotted spelling must not re-enter current surfaces.
+Use these spellings in user-facing copy and authored reference material: `gnosix`, `gnos.ux`, `agnosix`, `gnu6.live`, `gnu.in.labs`, and `gnu6.live topological.ds`. `agnosix` is the web shell and `gnosix` the native desktop; `gnosix/NAMING.md` is the naming authority for the pair. Programming-language identifiers may use platform-appropriate casing such as `GnosixColors`; those identifiers are not display-name authority. The former name `gnosix_DS` remains only in machine schema identifiers, technical filenames, identity artwork and historical records. The retired all-caps dotted spelling must not re-enter current surfaces.
 
 `core/rules.json` provides stable rule IDs. Interface color tokens remain in `TOKENS.json`; the identity masters below are authored artwork, and their colours are recorded with them in `assets/identity/palette.json`, not in the tokens.
 
@@ -15,7 +15,7 @@ The operator adopted the v2 identity on 2026-12-20. Every brand is the same cube
 | gnosix | Signal Orange | right | `>_` | `assets/identity/gnosix-cube{,-alpha,-mid-alpha,-small-alpha}.svg` |
 | gnu6.live | Royal Blue | left | `>$` | `assets/identity/gnu6-live-cube{,-alpha,-mid-alpha,-small-alpha}.svg` |
 | gnu.in.labs | Beret Green | top | `>#` | `assets/identity/gnuinlabs-cube{,-alpha,-mid-alpha,-small-alpha}.svg` |
-| gnosix_DS | the three | — | — | `assets/identity/gnosix-ds-mark{,-alpha,-mid-alpha,-small-alpha}.svg` |
+| gnu6.live topological.ds | the three | — | — | `assets/identity/gnosix-ds-mark{,-alpha,-mid-alpha,-small-alpha}.svg` |
 
 The guide reads each prompt by Unix convention (`>_` a cursor waiting, `>$` a user's shell, `>#` a root shell where one experiments at the heart of the system). **The guide itself marks these roles as a proposed reading, to be confirmed against what each brand actually does**; they are not part of this contract until the operator confirms them.
 
@@ -87,7 +87,7 @@ The identity's tones are not the interface tokens, and this change does not touc
 
 **Brand is not interface (operator decision, 2026-12-20):** the cubes' brand colours and the interface tokens are two objects; the v2 tones stay the artwork's, in `palette.json`, the interface tokens do not move, and any later alignment will be decided token by token.
 
-## gnosix_DS mark
+## gnu6.live topological.ds mark
 
 v1 stacked three flat squares in the language of an app icon, far from the cubes. v2 keeps the idea of stacked layers but draws them as plates of the same cube: same grid, same stroke between the layers, same corners, same light. The three colours are those of the three brands; the design system is literally made of their layers.
 
@@ -113,7 +113,7 @@ Sixteen logotypes ship in `assets/identity/logos/`: four brands × horizontal an
 
 ## Icons
 
-`site/favicon-*.png` are the gnosix_DS mark rendered by `tools/build_favicons.py` at 16, 32, 48, 180, 192 and 512 px, each from its own master: `-small-alpha` for 16, 32 and 48, `-mid-alpha` for 180 and 192, `-alpha` for 512. The three sizes of the `.ico` (16, 32, 48) all come from the favicon variant (operator decision, 2026-12-20): the guide's "48 to 255 px = mid" governs interface placements, not the `.ico`. None is a downscale of a larger one. The masters are transparent, so the icons carry no field. The site also ships `site.webmanifest` and an `apple-touch-icon`.
+`site/favicon-*.png` are the gnu6.live topological.ds mark rendered by `tools/build_favicons.py` at 16, 32, 48, 180, 192 and 512 px, each from its own master: `-small-alpha` for 16, 32 and 48, `-mid-alpha` for 180 and 192, `-alpha` for 512. The three sizes of the `.ico` (16, 32, 48) all come from the favicon variant (operator decision, 2026-12-20): the guide's "48 to 255 px = mid" governs interface placements, not the `.ico`. None is a downscale of a larger one. The masters are transparent, so the icons carry no field. The site also ships `site.webmanifest` and an `apple-touch-icon`.
 
 ## What the package does not carry
 

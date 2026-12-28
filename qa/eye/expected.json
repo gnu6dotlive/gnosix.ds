@@ -2,8 +2,8 @@
   "note": "The accessibility findings the system knows. A finding that is not in this list is a new one, and the eye fails on it.",
   "findings": [],
   "surfaces": {
-    "components-light": "ed54257306c5343d8ac63dc73f069fcf31e0aa1d94eb019ecc1698291f721c0d",
-    "components-dark": "bc473c24a4af4e3143639b83d5df26a8c729c5faefd924cb42583fe75aced26c",
-    "reference": "33e76c965d5a107a72048bb3de1f8a63724ce0b3ae0658af9477d438f4698951"
+    "components-light": "49722940051efa086ea2eb8de29d3b46018469d58d435cbf9c94de7ec22f5d47",
+    "components-dark": "433667c31e4ec04f01216c5055eb667fb17cba4c35544324a411b286d167b585",
+    "reference": "8953a6761c83c241e76d352422cf2981fe17843915656df34ac56133ea9de118"
   }
 }

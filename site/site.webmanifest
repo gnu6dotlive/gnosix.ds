@@ -1,6 +1,6 @@
 {
-  "name": "gnosix_DS 04.6.0 — Portable visual reference",
-  "short_name": "gnosix_DS",
+  "name": "gnu6.live topological.ds 04.6.0 — Portable visual reference",
+  "short_name": "topological.ds",
   "icons": [
     { "src": "favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
