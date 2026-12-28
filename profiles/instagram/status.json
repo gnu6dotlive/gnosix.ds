@@ -1,0 +1,18 @@
+{
+  "profile": "instagram",
+  "status": "mapped",
+  "evidence": [
+    {
+      "target": "canvas2d+webgl2",
+      "status": "mapped",
+      "where": "studio templates, outside this repository",
+      "note": "Nine templates and ten scenes read their values from one file. Still pictures and one reel were rendered and looked at."
+    }
+  ],
+  "gaps": [
+    "No picture has been published yet, so the profile is not claimed as proven on the platform",
+    "Photography and footage rules have not met a real studio photo",
+    "The covered areas come from third-party guides that quote Meta; Meta's own help pages could not be read",
+    "A published video cannot receive a reduced-motion input, so the reels have no reduced path; the caption and the cover carry the meaning"
+  ]
+}

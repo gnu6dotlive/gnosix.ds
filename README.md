@@ -223,7 +223,7 @@ against its source, not a place the contract is edited.
 
 ```
 core/          the contract: rules, tokens, surfaces, roles, components, semantics
-profiles/      the projections: web, native, android, interchange, motion
+profiles/      the projections: web, native, android, interchange, motion, instagram
 references/    six annotated scenes — actions, adaptive, fields, identity, state, surfaces
 site/          the public visual reference
 tools/         the gates, and the generators behind every projection
@@ -454,6 +454,13 @@ declared reduced-motion projection, and seven seams. It deliberately does
 - `targets.remotion.reduced_motion.detection` requires reduced motion to be
   an **explicit input**, because a headless renderer reports the render
   machine's motion preference rather than the viewer's.
+
+### Instagram
+
+`profiles/instagram/` says how the system speaks on Instagram: the formats and
+their safe areas, three substrates and five rules, each bound to a rule or a
+law of the contract. Its numbers are target-local, and it declares two
+typographic deviations. It is `mapped`; `status.json` lists what is not proven.
 
 ### Evidence and status
 

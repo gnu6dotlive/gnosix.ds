@@ -10,6 +10,13 @@ package states a version is a slot that `tools/version.py` keeps in step, and
 
 ## [Unreleased]
 
+**The Instagram profile.** `profiles/instagram/` binds the platform's formats,
+three substrates and five rules to the contract, for stills, carousels,
+stories and reels. It adds no colour and no token: each colour name points to
+the value the contract holds, and its numbers are target-local. It declares
+two typographic deviations (TYP-001, TYP-002) for the studio's own faces. It
+is `mapped`, not `rendered`: `status.json` names what is not proven yet.
+
 **The v2 identity: one cube, one door, one prompt.** The operator adopted
 it on 2026-12-20. Every brand is the same cube in its own colour, with a
 dark terminal face that carries its prompt: `>_` on the right for gnosix,
