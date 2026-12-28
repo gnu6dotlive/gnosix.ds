@@ -1,0 +1,252 @@
+{
+  "schema": "gnosix_DS.instagram.v1",
+  "profile_version": "2.0.0",
+  "built_against": "4.6.0",
+  "status": "mapped",
+  "principle": "One plate, seen from the front, lit from the top left like the identity cubes. It is cut to state something and raised, low, to show something; nothing is placed on top of it. The meaning comes from gnu6.live topological.ds. Every number here is target-local and must not be promoted to core/TOKENS.json.",
+  "scale": {
+    "px_per_unit": 3,
+    "note": "1080 px carry 360 system units, so every spacing and radius step is multiplied by three."
+  },
+  "formats": {
+    "4x5": {
+      "width": 1080,
+      "height": 1350,
+      "safe": {
+        "top": 96,
+        "bottom": 96,
+        "side": 96
+      }
+    },
+    "3x4": {
+      "width": 1080,
+      "height": 1440,
+      "safe": {
+        "top": 96,
+        "bottom": 96,
+        "side": 96
+      }
+    },
+    "story": {
+      "width": 1080,
+      "height": 1920,
+      "safe": {
+        "top": 270,
+        "bottom": 380,
+        "side": 96
+      }
+    },
+    "reel": {
+      "width": 1080,
+      "height": 1920,
+      "safe": {
+        "top": 270,
+        "bottom": 670,
+        "side": 96
+      }
+    }
+  },
+  "colours": {
+    "note": "The names the profile uses, and where the contract holds each value. No value is restated here.",
+    "bindings": {
+      "nuit": "assets/identity/palette.json#neutrals.fondNuit",
+      "anthracite": "core/TOKENS.json#color.neutral.anthracite",
+      "coquille": "core/TOKENS.json#color.neutral.shellWhite",
+      "blanc": "core/TOKENS.json#color.neutral.pureWhite",
+      "gris": "core/TOKENS.json#color.neutral.muted",
+      "encre-2": "core/SURFACES.json#ink-on-light-l445c22",
+      "royal-100": "core/TOKENS.json#color.royalBlue.100",
+      "royal": "core/TOKENS.json#color.royalBlue.base",
+      "royal-700": "core/TOKENS.json#color.royalBlue.700",
+      "orange": "core/TOKENS.json#color.signalOrange.base",
+      "matiere": "core/SURFACES.json#hairline-l310c15",
+      "rouge": "core/TOKENS.json#color.semantic.alertOnLight",
+      "orange-300": "core/TOKENS.json#color.signalOrange.300",
+      "orange-100": "core/TOKENS.json#color.signalOrange.100"
+    }
+  },
+  "substrates": {
+    "nuit": {
+      "ground": "nuit",
+      "matter": "matiere",
+      "lead": "royal",
+      "ink": "coquille",
+      "ink_muted": "gris"
+    },
+    "royal": {
+      "ground": "royal-700",
+      "matter": "royal",
+      "lead": "coquille",
+      "ink": "blanc",
+      "ink_muted": "royal-100"
+    },
+    "coquille": {
+      "ground": "coquille",
+      "matter": "blanc",
+      "lead": "royal",
+      "ink": "anthracite",
+      "ink_muted": "encre-2"
+    }
+  },
+  "heat": {
+    "note": "Colour by depth, from the surface (0) to the floor of the cut (1). A declared quantity, never a wash: no depth, no heat.",
+    "stops": [
+      [
+        0,
+        "nuit"
+      ],
+      [
+        0.2,
+        "royal-700"
+      ],
+      [
+        0.48,
+        "rouge"
+      ],
+      [
+        0.68,
+        "orange"
+      ],
+      [
+        0.85,
+        "orange-300"
+      ],
+      [
+        1,
+        "orange-100"
+      ]
+    ]
+  },
+  "rules": [
+    {
+      "id": "IG-PLATE",
+      "binds": [
+        "SUR-001",
+        "SUR-002"
+      ],
+      "statement": "A picture is one plate seen from the front, cut or raised as one matter. Rounded isometric blocks with an icon on top are not used, alone, grouped, stacked or as bars."
+    },
+    {
+      "id": "IG-ACCENT",
+      "binds": [
+        "COL-002"
+      ],
+      "statement": "Signal Orange marks the one requested action, on one object at most per picture. The heat of a cut and the orange inside a real capture are not that object, and heat never shares a picture with the action."
+    },
+    {
+      "id": "IG-LEAD",
+      "binds": [
+        "SUR-001"
+      ],
+      "statement": "One piece carries the subject and the lead colour; the others stay in neutral matter."
+    },
+    {
+      "id": "IG-MARK",
+      "binds": [
+        "ID-001",
+        "ID-003",
+        "ID-004",
+        "MOT-BAN-IDENTITY-MOTION"
+      ],
+      "statement": "The mark is placed once, upright and still, in its protection zone. On Royal Blue the name stands without the alpha cube."
+    },
+    {
+      "id": "IG-SAFE",
+      "binds": [
+        "A11Y-001"
+      ],
+      "statement": "No text enters an area the platform covers or crops. Matter may."
+    },
+    {
+      "id": "IG-ORDER",
+      "binds": [
+        "MOT-LAW-CAUSALITY",
+        "MOT-LAW-STILLNESS"
+      ],
+      "statement": "Text arrives, then matter is cut or raised, then the frame holds."
+    },
+    {
+      "id": "IG-HEAT",
+      "binds": [
+        "SUR-001",
+        "A11Y-001"
+      ],
+      "statement": "Heat states a depth or a quantity that is also legible without colour, by its length, its label or its relief."
+    },
+    {
+      "id": "IG-REAL",
+      "binds": [
+        "MOT-LAW-CAUSALITY"
+      ],
+      "statement": "A screen is a real capture of the product, and a film of a product shows its real gestures. No screen is invented for the picture."
+    },
+    {
+      "id": "IG-CONTOUR",
+      "binds": [
+        "MOT-LAW-CAUSALITY"
+      ],
+      "statement": "Contour lines appear where they show something that changes. They are never a background."
+    },
+    {
+      "id": "IG-LOOP",
+      "binds": [
+        "MOT-LAW-CONTINUITY",
+        "MOT-BAN-IDLE"
+      ],
+      "statement": "A reel closes on its own first frame, in picture and in sound. The loop belongs to playback: inside the film every movement still has a cause, and nothing idles."
+    }
+  ],
+  "deviations": [
+    {
+      "from": "TYP-001",
+      "value": "gnu6 Studio (SIL OFL, adapted from Radio Canada)",
+      "reason": "The approved typeface of gnu6.live studio."
+    },
+    {
+      "from": "TYP-002",
+      "value": "Maple Mono (SIL OFL)",
+      "reason": "The technical family already used by the studio's site."
+    }
+  ],
+  "motion": {
+    "fps": 30,
+    "curves": {
+      "entree": [
+        0.16,
+        1,
+        0.3,
+        1
+      ],
+      "sortie": [
+        0.7,
+        0,
+        0.84,
+        0
+      ],
+      "taille": [
+        0.45,
+        0,
+        0.15,
+        1
+      ]
+    },
+    "durations_s": {
+      "lever": 1.4,
+      "decalage": 0.16,
+      "fermer": 0.7,
+      "repos": 2,
+      "plan_min": 4
+    }
+  },
+  "trial": [
+    "the frontal plate, cut to state and raised to show",
+    "heat as depth",
+    "a reel that recuts its own opening",
+    "at least four seconds per shot",
+    "contour lines in one picture out of nine at most",
+    "5 dark, 2 royal, 2 light in every nine pictures",
+    "Signal Orange as a ground, for gnosix only",
+    "photography rules",
+    "footage rules"
+  ]
+}

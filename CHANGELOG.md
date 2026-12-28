@@ -15,6 +15,17 @@ renamed from their former name. Former-name spellings remain only in machine
 schema identifiers, technical filenames, identity artwork and historical
 entries below.
 
+**The Instagram profile, 2.0.0.** `profiles/instagram/` binds the platform's
+formats, three substrates and ten rules to the contract, for stills,
+carousels, stories and reels. A picture is one plate seen from the front: it
+is cut to state something and raised to show something. Depth may carry heat,
+a declared quantity drawn from values the contract already holds. Reels close
+on their own first frame. It adds no colour and no token, and its numbers are
+target-local. It declares two typographic deviations (TYP-001, TYP-002) for
+the studio's own faces. The isometric volumes of the 1.0.0 draft were never
+released and are gone. It is `mapped`, not `rendered`: `status.json` names
+what is not proven yet.
+
 **The v2 identity: one cube, one door, one prompt.** The operator adopted
 it on 2026-12-20. Every brand is the same cube in its own colour, with a
 dark terminal face that carries its prompt: `>_` on the right for gnosix,

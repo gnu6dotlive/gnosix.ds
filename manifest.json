@@ -17,7 +17,7 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "87c0e1dc24e88a0be27e3c193cbf1f47adc9e989aa07ff50dfd10ba622deb859"
+      "sha256": "2b165545b7a7ef1af0ef3684659b4268fc9e8afb4b821976b27d129531f9d101"
     },
     {
       "class": "evidence",
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "2f11abc3de6ccf255b7b9e9194ee53216de871bc26ded726635183185c14ff25"
+      "sha256": "767f85af1d4a50d649507e94232cc17ed5e37bcb0ab42f50c6498d08016c1cc2"
     },
     {
       "class": "evidence",
@@ -941,6 +941,21 @@
     },
     {
       "class": "profile",
+      "path": "profiles/instagram/README.md",
+      "sha256": "f0bbb01a8140de49c987f77daa610f1f2becb23c8a48ff87e3cd1a08213abcf5"
+    },
+    {
+      "class": "profile",
+      "path": "profiles/instagram/instagram.json",
+      "sha256": "63fde19a4188612114a7aedb8b96a0457d1e975c3b94a34b58c819d574ee7ed3"
+    },
+    {
+      "class": "profile",
+      "path": "profiles/instagram/status.json",
+      "sha256": "3583c70fd0fae5f38822527d506dcba8a25bcac5ce72a8ce6f8e70aa31e20495"
+    },
+    {
+      "class": "profile",
       "path": "profiles/interchange/README.md",
       "sha256": "2e5422e475e00c617cbca79c661224a36574f07df9482bf8215adead8f69578e"
     },
@@ -1328,6 +1343,11 @@
       "class": "evidence",
       "path": "tests/test_fixtures.py",
       "sha256": "bc0e243b68ba21d89e6710466eedd010f8f2174ebbbe339e8180b79b68e84a51"
+    },
+    {
+      "class": "evidence",
+      "path": "tests/test_instagram.py",
+      "sha256": "5728c625ef45959d2315c789bcd52ce1bc9bb121d58635723f87db75cf440aa3"
     },
     {
       "class": "evidence",
