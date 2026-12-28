@@ -49,7 +49,7 @@ class FixtureTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(self.load(name)["version"], rules_version)
                 svg = (ROOT / "references" / f"{name}.svg").read_text()
-                self.assertIn(f"gnosix_DS 0{rules_version}", svg)
+                self.assertIn(f"gnu6.live topological.ds 0{rules_version}", svg)
 
     @unittest.skipUnless(shutil.which("inkscape"), "Inkscape renderer unavailable")
     def test_surface_materials_render_as_visible_color(self):

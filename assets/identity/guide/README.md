@@ -7,7 +7,7 @@ plates explain how the marks are built; they are consulted, never placed.
 | File | What it shows |
 |---|---|
 | `construction.svg` | the cube on its module grid: edge, stroke, corners, glyph height |
-| `mark-construction.svg` | the gnosix_DS mark's three plates on the same grid |
+| `mark-construction.svg` | the gnu6.live topological.ds mark's three plates on the same grid |
 | `lumiere.svg` | the single light, top left, and what each face takes from it |
 | `protection.svg` | the protection zone of 3 modules |
 | `logotype-grille.svg` | the logotype's grid: cap height, x-height, fixed advance |

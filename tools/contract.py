@@ -112,7 +112,7 @@ def validate_package(root: Path) -> list[str]:
 
 
 def cli(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="Validate gnosix_DS package integrity and contract digest.")
+    parser = argparse.ArgumentParser(description="Validate gnu6.live topological.ds package integrity and contract digest.")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--validate", metavar="ROOT", help="validate the package rooted at ROOT")
     mode.add_argument("--digest", metavar="ROOT", help="print the computed contract digest for ROOT")

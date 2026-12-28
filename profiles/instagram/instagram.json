@@ -1,9 +1,9 @@
 {
   "schema": "gnosix_DS.instagram.v1",
-  "profile_version": "1.0.0",
+  "profile_version": "2.0.0",
   "built_against": "4.6.0",
   "status": "mapped",
-  "principle": "One matter. Volumes rise out of a plate, seen in true isometric and lit from the top left like the identity cubes; type lies flat on the same plate. The meaning comes from gnosix_DS. Every number here is target-local and must not be promoted to core/TOKENS.json.",
+  "principle": "One plate, seen from the front, lit from the top left like the identity cubes. It is cut to state something and raised, low, to show something; nothing is placed on top of it. The meaning comes from gnu6.live topological.ds. Every number here is target-local and must not be promoted to core/TOKENS.json.",
   "scale": {
     "px_per_unit": 3,
     "note": "1080 px carry 360 system units, so every spacing and radius step is multiplied by three."
@@ -54,18 +54,21 @@
       "coquille": "core/TOKENS.json#color.neutral.shellWhite",
       "blanc": "core/TOKENS.json#color.neutral.pureWhite",
       "gris": "core/TOKENS.json#color.neutral.muted",
-      "matiere-2": "core/SURFACES.json#surface-dark-l282c16",
       "encre-2": "core/SURFACES.json#ink-on-light-l445c22",
       "royal-100": "core/TOKENS.json#color.royalBlue.100",
       "royal": "core/TOKENS.json#color.royalBlue.base",
       "royal-700": "core/TOKENS.json#color.royalBlue.700",
-      "orange": "core/TOKENS.json#color.signalOrange.base"
+      "orange": "core/TOKENS.json#color.signalOrange.base",
+      "matiere": "core/SURFACES.json#hairline-l310c15",
+      "rouge": "core/TOKENS.json#color.semantic.alertOnLight",
+      "orange-300": "core/TOKENS.json#color.signalOrange.300",
+      "orange-100": "core/TOKENS.json#color.signalOrange.100"
     }
   },
   "substrates": {
     "nuit": {
       "ground": "nuit",
-      "matter": "matiere-2",
+      "matter": "matiere",
       "lead": "royal",
       "ink": "coquille",
       "ink_muted": "gris"
@@ -85,20 +88,57 @@
       "ink_muted": "encre-2"
     }
   },
+  "heat": {
+    "note": "Colour by depth, from the surface (0) to the floor of the cut (1). A declared quantity, never a wash: no depth, no heat.",
+    "stops": [
+      [
+        0,
+        "nuit"
+      ],
+      [
+        0.2,
+        "royal-700"
+      ],
+      [
+        0.48,
+        "rouge"
+      ],
+      [
+        0.68,
+        "orange"
+      ],
+      [
+        0.85,
+        "orange-300"
+      ],
+      [
+        1,
+        "orange-100"
+      ]
+    ]
+  },
   "rules": [
+    {
+      "id": "IG-PLATE",
+      "binds": [
+        "SUR-001",
+        "SUR-002"
+      ],
+      "statement": "A picture is one plate seen from the front, cut or raised as one matter. Rounded isometric blocks with an icon on top are not used, alone, grouped, stacked or as bars."
+    },
     {
       "id": "IG-ACCENT",
       "binds": [
         "COL-002"
       ],
-      "statement": "Signal Orange marks the one requested action, on one object at most per picture."
+      "statement": "Signal Orange marks the one requested action, on one object at most per picture. The heat of a cut and the orange inside a real capture are not that object, and heat never shares a picture with the action."
     },
     {
       "id": "IG-LEAD",
       "binds": [
         "SUR-001"
       ],
-      "statement": "One volume carries the subject and the lead colour; the others stay in neutral matter."
+      "statement": "One piece carries the subject and the lead colour; the others stay in neutral matter."
     },
     {
       "id": "IG-MARK",
@@ -115,7 +155,7 @@
       "binds": [
         "A11Y-001"
       ],
-      "statement": "No text enters an area the platform covers or crops. A volume may."
+      "statement": "No text enters an area the platform covers or crops. Matter may."
     },
     {
       "id": "IG-ORDER",
@@ -123,7 +163,37 @@
         "MOT-LAW-CAUSALITY",
         "MOT-LAW-STILLNESS"
       ],
-      "statement": "Text arrives, then matter rises, then the frame holds."
+      "statement": "Text arrives, then matter is cut or raised, then the frame holds."
+    },
+    {
+      "id": "IG-HEAT",
+      "binds": [
+        "SUR-001",
+        "A11Y-001"
+      ],
+      "statement": "Heat states a depth or a quantity that is also legible without colour, by its length, its label or its relief."
+    },
+    {
+      "id": "IG-REAL",
+      "binds": [
+        "MOT-LAW-CAUSALITY"
+      ],
+      "statement": "A screen is a real capture of the product, and a film of a product shows its real gestures. No screen is invented for the picture."
+    },
+    {
+      "id": "IG-CONTOUR",
+      "binds": [
+        "MOT-LAW-CAUSALITY"
+      ],
+      "statement": "Contour lines appear where they show something that changes. They are never a background."
+    },
+    {
+      "id": "IG-LOOP",
+      "binds": [
+        "MOT-LAW-CONTINUITY",
+        "MOT-BAN-IDLE"
+      ],
+      "statement": "A reel closes on its own first frame, in picture and in sound. The loop belongs to playback: inside the film every movement still has a cause, and nothing idles."
     }
   ],
   "deviations": [
@@ -153,22 +223,27 @@
         0.84,
         0
       ],
-      "camera": [
-        0.32,
-        0.72,
-        0.32,
+      "taille": [
+        0.45,
+        0,
+        0.15,
         1
       ]
     },
     "durations_s": {
-      "lever": 0.9,
-      "decalage": 0.09,
-      "camera": 0.8,
-      "repos": 1.2,
-      "fin": 2
+      "lever": 1.4,
+      "decalage": 0.16,
+      "fermer": 0.7,
+      "repos": 2,
+      "plan_min": 4
     }
   },
   "trial": [
+    "the frontal plate, cut to state and raised to show",
+    "heat as depth",
+    "a reel that recuts its own opening",
+    "at least four seconds per shot",
+    "contour lines in one picture out of nine at most",
     "5 dark, 2 royal, 2 light in every nine pictures",
     "Signal Orange as a ground, for gnosix only",
     "photography rules",

@@ -46,6 +46,15 @@ class InstagramProfileTests(unittest.TestCase):
                 with self.subTest(substrate=name, role=role):
                     self.assertIn(colour, bindings)
 
+    def test_heat_runs_from_surface_to_floor_on_bound_colours(self):
+        stops = self.profile["heat"]["stops"]
+        depths = [depth for depth, _ in stops]
+        self.assertEqual((depths[0], depths[-1]), (0, 1))
+        self.assertEqual(depths, sorted(set(depths)))
+        for depth, colour in stops:
+            with self.subTest(depth=depth):
+                self.assertIn(colour, self.profile["colours"]["bindings"])
+
     def test_no_colour_value_is_restated(self):
         text = (PROFILE / "instagram.json").read_text(encoding="utf-8")
         self.assertNotRegex(text, r"#[0-9A-Fa-f]{6}\b")

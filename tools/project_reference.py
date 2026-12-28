@@ -367,8 +367,8 @@ def render_page(sections: list[tuple[str, str, str]], index: list[dict], version
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="gnosix-contract-version" content="{esc(version)}">
-  <title>gnosix_DS {esc(version)} — Consultation</title>
-  <meta name="description" content="The gnosix design system, looked up: the owner's statements, the roles, the rules, the components, the states, the guidelines and the field's standing.">
+  <title>gnu6.live topological.ds {esc(version)} — Consultation</title>
+  <meta name="description" content="The gnu6.live topological.ds design system, looked up: the owner's statements, the roles, the rules, the components, the states, the guidelines and the field's standing.">
   <link rel="stylesheet" href="../profiles/web/tokens.css">
   <link rel="stylesheet" href="../profiles/web/icons.css">
   <link rel="stylesheet" href="style.css">
@@ -380,7 +380,7 @@ def render_page(sections: list[tuple[str, str, str]], index: list[dict], version
   <header class="site-head">
     <a class="brand" href="../site/index.html">
       <span class="brand-mark" aria-hidden="true"><img src="../assets/identity/v1/gnosix-ds-mark.svg" alt=""></span>
-      <span>gnosix<span class="brand-under">_DS</span></span>
+      <span>gnu6.live <span class="brand-under">topological.ds</span></span>
     </a>
     <nav aria-label="Main sections">
       <a href="#intent">The owner</a>

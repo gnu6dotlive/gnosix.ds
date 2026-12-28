@@ -1,6 +1,6 @@
 # GNU6 SURFACE EXPRESSION
 
-**Statut :** proposition structurée par les décisions opérateur du 2026-12-11 (périmètre natif + web, langage commun ; capture du Filtre acceptée en mémoire avec repli Voile). Ce document fait autorité sur l'expression des surfaces d'identité et de session. Les contrats d'enveloppe restent dans `gnosix.ds/core/ENVELOPE.md` ; le verrou natif se décide dans `gnosix/docs/reference/LOCK-01-SURFACE-STYLES_20261211.md`.
+**Statut :** proposition structurée par les décisions opérateur du 2026-12-11 (périmètre natif + web, langage commun ; capture du Filtre acceptée en mémoire avec repli Voile). Ce document fait autorité sur l'expression des surfaces d'identité et de session. Les contrats d'enveloppe restent dans `gnu6.live topological.ds/core/ENVELOPE.md` ; le verrou natif se décide dans `gnosix/docs/reference/LOCK-01-SURFACE-STYLES_20261211.md`.
 
 ## 1. Le primitif
 

@@ -135,7 +135,7 @@ Expected: `--check: nothing written`.
 python3 tools/build_favicons.py --check
 ```
 
-Expected: `--check: nothing written`. Each icon is the gnosix_DS mark's
+Expected: `--check: nothing written`. Each icon is the gnu6.live topological.ds mark's
 vector master for its size: small for the three sizes of the `.ico`
 (16, 32, 48), mid for the touch and PWA icons (180, 192), full for 512;
 rendered by rsvg-convert and compared with the shipped icon.

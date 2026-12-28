@@ -208,7 +208,7 @@ class VersionAuthorityTests(unittest.TestCase):
         for rel, pattern, _ in version_tool.all_text_slots():
             with self.subTest(slot=rel):
                 text = (ROOT / rel).read_text(encoding="utf-8")
-                if "gnosix_DS 0" in text and "gnosix_DS V" not in text:
+                if "gnu6.live topological.ds 0" in text and "gnu6.live topological.ds V" not in text:
                     self.assertIn(version_tool.public_form(self.version), text)
 
 

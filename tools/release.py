@@ -408,7 +408,7 @@ def cmd_tag(args) -> int:
         print(f"tag {name} already exists")
         return 1
 
-    message = args.message or f"gnosix_DS {version_value}"
+    message = args.message or f"gnu6.live topological.ds {version_value}"
     result = git("tag", "-a", name, "-m", message)
     if result.returncode != 0:
         print(result.stdout + result.stderr)
@@ -529,7 +529,7 @@ def cmd_publish(args) -> int:
     if args.title:
         argv += ["--title", args.title]
     else:
-        argv += ["--title", f"gnosix_DS {version_value}"]
+        argv += ["--title", f"gnu6.live topological.ds {version_value}"]
 
     result = run(argv)
     if result.returncode != 0:

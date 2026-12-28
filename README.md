@@ -1,6 +1,6 @@
 <div align="center">
 
-# gnosix.DS
+# gnu6.live topological.ds
 
 **A portable interface contract.** Rules, tokens, semantic roles, components and
 inspectable reference scenes that carry one design system from the browser to
@@ -429,7 +429,7 @@ SHA-256.
 The identity is v2 (operator, 2026-12-20): one cube, one door, one prompt.
 `gnosix` (orange, dark right face, `>_`), `gnu6.live` (blue, dark left face,
 `>$`) and `gnu.in.labs` (green, dark top face, `>#`) are the same cube in
-three colours, and the `gnosix_DS` mark is a stack of three plates of it.
+three colours, and the `gnu6.live topological.ds` mark is a stack of three plates of it.
 The masters are native vectors in `assets/identity/`, in three sizes — full
 (256 px and up), mid (48 to 255 px) and small (16 to 47 px) — opaque or
 transparent (`-alpha`); sixteen logotypes sit in `assets/identity/logos/`
@@ -458,7 +458,7 @@ declared reduced-motion projection, and seven seams. It deliberately does
 ### Instagram
 
 `profiles/instagram/` says how the system speaks on Instagram: the formats and
-their safe areas, three substrates and five rules, each bound to a rule or a
+their safe areas, three substrates and ten rules, each bound to a rule or a
 law of the contract. Its numbers are target-local, and it declares two
 typographic deviations. It is `mapped`; `status.json` lists what is not proven.
 

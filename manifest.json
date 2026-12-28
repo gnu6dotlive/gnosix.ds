@@ -1,7 +1,7 @@
 {
   "version": "4.6.0",
-  "name": "gnosix_DS V4.6.0 motion contract and alpha compositing variants",
-  "contract_digest": "760a8ba37adde0f1ef89cdb26c34b278a3293588bd806850d50e23995ad59bc4",
+  "name": "gnu6.live topological.ds V4.6.0 motion contract and alpha compositing variants",
+  "contract_digest": "5a12a35de6a5e6eceb4b70424e847599c4a7ab41f68a47524aef6a46701eaa96",
   "digest_scope": "all class=core files plus class=reference JSON annotations",
   "files": [
     {
@@ -17,12 +17,12 @@
     {
       "class": "evidence",
       "path": "CHANGELOG.md",
-      "sha256": "cf6b02819db6a28da8952fa15c57036532f3a0e83205e2e053c4ab7dd8d8f3ea"
+      "sha256": "2b165545b7a7ef1af0ef3684659b4268fc9e8afb4b821976b27d129531f9d101"
     },
     {
       "class": "evidence",
       "path": "CONTRIBUTING.md",
-      "sha256": "222b7dad235f07d5eecde5c512061d986625f92589380b4f24cd0148be3b7550"
+      "sha256": "80fba5116189bde01034c16ea5611feae9d5bf1bc09febe8e30730182e1b0350"
     },
     {
       "class": "evidence",
@@ -32,7 +32,7 @@
     {
       "class": "evidence",
       "path": "README.md",
-      "sha256": "cd5d05303bd006eb76a316b1bb521951e1f3e38ab71645caf17b4f206f5f5984"
+      "sha256": "767f85af1d4a50d649507e94232cc17ed5e37bcb0ab42f50c6498d08016c1cc2"
     },
     {
       "class": "evidence",
@@ -472,7 +472,7 @@
     {
       "class": "reference",
       "path": "assets/identity/guide/README.md",
-      "sha256": "ef12bd4ca2cdefaa99f4610a6db2bac364f64d1be1a0caa9c43cc48d028cec2c"
+      "sha256": "42ca3dfb27d4783c71e12c33ff1578f863c38b6d5dc58069bcb2356c1f4bcba4"
     },
     {
       "class": "reference",
@@ -717,7 +717,7 @@
     {
       "class": "evidence",
       "path": "ci/GATES.md",
-      "sha256": "f07604027cf8db8c40e5dc33e02029c9e05ce30f7facad23b6a908c3a29d459d"
+      "sha256": "c8d8dff120a219895c0a7e55db34165125e73bf5e7dacc0de38cd31aba024cb2"
     },
     {
       "class": "core",
@@ -747,7 +747,7 @@
     {
       "class": "core",
       "path": "core/IDENTITY.md",
-      "sha256": "3ac2aaa95daaec8b940c9a80d2ed16d1a8cdebedbe0f8eefbd4e5e34400c4cae"
+      "sha256": "098254627b5dc13eb9cb2488eac712c3776bb49dfd37731bfc08cccca135f5aa"
     },
     {
       "class": "core",
@@ -787,7 +787,7 @@
     {
       "class": "core",
       "path": "core/UPSTREAM.json",
-      "sha256": "547458e1474790d689d4184f7325536582600e0895736e4d37e20ae3f32cc926"
+      "sha256": "eb8a4285a303fa56d1820015cd379b14b13ce955feccd017996bfd63f8d7b77f"
     },
     {
       "class": "core",
@@ -817,12 +817,12 @@
     {
       "class": "evidence",
       "path": "packaging/gnu6-design/gnu6-design.lock.json",
-      "sha256": "89a0df550b55ed7f71597a6173f31479e18dff5b2ab63f171e8a2caf97f69e67"
+      "sha256": "8d9ef99d84f09dd9c9298c5ef7ce3ae390d1f6cd2023df9eb563c23d27ee818c"
     },
     {
       "class": "evidence",
       "path": "packaging/gnu6-design/gnu6.css",
-      "sha256": "2af8bb340a6dd10571fc6fe50bdbeb74e7c24f78a6c850a92bbce1ddfcc07f3b"
+      "sha256": "2020f16e0c3a9f6e3a241b9566006dd00cca68d2ac530a16c6a8fc5286da0af9"
     },
     {
       "class": "evidence",
@@ -942,17 +942,17 @@
     {
       "class": "profile",
       "path": "profiles/instagram/README.md",
-      "sha256": "a10d9b7437a89dcccd31067f29c1a23a2b8fff0156d3cf00a177b2f74fdb2887"
+      "sha256": "f0bbb01a8140de49c987f77daa610f1f2becb23c8a48ff87e3cd1a08213abcf5"
     },
     {
       "class": "profile",
       "path": "profiles/instagram/instagram.json",
-      "sha256": "9ba971c93fbc405f560bfdaa1128f1692b06969ca6ae5ff3951390197b8113dc"
+      "sha256": "63fde19a4188612114a7aedb8b96a0457d1e975c3b94a34b58c819d574ee7ed3"
     },
     {
       "class": "profile",
       "path": "profiles/instagram/status.json",
-      "sha256": "78912c6ab47ec4f24adbbde39706cff4bdb763a5e1f380d6939058268164338f"
+      "sha256": "3583c70fd0fae5f38822527d506dcba8a25bcac5ce72a8ce6f8e70aa31e20495"
     },
     {
       "class": "profile",
@@ -1062,7 +1062,7 @@
     {
       "class": "profile",
       "path": "profiles/web/demo.html",
-      "sha256": "99b637de94bb0719a874798001832478783824279ccc1087af7542855d1c4e9b"
+      "sha256": "fc1ef96cf8c52b81f4519210df7fdde6eb3d96fbc63a89ba661ced43f5742d25"
     },
     {
       "class": "profile",
@@ -1107,22 +1107,22 @@
     {
       "class": "evidence",
       "path": "qa/eye/baselines/components-dark.png",
-      "sha256": "bc473c24a4af4e3143639b83d5df26a8c729c5faefd924cb42583fe75aced26c"
+      "sha256": "433667c31e4ec04f01216c5055eb667fb17cba4c35544324a411b286d167b585"
     },
     {
       "class": "evidence",
       "path": "qa/eye/baselines/components-light.png",
-      "sha256": "ed54257306c5343d8ac63dc73f069fcf31e0aa1d94eb019ecc1698291f721c0d"
+      "sha256": "49722940051efa086ea2eb8de29d3b46018469d58d435cbf9c94de7ec22f5d47"
     },
     {
       "class": "evidence",
       "path": "qa/eye/baselines/reference.png",
-      "sha256": "33e76c965d5a107a72048bb3de1f8a63724ce0b3ae0658af9477d438f4698951"
+      "sha256": "8953a6761c83c241e76d352422cf2981fe17843915656df34ac56133ea9de118"
     },
     {
       "class": "evidence",
       "path": "qa/eye/expected.json",
-      "sha256": "ca98b0e0d84403ebebfd1c4c77a9ac6175d671b2605cf21bd71d47f5280bd21a"
+      "sha256": "1fe9ebb8764aa6d008d8dbe6f36d1bef7d06f2a7160beff642a88ac7d848bb30"
     },
     {
       "class": "evidence",
@@ -1142,7 +1142,7 @@
     {
       "class": "reference",
       "path": "references/actions.svg",
-      "sha256": "4789484f32977903190905e232a48f3355a8b2f3f36a696db904d37e010e0a60"
+      "sha256": "5fc69e7e9a8ed69c08b79d5f90e5f92c734c5b926cc8dac506b7781f825c7426"
     },
     {
       "class": "reference",
@@ -1152,7 +1152,7 @@
     {
       "class": "reference",
       "path": "references/adaptive.svg",
-      "sha256": "da6d45af1bcd13f8bfdcac2a3fed7c74bc484898b3b99b6e435e559c35e15bc6"
+      "sha256": "5b758081af123bd11db2b4878ae750a135cf9a29a4d7a7fd6c4c079c8ad3798b"
     },
     {
       "class": "reference",
@@ -1162,7 +1162,7 @@
     {
       "class": "reference",
       "path": "references/fields.svg",
-      "sha256": "6caab9c64af2c7b38237808b79a294f012d315d530d9b805df60581bd7d4e9af"
+      "sha256": "97a4b16003dcf449b0dc2f0dc09f731d5ec047766ba8eaed5f9cef3b089fdb34"
     },
     {
       "class": "reference",
@@ -1172,7 +1172,7 @@
     {
       "class": "reference",
       "path": "references/identity.svg",
-      "sha256": "1599762f573a17adff2569be90257c1c785e9549992d0561afeda79b4f6b5efa"
+      "sha256": "07f3412c809504db8ad2c544869595d74787e4dd0f70d86e499d44c2be2a4c72"
     },
     {
       "class": "reference",
@@ -1182,7 +1182,7 @@
     {
       "class": "reference",
       "path": "references/state.svg",
-      "sha256": "fde3da69e27da05bf83621f848b2bd1ce612e868edd322ef570b9e2c3492e790"
+      "sha256": "f14f30aabf4724b69411f4d8e9316d2658d899f99f658e8ab533184f03de49bf"
     },
     {
       "class": "reference",
@@ -1192,7 +1192,7 @@
     {
       "class": "reference",
       "path": "references/surfaces.svg",
-      "sha256": "6d0ccd18341c74d6582bfd32e85f04a5afacbbbbc6eb2709225eadde52a95a4a"
+      "sha256": "4c679d609abb418c93140aa33d89f557d2b66a51da180250009cc80d71209526"
     },
     {
       "class": "evidence",
@@ -1267,7 +1267,7 @@
     {
       "class": "evidence",
       "path": "site/index.html",
-      "sha256": "71aa2071afab2e4df96cac4b481b71e16a65f6a7657c053ccf5a25f0d7293e35"
+      "sha256": "7e8f59c48ea5027dfec9a3e6e99d7922232f9d4024c5bad54384e343782ae0cc"
     },
     {
       "class": "evidence",
@@ -1277,7 +1277,7 @@
     {
       "class": "evidence",
       "path": "site/reference.html",
-      "sha256": "f93cb690e7f7a5602d271c736859ca72f4637d609cf05ad5dc0330fb9c6a0429"
+      "sha256": "e2b402c0b2afd407968995f926f5f4c10f2c9b10676b51151b41118daa4f3640"
     },
     {
       "class": "evidence",
@@ -1292,7 +1292,7 @@
     {
       "class": "evidence",
       "path": "site/site.webmanifest",
-      "sha256": "9188526d06697bc06e63154343742fba84cdb6327b2626e725fdf1ec80019947"
+      "sha256": "6945004fe40522b89398e9763a6eb150fe5e753937b251284d1b68eb56d6a036"
     },
     {
       "class": "evidence",
@@ -1342,12 +1342,12 @@
     {
       "class": "evidence",
       "path": "tests/test_fixtures.py",
-      "sha256": "7f6c43f00a4c8d05c276f9b58a1a2cb1b22f030fb61354f7e21b1e4ce7e45117"
+      "sha256": "bc0e243b68ba21d89e6710466eedd010f8f2174ebbbe339e8180b79b68e84a51"
     },
     {
       "class": "evidence",
       "path": "tests/test_instagram.py",
-      "sha256": "ce0f762dc16bad963a653622303154a245dc2e3a131657e6fbded75d7033c1fb"
+      "sha256": "5728c625ef45959d2315c789bcd52ce1bc9bb121d58635723f87db75cf440aa3"
     },
     {
       "class": "evidence",
@@ -1377,7 +1377,7 @@
     {
       "class": "evidence",
       "path": "tests/test_version.py",
-      "sha256": "40fd5d4746892f67619e8067eba186562219e3b0401c6a956bab19821fd70c2e"
+      "sha256": "bfba4499184faecfb6ee422723d0cfa576f5d396e8dbf1258c53426a976c2190"
     },
     {
       "class": "evidence",
@@ -1387,12 +1387,12 @@
     {
       "class": "evidence",
       "path": "tools/__init__.py",
-      "sha256": "202734e241038f2f8a351ab5b66845e2cc35037a8c209fda07918581917767e8"
+      "sha256": "683677f5bd08171105efaec9a25196ef26c2dfaf4780c4f7efe3852e6fe61c2d"
     },
     {
       "class": "evidence",
       "path": "tools/absorb.py",
-      "sha256": "7f54428eff3debd1ff077fde2c7d93baa1ea352ea20c845917c806e2229b54aa"
+      "sha256": "8513f576fb22480a908ff91d386973214fd7bc6c652f48fa71383d050f3f9929"
     },
     {
       "class": "evidence",
@@ -1417,7 +1417,7 @@
     {
       "class": "evidence",
       "path": "tools/build_favicons.py",
-      "sha256": "fcd1420ee1e1ca28e0f35fd26f1974cd33480d901805ec1faedf57ec9f763223"
+      "sha256": "1961d6f0dddfb1a0e95ef015857853e86377712c671fabc2d6783a49b118529d"
     },
     {
       "class": "evidence",
@@ -1492,7 +1492,7 @@
     {
       "class": "evidence",
       "path": "tools/contract.py",
-      "sha256": "5ac6a0d659e3eaa4f97a22123fbdaf4e2440ae7871e44305a4259d735976f00b"
+      "sha256": "e4cb5caad3dbc1e56c5aafc95ccca16047fab2fcbcc33eec69260e0c023d9ca3"
     },
     {
       "class": "evidence",
@@ -1537,7 +1537,7 @@
     {
       "class": "evidence",
       "path": "tools/package_gnu6_design.py",
-      "sha256": "245c640be4ee7b30a50e850c86aa9520655cfce40df8dbc7d5640077037f17d6"
+      "sha256": "4438618b388067f81f25724cacba0b8ae1e4ca372573a4bc9c0f31f1352060af"
     },
     {
       "class": "evidence",
@@ -1552,7 +1552,7 @@
     {
       "class": "evidence",
       "path": "tools/project_reference.py",
-      "sha256": "4c29ce10309068ac1b4d08092bd8106469eca209d64abd11f6c26bb1e88c7d88"
+      "sha256": "158bdc5a814cedbcb3d493907112aa6f164e7a299ba8a3c58e4150ccb57f511d"
     },
     {
       "class": "evidence",
@@ -1582,7 +1582,7 @@
     {
       "class": "evidence",
       "path": "tools/release.py",
-      "sha256": "8d063382c20efbca5a161d25e1543ac208a8aa51a31644bbf749278f67856df7"
+      "sha256": "124f22c5249c4ec801fc92a557ffaef15c0dc8a9e895cec2d7e2ef7b73b71a8e"
     },
     {
       "class": "evidence",
@@ -1612,7 +1612,7 @@
     {
       "class": "evidence",
       "path": "tools/version.py",
-      "sha256": "555c5c557d37a5ff1a668efb9cc4d67bca6c7ebfe31a51c4b37d82c15b8e930e"
+      "sha256": "553366069c6aea479340681fc9e80e9da632494a7f5bad248bb63011f13816a2"
     }
   ]
 }
